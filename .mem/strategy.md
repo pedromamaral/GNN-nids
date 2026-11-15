@@ -45,3 +45,13 @@ Verdict: **iterate** (E023, E024) → paper-plan.
 
 ## Strongest baselines (our protocol, results/*.json)
 REF lines live in conclusions.md. Literature numbers are on random splits and not comparable (TODO: extract their F1s into REF lines if a comparison table is needed).
+
+## Publishability check (2026-11-12)
+| finding | evidence now | open |
+|---|---|---|
+| C1 k-NN redundant | K05 firm on UNSW (E023, 5×5, ε ≤.10); K04 ablation 1 seed | E027 running (5 seeds). ToN GCN and ε >.10 stay 1 seed (D24); UNSW is saturated (K02) → reviewer risk |
+| C2 gains = host context | K11 + K14, 2 datasets, 5 seeds, PR-AUC + CIs | none |
+| C3 unseen families | K17, 5 seeds | A035 host-disjoint; E022 bootstrap CIs |
+| C4 separate suffices | K15, CTU-13 only, 15 seeds | E026 (ToN, 5% FPR; D25 not confirmed by Pedro) |
+| seed lottery | K16, CTU-13 only, 1 architecture, 15 seeds | E026; A034 (2nd GNN) parked |
+Verdict: **iterate**, unchanged from 10-29: publishable in C&S after E027, E026, A035, E022 CIs. Since 10-29: E023 closed C1's attack half; E024 did not deliver (K18) → E026 replaces it. Main risk: findings (3) and (4) rest on CTU-13 + E-GraphSAGE only until E026.
