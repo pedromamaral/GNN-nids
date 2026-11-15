@@ -1,0 +1,573 @@
+{
+ "id": "E013",
+ "runs": [
+  {
+   "dir": "results/tabular/20261014_211846_nf-ton-iot-v3_host-ipport-w10000",
+   "started": "2026-10-14 21:18:46",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "context": "host",
+    "node_key": "ipport",
+    "context_window": 10000,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 134
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.9171154646021309,
+     "std": 0.013491478222493657,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.9588460863210988,
+     "std": 0.004387603838234659,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.9307047100755534,
+     "std": 0.012659284503133444,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9708763474234964,
+     "std": 0.0009095096415302092,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (2 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "0b3aecd",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/tabular/20261014_211846_nf-ton-iot-v3_host-ipport-w10000",
+   "label": "ton-hostipport"
+  },
+  {
+   "dir": "results/tabular/20261014_214828_nf-ton-iot-v3_window-w10000",
+   "started": "2026-10-14 21:48:28",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "context": "window",
+    "node_key": "ip",
+    "context_window": 10000,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 88
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.03546031101299423,
+     "std": 0.03284797409439461,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.3125162191963267,
+     "std": 0.19746117917206085,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.8016893228434527,
+     "std": 0.07429375632928001,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9494255312155545,
+     "std": 0.019829463311310774,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (2 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "0b3aecd",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/tabular/20261014_214828_nf-ton-iot-v3_window-w10000",
+   "label": "ton-window"
+  },
+  {
+   "dir": "results/tabular/20261014_224700_nf-ton-iot-v3_host-ip-w10000",
+   "started": "2026-10-14 22:47:00",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "context": "host",
+    "node_key": "ip",
+    "context_window": 10000,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 134
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.9055877720197116,
+     "std": 0.026173436203279547,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.9504038433953479,
+     "std": 0.003199518837512386,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.20114052809720354,
+     "std": 0.031890186720916223,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9547857874903904,
+     "std": 0.003772094361970586,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (1 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "4db5696",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/tabular/20261014_224700_nf-ton-iot-v3_host-ip-w10000",
+   "label": "ton-hostip"
+  },
+  {
+   "dir": "results/tabular/20261014_233840_ctu13_host-ip-w10000",
+   "started": "2026-10-14 23:38:40",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "ctu13",
+    "context": "host",
+    "node_key": "ip",
+    "context_window": 10000,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 110
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.6174117269183886,
+     "std": 0.02544154085552891,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.9963985346643215,
+     "std": 0.0007789562171134023,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.6137063865898816,
+     "std": 0.012080118608414226,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9906898147531382,
+     "std": 0.0004237345074574761,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (1 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "abd90c1",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/tabular/20261014_233840_ctu13_host-ip-w10000",
+   "label": "ctu-hostip"
+  },
+  {
+   "dir": "results/runs/20261015_000250_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_42",
+   "started": "2026-10-15 00:02:50",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261015_000250_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.843566807103189
+    },
+    "test_roc_auc": {
+     "final": 0.9916145828934202
+    },
+    "test_precision": {
+     "final": 0.8722717734318842
+    },
+    "test_recall": {
+     "final": 0.8166909115053329
+    },
+    "train_f1": {
+     "final": 0.5519477810564491
+    },
+    "val_f1": {
+     "final": 0.6745267624020889,
+     "best": 0.764802554350378,
+     "best_step": 6
+    },
+    "epochs_run": {
+     "final": 21
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (14 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-15 00:35:53,379 - __main__ - INFO - Saved checkpoint: results/runs/20261015_000250_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_42/best_checkpoint.pt",
+   "sha": "abd90c1",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261015_000250_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_42",
+   "label": "ctu-gnn-ip"
+  },
+  {
+   "dir": "results/runs/20261015_003557_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_42",
+   "started": "2026-10-15 00:35:57",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261015_003557_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.639107531440808
+    },
+    "test_roc_auc": {
+     "final": 0.9279961682401365
+    },
+    "test_precision": {
+     "final": 0.7048621345939002
+    },
+    "test_recall": {
+     "final": 0.584574246548883
+    },
+    "train_f1": {
+     "final": 0.3437551274296364
+    },
+    "val_f1": {
+     "final": 0.6759899044230213,
+     "best": 0.7329242621041788,
+     "best_step": 16
+    },
+    "epochs_run": {
+     "final": 31
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (20 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-15 01:03:33,444 - __main__ - INFO - Saved checkpoint: results/runs/20261015_003557_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_42/best_checkpoint.pt",
+   "sha": "abd90c1",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261015_003557_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_42",
+   "label": "ctu-gnn-iso"
+  },
+  {
+   "dir": "results/runs/20261015_010337_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_42",
+   "started": "2026-10-15 01:03:37",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261015_010337_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.6752562861991109
+    },
+    "test_roc_auc": {
+     "final": 0.9465485883598992
+    },
+    "test_precision": {
+     "final": 0.8054819040290405
+    },
+    "test_recall": {
+     "final": 0.5812785581061259
+    },
+    "train_f1": {
+     "final": 0.528494611685073
+    },
+    "val_f1": {
+     "final": 0.6752788713910761,
+     "best": 0.7587876530564738,
+     "best_step": 17
+    },
+    "epochs_run": {
+     "final": 32
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (20 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-15 01:49:15,819 - __main__ - INFO - Saved checkpoint: results/runs/20261015_010337_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_42/best_checkpoint.pt",
+   "sha": "abd90c1",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261015_010337_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_42",
+   "label": "ctu-gnn-ipport"
+  }
+ ],
+ "sha": "0b3aecd",
+ "host": "CoSHARE2,CoShareStation1",
+ "started": "2026-10-14 21:18:46",
+ "status": "finished",
+ "config": {
+  "runs": 7
+ },
+ "metrics": {
+  "ton-hostipport/mlp/test_f1": {
+   "final": 0.9171154646021309,
+   "std": 0.013491478222493657,
+   "n": 5
+  },
+  "ton-hostipport/mlp/test_roc_auc": {
+   "final": 0.9588460863210988,
+   "std": 0.004387603838234659,
+   "n": 5
+  },
+  "ton-hostipport/xgboost/test_f1": {
+   "final": 0.9307047100755534,
+   "std": 0.012659284503133444,
+   "n": 5
+  },
+  "ton-hostipport/xgboost/test_roc_auc": {
+   "final": 0.9708763474234964,
+   "std": 0.0009095096415302092,
+   "n": 5
+  },
+  "ton-window/mlp/test_f1": {
+   "final": 0.03546031101299423,
+   "std": 0.03284797409439461,
+   "n": 5
+  },
+  "ton-window/mlp/test_roc_auc": {
+   "final": 0.3125162191963267,
+   "std": 0.19746117917206085,
+   "n": 5
+  },
+  "ton-window/xgboost/test_f1": {
+   "final": 0.8016893228434527,
+   "std": 0.07429375632928001,
+   "n": 5
+  },
+  "ton-window/xgboost/test_roc_auc": {
+   "final": 0.9494255312155545,
+   "std": 0.019829463311310774,
+   "n": 5
+  },
+  "ton-hostip/mlp/test_f1": {
+   "final": 0.9055877720197116,
+   "std": 0.026173436203279547,
+   "n": 5
+  },
+  "ton-hostip/mlp/test_roc_auc": {
+   "final": 0.9504038433953479,
+   "std": 0.003199518837512386,
+   "n": 5
+  },
+  "ton-hostip/xgboost/test_f1": {
+   "final": 0.20114052809720354,
+   "std": 0.031890186720916223,
+   "n": 5
+  },
+  "ton-hostip/xgboost/test_roc_auc": {
+   "final": 0.9547857874903904,
+   "std": 0.003772094361970586,
+   "n": 5
+  },
+  "ctu-hostip/mlp/test_f1": {
+   "final": 0.6174117269183886,
+   "std": 0.02544154085552891,
+   "n": 5
+  },
+  "ctu-hostip/mlp/test_roc_auc": {
+   "final": 0.9963985346643215,
+   "std": 0.0007789562171134023,
+   "n": 5
+  },
+  "ctu-hostip/xgboost/test_f1": {
+   "final": 0.6137063865898816,
+   "std": 0.012080118608414226,
+   "n": 5
+  },
+  "ctu-hostip/xgboost/test_roc_auc": {
+   "final": 0.9906898147531382,
+   "std": 0.0004237345074574761,
+   "n": 5
+  },
+  "ctu-gnn-ip/test_f1": {
+   "final": 0.843566807103189
+  },
+  "ctu-gnn-ip/test_roc_auc": {
+   "final": 0.9916145828934202
+  },
+  "ctu-gnn-ip/test_precision": {
+   "final": 0.8722717734318842
+  },
+  "ctu-gnn-ip/test_recall": {
+   "final": 0.8166909115053329
+  },
+  "ctu-gnn-ip/train_f1": {
+   "final": 0.5519477810564491
+  },
+  "ctu-gnn-ip/val_f1": {
+   "final": 0.6745267624020889,
+   "best": 0.764802554350378,
+   "best_step": 6
+  },
+  "ctu-gnn-ip/epochs_run": {
+   "final": 21
+  },
+  "ctu-gnn-iso/test_f1": {
+   "final": 0.639107531440808
+  },
+  "ctu-gnn-iso/test_roc_auc": {
+   "final": 0.9279961682401365
+  },
+  "ctu-gnn-iso/test_precision": {
+   "final": 0.7048621345939002
+  },
+  "ctu-gnn-iso/test_recall": {
+   "final": 0.584574246548883
+  },
+  "ctu-gnn-iso/train_f1": {
+   "final": 0.3437551274296364
+  },
+  "ctu-gnn-iso/val_f1": {
+   "final": 0.6759899044230213,
+   "best": 0.7329242621041788,
+   "best_step": 16
+  },
+  "ctu-gnn-iso/epochs_run": {
+   "final": 31
+  },
+  "ctu-gnn-ipport/test_f1": {
+   "final": 0.6752562861991109
+  },
+  "ctu-gnn-ipport/test_roc_auc": {
+   "final": 0.9465485883598992
+  },
+  "ctu-gnn-ipport/test_precision": {
+   "final": 0.8054819040290405
+  },
+  "ctu-gnn-ipport/test_recall": {
+   "final": 0.5812785581061259
+  },
+  "ctu-gnn-ipport/train_f1": {
+   "final": 0.528494611685073
+  },
+  "ctu-gnn-ipport/val_f1": {
+   "final": 0.6752788713910761,
+   "best": 0.7587876530564738,
+   "best_step": 17
+  },
+  "ctu-gnn-ipport/epochs_run": {
+   "final": 32
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/tabular/20261014_211846_nf-ton-iot-v3_host-ipport-w10000",
+  "CoSHARE2:results/tabular/20261014_214828_nf-ton-iot-v3_window-w10000",
+  "CoSHARE2:results/tabular/20261014_224700_nf-ton-iot-v3_host-ip-w10000",
+  "CoSHARE2:results/tabular/20261014_233840_ctu13_host-ip-w10000",
+  "CoSHARE2:results/runs/20261015_000250_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_42",
+  "CoSHARE2:results/runs/20261015_003557_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_42",
+  "CoSHARE2:results/runs/20261015_010337_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_42"
+ ]
+}

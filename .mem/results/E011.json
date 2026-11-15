@@ -1,0 +1,255 @@
+{
+ "id": "E011",
+ "runs": [
+  {
+   "dir": "results/tabular/20261013_124122_ctu13",
+   "started": "2026-10-13 12:41:22",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "ctu13",
+    "context": "none",
+    "node_key": "ip",
+    "context_window": 10000,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 36
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.4840108057469873,
+     "std": 0.026512240375617335,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.93662617530403,
+     "std": 0.018070478401502426,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.5307652007777344,
+     "std": 0.0003651496841815611,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9590138763995917,
+     "std": 0.0028920872318780226,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (1 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "542b225",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/tabular/20261013_124122_ctu13",
+   "label": "ctu-plain"
+  },
+  {
+   "dir": "results/tabular/20261013_130000_ctu13_window-w10000",
+   "started": "2026-10-13 13:00:00",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "ctu13",
+    "context": "window",
+    "node_key": "ip",
+    "context_window": 10000,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 72
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.21717376697562224,
+     "std": 0.02034998983940673,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.6546964912911164,
+     "std": 0.004939620330002258,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.40518265306038037,
+     "std": 0.16767310368112254,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9536575420595614,
+     "std": 0.003986133466363734,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (1 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "542b225",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/tabular/20261013_130000_ctu13_window-w10000",
+   "label": "ctu-window"
+  },
+  {
+   "dir": "results/runs/20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42",
+   "started": "2026-10-13 13:26:10",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.0
+    },
+    "test_roc_auc": {
+     "final": 0.819117177427737
+    },
+    "test_precision": {
+     "final": 0.0
+    },
+    "test_recall": {
+     "final": 0.0
+    },
+    "train_f1": {
+     "final": 0.00023292377569440398
+    },
+    "val_f1": {
+     "final": 0.0,
+     "best": 0.0,
+     "best_step": 1
+    },
+    "epochs_run": {
+     "final": 16
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (10 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (9 KB)"
+   ],
+   "log_tail": "2026-10-13 13:53:53,627 - __main__ - INFO - Saved checkpoint: results/runs/20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42/best_checkpoint.pt",
+   "sha": "542b225",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42",
+   "label": "ctu-gnn-ip"
+  }
+ ],
+ "sha": "542b225",
+ "host": "CoSHARE2",
+ "started": "2026-10-13 12:41:22",
+ "status": "finished",
+ "config": {
+  "runs": 3
+ },
+ "metrics": {
+  "ctu-plain/mlp/test_f1": {
+   "final": 0.4840108057469873,
+   "std": 0.026512240375617335,
+   "n": 5
+  },
+  "ctu-plain/mlp/test_roc_auc": {
+   "final": 0.93662617530403,
+   "std": 0.018070478401502426,
+   "n": 5
+  },
+  "ctu-plain/xgboost/test_f1": {
+   "final": 0.5307652007777344,
+   "std": 0.0003651496841815611,
+   "n": 5
+  },
+  "ctu-plain/xgboost/test_roc_auc": {
+   "final": 0.9590138763995917,
+   "std": 0.0028920872318780226,
+   "n": 5
+  },
+  "ctu-window/mlp/test_f1": {
+   "final": 0.21717376697562224,
+   "std": 0.02034998983940673,
+   "n": 5
+  },
+  "ctu-window/mlp/test_roc_auc": {
+   "final": 0.6546964912911164,
+   "std": 0.004939620330002258,
+   "n": 5
+  },
+  "ctu-window/xgboost/test_f1": {
+   "final": 0.40518265306038037,
+   "std": 0.16767310368112254,
+   "n": 5
+  },
+  "ctu-window/xgboost/test_roc_auc": {
+   "final": 0.9536575420595614,
+   "std": 0.003986133466363734,
+   "n": 5
+  },
+  "ctu-gnn-ip/test_f1": {
+   "final": 0.0
+  },
+  "ctu-gnn-ip/test_roc_auc": {
+   "final": 0.819117177427737
+  },
+  "ctu-gnn-ip/test_precision": {
+   "final": 0.0
+  },
+  "ctu-gnn-ip/test_recall": {
+   "final": 0.0
+  },
+  "ctu-gnn-ip/train_f1": {
+   "final": 0.00023292377569440398
+  },
+  "ctu-gnn-ip/val_f1": {
+   "final": 0.0,
+   "best": 0.0,
+   "best_step": 1
+  },
+  "ctu-gnn-ip/epochs_run": {
+   "final": 16
+  }
+ },
+ "artifacts": [
+  "CoSHARE2:results/tabular/20261013_124122_ctu13",
+  "CoSHARE2:results/tabular/20261013_130000_ctu13_window-w10000",
+  "CoSHARE2:results/runs/20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42"
+ ]
+}

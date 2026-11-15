@@ -1,0 +1,176 @@
+{
+ "id": "E002",
+ "runs": [
+  {
+   "dir": "results/tabular/20261007_175701_nf-unsw-nb15-v3",
+   "started": "2026-10-07 17:57:01",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "nf-unsw-nb15-v3",
+    "context": null,
+    "node_key": null,
+    "context_window": null,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 44
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.9985244280205249,
+     "std": 9.486195942112695e-05,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.9999747895931475,
+     "std": 2.294398059124989e-06,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.9995434419966023,
+     "std": 1.009812699202169e-05,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9999990153081996,
+     "std": 1.3930524089388262e-07,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (3 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "91883fd",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/tabular/20261007_175701_nf-unsw-nb15-v3",
+   "label": "unsw"
+  },
+  {
+   "dir": "results/tabular/20261007_180433_nf-ton-iot-v3",
+   "started": "2026-10-07 18:04:33",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "context": null,
+    "node_key": null,
+    "context_window": null,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 44
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.7345143762372114,
+     "std": 0.017520003248387733,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.8490201499127276,
+     "std": 0.03706099002300728,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.871691862584733,
+     "std": 0.002878476142018515,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9369599070785395,
+     "std": 0.018597933604153773,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (2 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "91883fd",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/tabular/20261007_180433_nf-ton-iot-v3",
+   "label": "ton"
+  }
+ ],
+ "sha": "91883fd",
+ "host": "CoShareStation1",
+ "started": "2026-10-07 17:57:01",
+ "status": "finished",
+ "config": {
+  "runs": 2
+ },
+ "metrics": {
+  "unsw/mlp/test_f1": {
+   "final": 0.9985244280205249,
+   "std": 9.486195942112695e-05,
+   "n": 5
+  },
+  "unsw/mlp/test_roc_auc": {
+   "final": 0.9999747895931475,
+   "std": 2.294398059124989e-06,
+   "n": 5
+  },
+  "unsw/xgboost/test_f1": {
+   "final": 0.9995434419966023,
+   "std": 1.009812699202169e-05,
+   "n": 5
+  },
+  "unsw/xgboost/test_roc_auc": {
+   "final": 0.9999990153081996,
+   "std": 1.3930524089388262e-07,
+   "n": 5
+  },
+  "ton/mlp/test_f1": {
+   "final": 0.7345143762372114,
+   "std": 0.017520003248387733,
+   "n": 5
+  },
+  "ton/mlp/test_roc_auc": {
+   "final": 0.8490201499127276,
+   "std": 0.03706099002300728,
+   "n": 5
+  },
+  "ton/xgboost/test_f1": {
+   "final": 0.871691862584733,
+   "std": 0.002878476142018515,
+   "n": 5
+  },
+  "ton/xgboost/test_roc_auc": {
+   "final": 0.9369599070785395,
+   "std": 0.018597933604153773,
+   "n": 5
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/tabular/20261007_175701_nf-unsw-nb15-v3",
+  "CoShareStation1:results/tabular/20261007_180433_nf-ton-iot-v3"
+ ]
+}

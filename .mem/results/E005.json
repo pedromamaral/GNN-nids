@@ -1,0 +1,253 @@
+{
+ "id": "E005",
+ "runs": [
+  {
+   "dir": "results/runs/20261007_181413_nf-unsw-nb15-v3_gcn_k_5_seed_42",
+   "started": "2026-10-07 18:14:13",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-unsw-nb15-v3",
+    "model": "gcn",
+    "run_id": "20261007_181413_nf-unsw-nb15-v3_gcn_k_5_seed_42",
+    "seed": 42,
+    "window_size": 1000,
+    "hidden_layers": 1,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.9747157190635451
+    },
+    "test_roc_auc": {
+     "final": 0.9987244342174058
+    },
+    "test_precision": {
+     "final": 0.9813876031641074
+    },
+    "test_recall": {
+     "final": 0.9681339389253962
+    },
+    "train_f1": {
+     "final": 0.9659092246319679
+    },
+    "val_f1": {
+     "final": 0.9706467025493776,
+     "best": 0.9756697146533106,
+     "best_step": 15
+    },
+    "epochs_run": {
+     "final": 30
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (40 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (19 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (4091 KB)"
+   ],
+   "log_tail": "2026-10-07 18:23:57,948 - __main__ - INFO - Saved checkpoint: results/runs/20261007_181413_nf-unsw-nb15-v3_gcn_k_5_seed_42/best_checkpoint.pt",
+   "sha": "91883fd",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261007_181413_nf-unsw-nb15-v3_gcn_k_5_seed_42",
+   "label": "unsw-gcn"
+  },
+  {
+   "dir": "results/runs/20261007_193719_nf-ton-iot-v3_gcn_k_5_seed_42",
+   "started": "2026-10-07 19:37:19",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "model": "gcn",
+    "run_id": "20261007_193719_nf-ton-iot-v3_gcn_k_5_seed_42",
+    "seed": 42,
+    "window_size": 1000,
+    "hidden_layers": 1,
+    "epochs": 30,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.8123238238317186
+    },
+    "test_roc_auc": {
+     "final": 0.9050046599781933
+    },
+    "test_precision": {
+     "final": 0.8964407808568969
+    },
+    "test_recall": {
+     "final": 0.7426387807792119
+    },
+    "train_f1": {
+     "final": 0.7693254904009997
+    },
+    "val_f1": {
+     "final": 0.9382464610323548,
+     "best": 0.958863338797276,
+     "best_step": 10
+    },
+    "epochs_run": {
+     "final": 25
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (40 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (16 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (48175 KB)"
+   ],
+   "log_tail": "2026-10-07 21:31:02,305 - __main__ - INFO - Saved checkpoint: results/runs/20261007_193719_nf-ton-iot-v3_gcn_k_5_seed_42/best_checkpoint.pt",
+   "sha": "2654ad9",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261007_193719_nf-ton-iot-v3_gcn_k_5_seed_42",
+   "label": "ton-gcn"
+  },
+  {
+   "dir": "results/runs/20261008_164027_nf-unsw-nb15-v3_gat_k_5_seed_42",
+   "started": "2026-10-08 16:40:27",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-unsw-nb15-v3",
+    "model": "gat",
+    "run_id": "20261008_164027_nf-unsw-nb15-v3_gat_k_5_seed_42",
+    "seed": 42,
+    "window_size": 1000,
+    "hidden_layers": 1,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.9864187667949742
+    },
+    "test_roc_auc": {
+     "final": 0.999082499000029
+    },
+    "test_precision": {
+     "final": 0.9884527679394498
+    },
+    "test_recall": {
+     "final": 0.9843931194433707
+    },
+    "train_f1": {
+     "final": 0.9801953496007411
+    },
+    "val_f1": {
+     "final": 0.9864613629883091,
+     "best": 0.9871699665253802,
+     "best_step": 42
+    },
+    "epochs_run": {
+     "final": 57
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (44 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (34 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (5 KB)"
+   ],
+   "log_tail": "2026-10-08 17:38:20,325 - __main__ - INFO - Saved checkpoint: results/runs/20261008_164027_nf-unsw-nb15-v3_gat_k_5_seed_42/best_checkpoint.pt",
+   "sha": "4a1ed9a",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/runs/20261008_164027_nf-unsw-nb15-v3_gat_k_5_seed_42",
+   "label": "unsw-gat"
+  }
+ ],
+ "sha": "91883fd",
+ "host": "CoSHARE2,CoShareStation1",
+ "started": "2026-10-07 18:14:13",
+ "status": "finished",
+ "config": {
+  "runs": 3
+ },
+ "metrics": {
+  "unsw-gcn/test_f1": {
+   "final": 0.9747157190635451
+  },
+  "unsw-gcn/test_roc_auc": {
+   "final": 0.9987244342174058
+  },
+  "unsw-gcn/test_precision": {
+   "final": 0.9813876031641074
+  },
+  "unsw-gcn/test_recall": {
+   "final": 0.9681339389253962
+  },
+  "unsw-gcn/train_f1": {
+   "final": 0.9659092246319679
+  },
+  "unsw-gcn/val_f1": {
+   "final": 0.9706467025493776,
+   "best": 0.9756697146533106,
+   "best_step": 15
+  },
+  "unsw-gcn/epochs_run": {
+   "final": 30
+  },
+  "ton-gcn/test_f1": {
+   "final": 0.8123238238317186
+  },
+  "ton-gcn/test_roc_auc": {
+   "final": 0.9050046599781933
+  },
+  "ton-gcn/test_precision": {
+   "final": 0.8964407808568969
+  },
+  "ton-gcn/test_recall": {
+   "final": 0.7426387807792119
+  },
+  "ton-gcn/train_f1": {
+   "final": 0.7693254904009997
+  },
+  "ton-gcn/val_f1": {
+   "final": 0.9382464610323548,
+   "best": 0.958863338797276,
+   "best_step": 10
+  },
+  "ton-gcn/epochs_run": {
+   "final": 25
+  },
+  "unsw-gat/test_f1": {
+   "final": 0.9864187667949742
+  },
+  "unsw-gat/test_roc_auc": {
+   "final": 0.999082499000029
+  },
+  "unsw-gat/test_precision": {
+   "final": 0.9884527679394498
+  },
+  "unsw-gat/test_recall": {
+   "final": 0.9843931194433707
+  },
+  "unsw-gat/train_f1": {
+   "final": 0.9801953496007411
+  },
+  "unsw-gat/val_f1": {
+   "final": 0.9864613629883091,
+   "best": 0.9871699665253802,
+   "best_step": 42
+  },
+  "unsw-gat/epochs_run": {
+   "final": 57
+  }
+ },
+ "artifacts": [
+  "CoSHARE2:results/runs/20261007_181413_nf-unsw-nb15-v3_gcn_k_5_seed_42",
+  "CoSHARE2:results/runs/20261007_193719_nf-ton-iot-v3_gcn_k_5_seed_42",
+  "CoShareStation1:results/runs/20261008_164027_nf-unsw-nb15-v3_gat_k_5_seed_42"
+ ]
+}

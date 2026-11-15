@@ -1,0 +1,490 @@
+{
+ "id": "E008",
+ "runs": [
+  {
+   "dir": "results/runs/20261012_185500_nf-unsw-nb15-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+   "started": "2026-10-12 18:55:00",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-unsw-nb15-v3",
+    "model": "egraphsage",
+    "run_id": "20261012_185500_nf-unsw-nb15-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.9973281104542211
+    },
+    "test_roc_auc": {
+     "final": 0.9999491680581185
+    },
+    "test_precision": {
+     "final": 0.9981849422811645
+    },
+    "test_recall": {
+     "final": 0.9964727483571705
+    },
+    "train_f1": {
+     "final": 0.9954241215842656
+    },
+    "val_f1": {
+     "final": 0.9963983678679704,
+     "best": 0.9976145637162586,
+     "best_step": 40
+    },
+    "epochs_run": {
+     "final": 50
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (175 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (31 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (12 KB)"
+   ],
+   "log_tail": "2026-10-12 19:04:33,793 - __main__ - INFO - Saved checkpoint: results/runs/20261012_185500_nf-unsw-nb15-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42/best_checkpoint.pt",
+   "sha": "ceab5ca",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/runs/20261012_185500_nf-unsw-nb15-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+   "label": "unsw-ipport"
+  },
+  {
+   "dir": "results/runs/20261012_190436_nf-unsw-nb15-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+   "started": "2026-10-12 19:04:36",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-unsw-nb15-v3",
+    "model": "egraphsage",
+    "run_id": "20261012_190436_nf-unsw-nb15-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.9387617360282509
+    },
+    "test_roc_auc": {
+     "final": 0.9992118006386754
+    },
+    "test_precision": {
+     "final": 0.9366507131003632
+    },
+    "test_recall": {
+     "final": 0.9408822960958639
+    },
+    "train_f1": {
+     "final": 0.968149238144966
+    },
+    "val_f1": {
+     "final": 0.9434105853954362,
+     "best": 0.9640727541146212,
+     "best_step": 40
+    },
+    "epochs_run": {
+     "final": 50
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (175 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (30 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-12 19:14:39,895 - __main__ - INFO - Saved checkpoint: results/runs/20261012_190436_nf-unsw-nb15-v3_egraphsage_endpoint_ip_w10000_L2_seed_42/best_checkpoint.pt",
+   "sha": "ceab5ca",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/runs/20261012_190436_nf-unsw-nb15-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+   "label": "unsw-ip"
+  },
+  {
+   "dir": "results/runs/20261012_191442_nf-unsw-nb15-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42",
+   "started": "2026-10-12 19:14:42",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-unsw-nb15-v3",
+    "model": "egraphsage",
+    "run_id": "20261012_191442_nf-unsw-nb15-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.99753581523446
+    },
+    "test_roc_auc": {
+     "final": 0.9999477703857341
+    },
+    "test_precision": {
+     "final": 0.9975117166739141
+    },
+    "test_recall": {
+     "final": 0.9975599149594124
+    },
+    "train_f1": {
+     "final": 0.99086068691124
+    },
+    "val_f1": {
+     "final": 0.9966408180462087,
+     "best": 0.9974452554744526,
+     "best_step": 36
+    },
+    "epochs_run": {
+     "final": 50
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (175 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (30 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (11 KB)"
+   ],
+   "log_tail": "2026-10-12 19:24:31,350 - __main__ - INFO - Saved checkpoint: results/runs/20261012_191442_nf-unsw-nb15-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42/best_checkpoint.pt",
+   "sha": "ceab5ca",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/runs/20261012_191442_nf-unsw-nb15-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42",
+   "label": "unsw-isolated"
+  },
+  {
+   "dir": "results/runs/20261012_191928_nf-ton-iot-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+   "started": "2026-10-12 19:19:28",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "model": "egraphsage",
+    "run_id": "20261012_191928_nf-ton-iot-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.8990473014385117
+    },
+    "test_roc_auc": {
+     "final": 0.9180928387103232
+    },
+    "test_precision": {
+     "final": 0.8737178580768841
+    },
+    "test_recall": {
+     "final": 0.9258892140651168
+    },
+    "train_f1": {
+     "final": 0.8357260345021
+    },
+    "val_f1": {
+     "final": 0.8944290363563236,
+     "best": 0.9048002750782752,
+     "best_step": 7
+    },
+    "epochs_run": {
+     "final": 22
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (175 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (14 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-12 21:41:54,981 - __main__ - INFO - Saved checkpoint: results/runs/20261012_191928_nf-ton-iot-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42/best_checkpoint.pt",
+   "sha": "ceab5ca",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261012_191928_nf-ton-iot-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+   "label": "ton-ipport"
+  },
+  {
+   "dir": "results/runs/20261012_214159_nf-ton-iot-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+   "started": "2026-10-12 21:41:59",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "model": "egraphsage",
+    "run_id": "20261012_214159_nf-ton-iot-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.9372175987736893
+    },
+    "test_roc_auc": {
+     "final": 0.9437712300907184
+    },
+    "test_precision": {
+     "final": 0.8951418325866131
+    },
+    "test_recall": {
+     "final": 0.9834439698669046
+    },
+    "train_f1": {
+     "final": 0.8394152443850553
+    },
+    "val_f1": {
+     "final": 0.8924761531991002,
+     "best": 0.9388104161340592,
+     "best_step": 25
+    },
+    "epochs_run": {
+     "final": 40
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (175 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (25 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-13 02:35:33,241 - __main__ - INFO - Saved checkpoint: results/runs/20261012_214159_nf-ton-iot-v3_egraphsage_endpoint_ip_w10000_L2_seed_42/best_checkpoint.pt",
+   "sha": "31198c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261012_214159_nf-ton-iot-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+   "label": "ton-ip"
+  },
+  {
+   "dir": "results/runs/20261013_023537_nf-ton-iot-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42",
+   "started": "2026-10-13 02:35:37",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "nf-ton-iot-v3",
+    "model": "egraphsage",
+    "run_id": "20261013_023537_nf-ton-iot-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42",
+    "seed": 42,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.727034029613287
+    },
+    "test_roc_auc": {
+     "final": 0.9146494724933867
+    },
+    "test_precision": {
+     "final": 0.9210954649532674
+    },
+    "test_recall": {
+     "final": 0.6005143736880421
+    },
+    "train_f1": {
+     "final": 0.8308693477097169
+    },
+    "val_f1": {
+     "final": 0.9285322504779704,
+     "best": 0.9610659240150237,
+     "best_step": 17
+    },
+    "epochs_run": {
+     "final": 32
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (175 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (20 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-13 03:46:33,771 - __main__ - INFO - Saved checkpoint: results/runs/20261013_023537_nf-ton-iot-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42/best_checkpoint.pt",
+   "sha": "31198c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261013_023537_nf-ton-iot-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42",
+   "label": "ton-isolated"
+  }
+ ],
+ "sha": "ceab5ca",
+ "host": "CoSHARE2,CoShareStation1",
+ "started": "2026-10-12 18:55:00",
+ "status": "finished",
+ "config": {
+  "runs": 6
+ },
+ "metrics": {
+  "unsw-ipport/test_f1": {
+   "final": 0.9973281104542211
+  },
+  "unsw-ipport/test_roc_auc": {
+   "final": 0.9999491680581185
+  },
+  "unsw-ipport/test_precision": {
+   "final": 0.9981849422811645
+  },
+  "unsw-ipport/test_recall": {
+   "final": 0.9964727483571705
+  },
+  "unsw-ipport/train_f1": {
+   "final": 0.9954241215842656
+  },
+  "unsw-ipport/val_f1": {
+   "final": 0.9963983678679704,
+   "best": 0.9976145637162586,
+   "best_step": 40
+  },
+  "unsw-ipport/epochs_run": {
+   "final": 50
+  },
+  "unsw-ip/test_f1": {
+   "final": 0.9387617360282509
+  },
+  "unsw-ip/test_roc_auc": {
+   "final": 0.9992118006386754
+  },
+  "unsw-ip/test_precision": {
+   "final": 0.9366507131003632
+  },
+  "unsw-ip/test_recall": {
+   "final": 0.9408822960958639
+  },
+  "unsw-ip/train_f1": {
+   "final": 0.968149238144966
+  },
+  "unsw-ip/val_f1": {
+   "final": 0.9434105853954362,
+   "best": 0.9640727541146212,
+   "best_step": 40
+  },
+  "unsw-ip/epochs_run": {
+   "final": 50
+  },
+  "unsw-isolated/test_f1": {
+   "final": 0.99753581523446
+  },
+  "unsw-isolated/test_roc_auc": {
+   "final": 0.9999477703857341
+  },
+  "unsw-isolated/test_precision": {
+   "final": 0.9975117166739141
+  },
+  "unsw-isolated/test_recall": {
+   "final": 0.9975599149594124
+  },
+  "unsw-isolated/train_f1": {
+   "final": 0.99086068691124
+  },
+  "unsw-isolated/val_f1": {
+   "final": 0.9966408180462087,
+   "best": 0.9974452554744526,
+   "best_step": 36
+  },
+  "unsw-isolated/epochs_run": {
+   "final": 50
+  },
+  "ton-ipport/test_f1": {
+   "final": 0.8990473014385117
+  },
+  "ton-ipport/test_roc_auc": {
+   "final": 0.9180928387103232
+  },
+  "ton-ipport/test_precision": {
+   "final": 0.8737178580768841
+  },
+  "ton-ipport/test_recall": {
+   "final": 0.9258892140651168
+  },
+  "ton-ipport/train_f1": {
+   "final": 0.8357260345021
+  },
+  "ton-ipport/val_f1": {
+   "final": 0.8944290363563236,
+   "best": 0.9048002750782752,
+   "best_step": 7
+  },
+  "ton-ipport/epochs_run": {
+   "final": 22
+  },
+  "ton-ip/test_f1": {
+   "final": 0.9372175987736893
+  },
+  "ton-ip/test_roc_auc": {
+   "final": 0.9437712300907184
+  },
+  "ton-ip/test_precision": {
+   "final": 0.8951418325866131
+  },
+  "ton-ip/test_recall": {
+   "final": 0.9834439698669046
+  },
+  "ton-ip/train_f1": {
+   "final": 0.8394152443850553
+  },
+  "ton-ip/val_f1": {
+   "final": 0.8924761531991002,
+   "best": 0.9388104161340592,
+   "best_step": 25
+  },
+  "ton-ip/epochs_run": {
+   "final": 40
+  },
+  "ton-isolated/test_f1": {
+   "final": 0.727034029613287
+  },
+  "ton-isolated/test_roc_auc": {
+   "final": 0.9146494724933867
+  },
+  "ton-isolated/test_precision": {
+   "final": 0.9210954649532674
+  },
+  "ton-isolated/test_recall": {
+   "final": 0.6005143736880421
+  },
+  "ton-isolated/train_f1": {
+   "final": 0.8308693477097169
+  },
+  "ton-isolated/val_f1": {
+   "final": 0.9285322504779704,
+   "best": 0.9610659240150237,
+   "best_step": 17
+  },
+  "ton-isolated/epochs_run": {
+   "final": 32
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/runs/20261012_185500_nf-unsw-nb15-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+  "CoShareStation1:results/runs/20261012_190436_nf-unsw-nb15-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+  "CoShareStation1:results/runs/20261012_191442_nf-unsw-nb15-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42",
+  "CoSHARE2:results/runs/20261012_191928_nf-ton-iot-v3_egraphsage_endpoint_ipport_w10000_L2_seed_42",
+  "CoSHARE2:results/runs/20261012_214159_nf-ton-iot-v3_egraphsage_endpoint_ip_w10000_L2_seed_42",
+  "CoSHARE2:results/runs/20261013_023537_nf-ton-iot-v3_egraphsage_endpoint_isolated_w10000_L2_seed_42"
+ ]
+}

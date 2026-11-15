@@ -1,0 +1,113 @@
+{
+ "id": "E001",
+ "runs": [
+  {
+   "dir": "results/tabular/20261007_160105_nf-unsw-nb15-v3",
+   "started": "2026-10-07 16:01:05",
+   "status": "finished",
+   "kind": "tabular",
+   "config": {
+    "dataset": "nf-unsw-nb15-v3",
+    "context": null,
+    "node_key": null,
+    "context_window": null,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "models": [
+     "xgboost",
+     "mlp"
+    ],
+    "max_flows": null,
+    "device": "auto",
+    "num_features": 46
+   },
+   "metrics": {
+    "mlp/test_f1": {
+     "final": 0.9992005044155003,
+     "std": 3.125800308836512e-05,
+     "n": 5
+    },
+    "mlp/test_roc_auc": {
+     "final": 0.9999840894856462,
+     "std": 1.8058971689767455e-06,
+     "n": 5
+    },
+    "xgboost/test_f1": {
+     "final": 0.9999299406327944,
+     "std": 1.0106804292170673e-05,
+     "n": 5
+    },
+    "xgboost/test_roc_auc": {
+     "final": 0.9999999970451018,
+     "std": 3.925465000707788e-10,
+     "n": 5
+    }
+   },
+   "artifacts": [
+    "config.json (2 KB)",
+    "per_class.csv (3 KB)",
+    "results.csv (3 KB)",
+    "summary.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "9fb7b37",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/tabular/20261007_160105_nf-unsw-nb15-v3",
+   "label": "unsw-with-ttl"
+  }
+ ],
+ "sha": "9fb7b37",
+ "host": "CoSHARE2",
+ "started": "2026-10-07 16:01:05",
+ "status": "finished",
+ "config": {
+  "dataset": "nf-unsw-nb15-v3",
+  "context": null,
+  "node_key": null,
+  "context_window": null,
+  "seeds": [
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "models": [
+   "xgboost",
+   "mlp"
+  ],
+  "max_flows": null,
+  "device": "auto",
+  "num_features": 46
+ },
+ "metrics": {
+  "mlp/test_f1": {
+   "final": 0.9992005044155003,
+   "std": 3.125800308836512e-05,
+   "n": 5
+  },
+  "mlp/test_roc_auc": {
+   "final": 0.9999840894856462,
+   "std": 1.8058971689767455e-06,
+   "n": 5
+  },
+  "xgboost/test_f1": {
+   "final": 0.9999299406327944,
+   "std": 1.0106804292170673e-05,
+   "n": 5
+  },
+  "xgboost/test_roc_auc": {
+   "final": 0.9999999970451018,
+   "std": 3.925465000707788e-10,
+   "n": 5
+  }
+ },
+ "artifacts": [
+  "CoSHARE2:results/tabular/20261007_160105_nf-unsw-nb15-v3"
+ ]
+}

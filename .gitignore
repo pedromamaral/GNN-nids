@@ -143,3 +143,8 @@ checkpoints/
 .venv-test/
 # Literature-review raw harvest (regenerate with docs/lit-graph/gnn-nids/expand.py)
 docs/lit-graph/gnn-nids/raw/harvest_all.json
+
+# Summarised results behind every number in .mem (small JSON, kept as backup; raw results/ stay ignored)
+!.mem/results/
+.mem/results/*
+!.mem/results/*.json

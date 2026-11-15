@@ -1,0 +1,248 @@
+{
+ "id": "E006",
+ "runs": [
+  {
+   "dir": "results/pilot/decomposition",
+   "started": null,
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "ton/gcn/0.05/structure_effect_mean": {
+     "final": 7.677464645750032e-06,
+     "n": 1
+    },
+    "ton/gcn/0.05/adaptive_gain_mean": {
+     "final": -0.00137230756254908,
+     "n": 1
+    },
+    "ton/gcn/0.1/structure_effect_mean": {
+     "final": 0.00017595156492923543,
+     "n": 1
+    },
+    "ton/gcn/0.1/adaptive_gain_mean": {
+     "final": 0.005569871448951436,
+     "n": 1
+    },
+    "ton/gcn/0.25/structure_effect_mean": {
+     "final": 0.00017577652126095,
+     "n": 1
+    },
+    "ton/gcn/0.25/adaptive_gain_mean": {
+     "final": 0.01896012448694799,
+     "n": 1
+    },
+    "ton/gcn/0.5/structure_effect_mean": {
+     "final": -0.00023057021328784998,
+     "n": 1
+    },
+    "ton/gcn/0.5/adaptive_gain_mean": {
+     "final": 0.016901924238612552,
+     "n": 1
+    },
+    "unsw/gcn/0.05/structure_effect_mean": {
+     "final": 0.0014903329753507498,
+     "n": 1
+    },
+    "unsw/gcn/0.05/adaptive_gain_mean": {
+     "final": 0.0016522982905956551,
+     "n": 1
+    },
+    "unsw/gcn/0.1/structure_effect_mean": {
+     "final": 0.0023764596680088,
+     "n": 1
+    },
+    "unsw/gcn/0.1/adaptive_gain_mean": {
+     "final": 0.003835307152064371,
+     "n": 1
+    },
+    "unsw/gcn/0.25/structure_effect_mean": {
+     "final": 0.0017021132672209501,
+     "n": 1
+    },
+    "unsw/gcn/0.25/adaptive_gain_mean": {
+     "final": 0.008769891405525365,
+     "n": 1
+    },
+    "unsw/gcn/0.5/structure_effect_mean": {
+     "final": -0.0044618234863398505,
+     "n": 1
+    },
+    "unsw/gcn/0.5/adaptive_gain_mean": {
+     "final": -0.011668471370202202,
+     "n": 1
+    }
+   },
+   "artifacts": [
+    "decomposition_effects.csv (4 KB)",
+    "decomposition_summary.csv (11 KB)",
+    "go_no_go.csv (1 KB)"
+   ],
+   "log_tail": null,
+   "sha": null,
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/pilot/decomposition",
+   "label": "gpu2-unsw-gcn+ton-gcn"
+  },
+  {
+   "dir": "results/pilot/decomposition",
+   "started": null,
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "unsw/gat/0.05/structure_effect_mean": {
+     "final": 0.0003391718511085,
+     "n": 1
+    },
+    "unsw/gat/0.05/adaptive_gain_mean": {
+     "final": 0.00046053276597168846,
+     "n": 1
+    },
+    "unsw/gat/0.1/structure_effect_mean": {
+     "final": 0.0005632614869628,
+     "n": 1
+    },
+    "unsw/gat/0.1/adaptive_gain_mean": {
+     "final": 0.003834595524709994,
+     "n": 1
+    },
+    "unsw/gat/0.25/structure_effect_mean": {
+     "final": 0.0009237596481528,
+     "n": 1
+    },
+    "unsw/gat/0.25/adaptive_gain_mean": {
+     "final": 0.0025940872626252776,
+     "n": 1
+    },
+    "unsw/gat/0.5/structure_effect_mean": {
+     "final": -0.0020910526549952997,
+     "n": 1
+    },
+    "unsw/gat/0.5/adaptive_gain_mean": {
+     "final": 0.0021876093148874495,
+     "n": 1
+    }
+   },
+   "artifacts": [
+    "decomposition_effects.csv (1 KB)",
+    "decomposition_summary.csv (5 KB)",
+    "go_no_go.csv (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": null,
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/pilot/decomposition",
+   "label": "gpu1-unsw-gat"
+  }
+ ],
+ "sha": null,
+ "host": "CoSHARE2,CoShareStation1",
+ "started": null,
+ "status": "finished",
+ "config": {
+  "runs": 2
+ },
+ "metrics": {
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.05/structure_effect_mean": {
+   "final": 7.677464645750032e-06,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.05/adaptive_gain_mean": {
+   "final": -0.00137230756254908,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.1/structure_effect_mean": {
+   "final": 0.00017595156492923543,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.1/adaptive_gain_mean": {
+   "final": 0.005569871448951436,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.25/structure_effect_mean": {
+   "final": 0.00017577652126095,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.25/adaptive_gain_mean": {
+   "final": 0.01896012448694799,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.5/structure_effect_mean": {
+   "final": -0.00023057021328784998,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/ton/gcn/0.5/adaptive_gain_mean": {
+   "final": 0.016901924238612552,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.05/structure_effect_mean": {
+   "final": 0.0014903329753507498,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.05/adaptive_gain_mean": {
+   "final": 0.0016522982905956551,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.1/structure_effect_mean": {
+   "final": 0.0023764596680088,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.1/adaptive_gain_mean": {
+   "final": 0.003835307152064371,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.25/structure_effect_mean": {
+   "final": 0.0017021132672209501,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.25/adaptive_gain_mean": {
+   "final": 0.008769891405525365,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.5/structure_effect_mean": {
+   "final": -0.0044618234863398505,
+   "n": 1
+  },
+  "gpu2-unsw-gcn+ton-gcn/unsw/gcn/0.5/adaptive_gain_mean": {
+   "final": -0.011668471370202202,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.05/structure_effect_mean": {
+   "final": 0.0003391718511085,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.05/adaptive_gain_mean": {
+   "final": 0.00046053276597168846,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.1/structure_effect_mean": {
+   "final": 0.0005632614869628,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.1/adaptive_gain_mean": {
+   "final": 0.003834595524709994,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.25/structure_effect_mean": {
+   "final": 0.0009237596481528,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.25/adaptive_gain_mean": {
+   "final": 0.0025940872626252776,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.5/structure_effect_mean": {
+   "final": -0.0020910526549952997,
+   "n": 1
+  },
+  "gpu1-unsw-gat/unsw/gat/0.5/adaptive_gain_mean": {
+   "final": 0.0021876093148874495,
+   "n": 1
+  }
+ },
+ "artifacts": [
+  "CoSHARE2:results/pilot/decomposition",
+  "CoShareStation1:results/pilot/decomposition"
+ ]
+}

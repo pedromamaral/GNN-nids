@@ -1,0 +1,196 @@
+{
+ "id": "E007",
+ "runs": [
+  {
+   "dir": "results/graph_ablation/20261008_183558",
+   "started": "2026-10-08 18:35:58",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "unsw/gat/-/knn/f1": {
+     "final": 0.9864187667949742,
+     "n": 1
+    },
+    "unsw/gat/-/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/none/f1": {
+     "final": 0.9949463882958836,
+     "n": 1
+    },
+    "unsw/gat/-/none/changed": {
+     "final": 0.0016635488337190991,
+     "n": 1
+    },
+    "unsw/gat/-/random/f1": {
+     "final": 0.14641516700744336,
+     "n": 3
+    },
+    "unsw/gat/-/random/changed": {
+     "final": 0.10288707807969673,
+     "n": 3
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (1 KB)"
+   ],
+   "log_tail": null,
+   "sha": "9eba80a",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/graph_ablation/20261008_183558",
+   "label": "knn-gpu1"
+  },
+  {
+   "dir": "results/graph_ablation/20261008_184200",
+   "started": "2026-10-08 18:42:00",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "unsw/gcn/-/knn/f1": {
+     "final": 0.9747157190635451,
+     "n": 1
+    },
+    "unsw/gcn/-/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/none/f1": {
+     "final": 0.9950451482236072,
+     "n": 1
+    },
+    "unsw/gcn/-/none/changed": {
+     "final": 0.003686441125801917,
+     "n": 1
+    },
+    "unsw/gcn/-/random/f1": {
+     "final": 0.20898325460605183,
+     "n": 3
+    },
+    "unsw/gcn/-/random/changed": {
+     "final": 0.11116677411740666,
+     "n": 3
+    },
+    "ton/gcn/-/knn/f1": {
+     "final": 0.8123238238317186,
+     "n": 1
+    },
+    "ton/gcn/-/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/none/f1": {
+     "final": 0.8135283284143989,
+     "n": 1
+    },
+    "ton/gcn/-/none/changed": {
+     "final": 0.012133424611540733,
+     "n": 1
+    },
+    "ton/gcn/-/random/f1": {
+     "final": 0.8150366024575918,
+     "n": 3
+    },
+    "ton/gcn/-/random/changed": {
+     "final": 0.2060162827919019,
+     "n": 3
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (2 KB)"
+   ],
+   "log_tail": null,
+   "sha": "9eba80a",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/graph_ablation/20261008_184200",
+   "label": "knn-gpu2"
+  }
+ ],
+ "sha": "9eba80a",
+ "host": "CoSHARE2,CoShareStation1",
+ "started": "2026-10-08 18:35:58",
+ "status": "finished",
+ "config": {
+  "runs": 2
+ },
+ "metrics": {
+  "knn-gpu1/unsw/gat/-/knn/f1": {
+   "final": 0.9864187667949742,
+   "n": 1
+  },
+  "knn-gpu1/unsw/gat/-/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "knn-gpu1/unsw/gat/-/none/f1": {
+   "final": 0.9949463882958836,
+   "n": 1
+  },
+  "knn-gpu1/unsw/gat/-/none/changed": {
+   "final": 0.0016635488337190991,
+   "n": 1
+  },
+  "knn-gpu1/unsw/gat/-/random/f1": {
+   "final": 0.14641516700744336,
+   "n": 3
+  },
+  "knn-gpu1/unsw/gat/-/random/changed": {
+   "final": 0.10288707807969673,
+   "n": 3
+  },
+  "knn-gpu2/unsw/gcn/-/knn/f1": {
+   "final": 0.9747157190635451,
+   "n": 1
+  },
+  "knn-gpu2/unsw/gcn/-/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "knn-gpu2/unsw/gcn/-/none/f1": {
+   "final": 0.9950451482236072,
+   "n": 1
+  },
+  "knn-gpu2/unsw/gcn/-/none/changed": {
+   "final": 0.003686441125801917,
+   "n": 1
+  },
+  "knn-gpu2/unsw/gcn/-/random/f1": {
+   "final": 0.20898325460605183,
+   "n": 3
+  },
+  "knn-gpu2/unsw/gcn/-/random/changed": {
+   "final": 0.11116677411740666,
+   "n": 3
+  },
+  "knn-gpu2/ton/gcn/-/knn/f1": {
+   "final": 0.8123238238317186,
+   "n": 1
+  },
+  "knn-gpu2/ton/gcn/-/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "knn-gpu2/ton/gcn/-/none/f1": {
+   "final": 0.8135283284143989,
+   "n": 1
+  },
+  "knn-gpu2/ton/gcn/-/none/changed": {
+   "final": 0.012133424611540733,
+   "n": 1
+  },
+  "knn-gpu2/ton/gcn/-/random/f1": {
+   "final": 0.8150366024575918,
+   "n": 3
+  },
+  "knn-gpu2/ton/gcn/-/random/changed": {
+   "final": 0.2060162827919019,
+   "n": 3
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/graph_ablation/20261008_183558",
+  "CoSHARE2:results/graph_ablation/20261008_184200"
+ ]
+}

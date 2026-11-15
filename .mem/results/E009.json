@@ -1,0 +1,486 @@
+{
+ "id": "E009",
+ "runs": [
+  {
+   "dir": "results/graph_ablation/20261013_095830",
+   "started": "2026-10-13 09:58:30",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "unsw/egraphsage/ip/knn/f1": {
+     "final": 0.9387617360282509,
+     "n": 1
+    },
+    "unsw/egraphsage/ip/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/egraphsage/ip/none/f1": {
+     "final": 0.5198727520612868,
+     "n": 1
+    },
+    "unsw/egraphsage/ip/none/changed": {
+     "final": 0.16605261210987454,
+     "n": 1
+    },
+    "unsw/egraphsage/ip/random_dst/f1": {
+     "final": 0.03957830098627832,
+     "n": 3
+    },
+    "unsw/egraphsage/ip/random_dst/changed": {
+     "final": 0.08612546723457025,
+     "n": 3
+    },
+    "unsw/egraphsage/ip/random_src/f1": {
+     "final": 0.02614696410492449,
+     "n": 3
+    },
+    "unsw/egraphsage/ip/random_src/changed": {
+     "final": 0.08673141894867377,
+     "n": 3
+    },
+    "unsw/egraphsage/ip/random/f1": {
+     "final": 0.0,
+     "n": 3
+    },
+    "unsw/egraphsage/ip/random/changed": {
+     "final": 0.08788906856061807,
+     "n": 3
+    },
+    "unsw/egraphsage/ipport/knn/f1": {
+     "final": 0.9973281104542211,
+     "n": 1
+    },
+    "unsw/egraphsage/ipport/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/egraphsage/ipport/none/f1": {
+     "final": 0.9895873320537428,
+     "n": 1
+    },
+    "unsw/egraphsage/ipport/none/changed": {
+     "final": 0.001608590422439942,
+     "n": 1
+    },
+    "unsw/egraphsage/ipport/random_dst/f1": {
+     "final": 0.433433191500406,
+     "n": 3
+    },
+    "unsw/egraphsage/ipport/random_dst/changed": {
+     "final": 0.06316060186506302,
+     "n": 3
+    },
+    "unsw/egraphsage/ipport/random_src/f1": {
+     "final": 0.9058559855877335,
+     "n": 3
+    },
+    "unsw/egraphsage/ipport/random_src/changed": {
+     "final": 0.014776062088912844,
+     "n": 3
+    },
+    "unsw/egraphsage/ipport/random/f1": {
+     "final": 0.36521054377070955,
+     "n": 3
+    },
+    "unsw/egraphsage/ipport/random/changed": {
+     "final": 0.06805612803900639,
+     "n": 3
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (6 KB)"
+   ],
+   "log_tail": null,
+   "sha": "31198c3",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/graph_ablation/20261013_095830",
+   "label": "unsw-endpoint"
+  },
+  {
+   "dir": "results/graph_ablation/20261013_100802",
+   "started": "2026-10-13 10:08:02",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "ton/egraphsage/ip/knn/f1": {
+     "final": 0.9372175987736893,
+     "n": 1
+    },
+    "ton/egraphsage/ip/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/egraphsage/ip/none/f1": {
+     "final": 0.7903242805809837,
+     "n": 1
+    },
+    "ton/egraphsage/ip/none/changed": {
+     "final": 0.19596980551782578,
+     "n": 1
+    },
+    "ton/egraphsage/ip/random/f1": {
+     "final": 0.9401088123714567,
+     "n": 3
+    },
+    "ton/egraphsage/ip/random/changed": {
+     "final": 0.017547496523167536,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/knn/f1": {
+     "final": 0.8990473014385117,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/none/f1": {
+     "final": 0.7453931334115408,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/none/changed": {
+     "final": 0.1747743298936856,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/random/f1": {
+     "final": 0.9021474174217806,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/random/changed": {
+     "final": 0.04453839946764069,
+     "n": 3
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (2 KB)"
+   ],
+   "log_tail": null,
+   "sha": "31198c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/graph_ablation/20261013_100802",
+   "label": "ton-endpoint-a"
+  },
+  {
+   "dir": "results/graph_ablation/20261013_102454",
+   "started": "2026-10-13 10:24:54",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "ton/egraphsage/ip/knn/f1": {
+     "final": 0.9372175987736893,
+     "n": 1
+    },
+    "ton/egraphsage/ip/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/egraphsage/ip/none/f1": {
+     "final": 0.7903242805809837,
+     "n": 1
+    },
+    "ton/egraphsage/ip/none/changed": {
+     "final": 0.19596980551782578,
+     "n": 1
+    },
+    "ton/egraphsage/ip/random_dst/f1": {
+     "final": 0.9401088123714567,
+     "n": 3
+    },
+    "ton/egraphsage/ip/random_dst/changed": {
+     "final": 0.017547496523167536,
+     "n": 3
+    },
+    "ton/egraphsage/ip/random_src/f1": {
+     "final": 0.9100079558304724,
+     "n": 3
+    },
+    "ton/egraphsage/ip/random_src/changed": {
+     "final": 0.041571130989799275,
+     "n": 3
+    },
+    "ton/egraphsage/ip/random/f1": {
+     "final": 0.9145321260540492,
+     "n": 3
+    },
+    "ton/egraphsage/ip/random/changed": {
+     "final": 0.04916063050760907,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/knn/f1": {
+     "final": 0.8990473014385117,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/none/f1": {
+     "final": 0.7453931334115408,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/none/changed": {
+     "final": 0.1747743298936856,
+     "n": 1
+    },
+    "ton/egraphsage/ipport/random_dst/f1": {
+     "final": 0.9021474174217806,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/random_dst/changed": {
+     "final": 0.04453839946764069,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/random_src/f1": {
+     "final": 0.9108538275064232,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/random_src/changed": {
+     "final": 0.032039668229878644,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/random/f1": {
+     "final": 0.894672696805561,
+     "n": 3
+    },
+    "ton/egraphsage/ipport/random/changed": {
+     "final": 0.0542418567266443,
+     "n": 3
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (6 KB)"
+   ],
+   "log_tail": null,
+   "sha": "31198c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/graph_ablation/20261013_102454",
+   "label": "ton-endpoint-b"
+  }
+ ],
+ "sha": "31198c3",
+ "host": "CoSHARE2,CoShareStation1",
+ "started": "2026-10-13 09:58:30",
+ "status": "finished",
+ "config": {
+  "runs": 3
+ },
+ "metrics": {
+  "unsw-endpoint/unsw/egraphsage/ip/knn/f1": {
+   "final": 0.9387617360282509,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/none/f1": {
+   "final": 0.5198727520612868,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/none/changed": {
+   "final": 0.16605261210987454,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/random_dst/f1": {
+   "final": 0.03957830098627832,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/random_dst/changed": {
+   "final": 0.08612546723457025,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/random_src/f1": {
+   "final": 0.02614696410492449,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/random_src/changed": {
+   "final": 0.08673141894867377,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/random/f1": {
+   "final": 0.0,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ip/random/changed": {
+   "final": 0.08788906856061807,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/knn/f1": {
+   "final": 0.9973281104542211,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/none/f1": {
+   "final": 0.9895873320537428,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/none/changed": {
+   "final": 0.001608590422439942,
+   "n": 1
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/random_dst/f1": {
+   "final": 0.433433191500406,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/random_dst/changed": {
+   "final": 0.06316060186506302,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/random_src/f1": {
+   "final": 0.9058559855877335,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/random_src/changed": {
+   "final": 0.014776062088912844,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/random/f1": {
+   "final": 0.36521054377070955,
+   "n": 3
+  },
+  "unsw-endpoint/unsw/egraphsage/ipport/random/changed": {
+   "final": 0.06805612803900639,
+   "n": 3
+  },
+  "ton-endpoint-a/ton/egraphsage/ip/knn/f1": {
+   "final": 0.9372175987736893,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ip/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ip/none/f1": {
+   "final": 0.7903242805809837,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ip/none/changed": {
+   "final": 0.19596980551782578,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ip/random/f1": {
+   "final": 0.9401088123714567,
+   "n": 3
+  },
+  "ton-endpoint-a/ton/egraphsage/ip/random/changed": {
+   "final": 0.017547496523167536,
+   "n": 3
+  },
+  "ton-endpoint-a/ton/egraphsage/ipport/knn/f1": {
+   "final": 0.8990473014385117,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ipport/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ipport/none/f1": {
+   "final": 0.7453931334115408,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ipport/none/changed": {
+   "final": 0.1747743298936856,
+   "n": 1
+  },
+  "ton-endpoint-a/ton/egraphsage/ipport/random/f1": {
+   "final": 0.9021474174217806,
+   "n": 3
+  },
+  "ton-endpoint-a/ton/egraphsage/ipport/random/changed": {
+   "final": 0.04453839946764069,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/knn/f1": {
+   "final": 0.9372175987736893,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/none/f1": {
+   "final": 0.7903242805809837,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/none/changed": {
+   "final": 0.19596980551782578,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/random_dst/f1": {
+   "final": 0.9401088123714567,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/random_dst/changed": {
+   "final": 0.017547496523167536,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/random_src/f1": {
+   "final": 0.9100079558304724,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/random_src/changed": {
+   "final": 0.041571130989799275,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/random/f1": {
+   "final": 0.9145321260540492,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ip/random/changed": {
+   "final": 0.04916063050760907,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/knn/f1": {
+   "final": 0.8990473014385117,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/none/f1": {
+   "final": 0.7453931334115408,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/none/changed": {
+   "final": 0.1747743298936856,
+   "n": 1
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/random_dst/f1": {
+   "final": 0.9021474174217806,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/random_dst/changed": {
+   "final": 0.04453839946764069,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/random_src/f1": {
+   "final": 0.9108538275064232,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/random_src/changed": {
+   "final": 0.032039668229878644,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/random/f1": {
+   "final": 0.894672696805561,
+   "n": 3
+  },
+  "ton-endpoint-b/ton/egraphsage/ipport/random/changed": {
+   "final": 0.0542418567266443,
+   "n": 3
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/graph_ablation/20261013_095830",
+  "CoSHARE2:results/graph_ablation/20261013_100802",
+  "CoSHARE2:results/graph_ablation/20261013_102454"
+ ]
+}

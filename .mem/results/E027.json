@@ -1,0 +1,753 @@
+{
+ "id": "E027",
+ "runs": [
+  {
+   "dir": "results/graph_ablation/E027/20261112_153548",
+   "started": "2026-11-12 15:35:48",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "unsw/gat/-/42/knn/f1": {
+     "final": 0.9864187667949742,
+     "n": 1
+    },
+    "unsw/gat/-/42/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/42/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/42/none/f1": {
+     "final": 0.9949463882958836,
+     "n": 1
+    },
+    "unsw/gat/-/42/none/changed": {
+     "final": 0.0016635488337190991,
+     "n": 1
+    },
+    "unsw/gat/-/42/none/changed_malicious": {
+     "final": 0.012949362195593351,
+     "n": 1
+    },
+    "unsw/gat/-/42/random/f1": {
+     "final": 0.14641516700744336,
+     "n": 3
+    },
+    "unsw/gat/-/42/random/changed": {
+     "final": 0.10288707807969673,
+     "n": 3
+    },
+    "unsw/gat/-/42/random/changed_malicious": {
+     "final": 0.8855012240690633,
+     "n": 3
+    },
+    "unsw/gcn/-/42/knn/f1": {
+     "final": 0.9747157190635451,
+     "n": 1
+    },
+    "unsw/gcn/-/42/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/42/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/42/none/f1": {
+     "final": 0.9950451482236072,
+     "n": 1
+    },
+    "unsw/gcn/-/42/none/changed": {
+     "final": 0.003686441125801917,
+     "n": 1
+    },
+    "unsw/gcn/-/42/none/changed_malicious": {
+     "final": 0.029425976034016234,
+     "n": 1
+    },
+    "unsw/gcn/-/42/random/f1": {
+     "final": 0.20898325460605183,
+     "n": 3
+    },
+    "unsw/gcn/-/42/random/changed": {
+     "final": 0.11116677411740666,
+     "n": 3
+    },
+    "unsw/gcn/-/42/random/changed_malicious": {
+     "final": 0.8056468238629043,
+     "n": 3
+    },
+    "unsw/gcn/-/43/knn/f1": {
+     "final": 0.9742588751982433,
+     "n": 1
+    },
+    "unsw/gcn/-/43/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/43/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/43/none/f1": {
+     "final": 0.9951165398574753,
+     "n": 1
+    },
+    "unsw/gcn/-/43/none/changed": {
+     "final": 0.0037857890231142396,
+     "n": 1
+    },
+    "unsw/gcn/-/43/none/changed_malicious": {
+     "final": 0.033146501739466566,
+     "n": 1
+    },
+    "unsw/gcn/-/43/random/f1": {
+     "final": 0.20428890305516323,
+     "n": 3
+    },
+    "unsw/gcn/-/43/random/changed": {
+     "final": 0.10965119023713144,
+     "n": 3
+    },
+    "unsw/gcn/-/43/random/changed_malicious": {
+     "final": 0.8089083236696301,
+     "n": 3
+    },
+    "unsw/gcn/-/44/knn/f1": {
+     "final": 0.9747790577192662,
+     "n": 1
+    },
+    "unsw/gcn/-/44/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/44/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/44/none/f1": {
+     "final": 0.9940732693584404,
+     "n": 1
+    },
+    "unsw/gcn/-/44/none/changed": {
+     "final": 0.003813268228753818,
+     "n": 1
+    },
+    "unsw/gcn/-/44/none/changed_malicious": {
+     "final": 0.03324313877077696,
+     "n": 1
+    },
+    "unsw/gcn/-/44/random/f1": {
+     "final": 0.19395493054120716,
+     "n": 3
+    },
+    "unsw/gcn/-/44/random/changed": {
+     "final": 0.10731193478268529,
+     "n": 3
+    },
+    "unsw/gcn/-/44/random/changed_malicious": {
+     "final": 0.823299188248937,
+     "n": 3
+    },
+    "unsw/gcn/-/45/knn/f1": {
+     "final": 0.9757834067903327,
+     "n": 1
+    },
+    "unsw/gcn/-/45/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/45/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/45/none/f1": {
+     "final": 0.9951521875452222,
+     "n": 1
+    },
+    "unsw/gcn/-/45/none/changed": {
+     "final": 0.0034708350507836857,
+     "n": 1
+    },
+    "unsw/gcn/-/45/none/changed_malicious": {
+     "final": 0.023845187475840742,
+     "n": 1
+    },
+    "unsw/gcn/-/45/random/f1": {
+     "final": 0.21596487371101333,
+     "n": 3
+    },
+    "unsw/gcn/-/45/random/changed": {
+     "final": 0.1139280819866761,
+     "n": 3
+    },
+    "unsw/gcn/-/45/random/changed_malicious": {
+     "final": 0.7993251513980159,
+     "n": 3
+    },
+    "unsw/gcn/-/46/knn/f1": {
+     "final": 0.974936705793994,
+     "n": 1
+    },
+    "unsw/gcn/-/46/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/46/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gcn/-/46/none/f1": {
+     "final": 0.9952246581289341,
+     "n": 1
+    },
+    "unsw/gcn/-/46/none/changed": {
+     "final": 0.0036631894902607355,
+     "n": 1
+    },
+    "unsw/gcn/-/46/none/changed_malicious": {
+     "final": 0.02556049478160031,
+     "n": 1
+    },
+    "unsw/gcn/-/46/random/f1": {
+     "final": 0.20722255898935713,
+     "n": 3
+    },
+    "unsw/gcn/-/46/random/changed": {
+     "final": 0.11198199055138082,
+     "n": 3
+    },
+    "unsw/gcn/-/46/random/changed_malicious": {
+     "final": 0.8103337198814585,
+     "n": 3
+    },
+    "unsw/gat/-/43/knn/f1": {
+     "final": 0.9874413202342351,
+     "n": 1
+    },
+    "unsw/gat/-/43/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/43/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/43/none/f1": {
+     "final": 0.9950666425426693,
+     "n": 1
+    },
+    "unsw/gat/-/43/none/changed": {
+     "final": 0.0014648530390944546,
+     "n": 1
+    },
+    "unsw/gat/-/43/none/changed_malicious": {
+     "final": 0.011958832624661771,
+     "n": 1
+    },
+    "unsw/gat/-/43/random/f1": {
+     "final": 0.17634683688776373,
+     "n": 3
+    },
+    "unsw/gat/-/43/random/changed": {
+     "final": 0.11285780215676534,
+     "n": 3
+    },
+    "unsw/gat/-/43/random/changed_malicious": {
+     "final": 0.8503172915861358,
+     "n": 3
+    },
+    "unsw/gat/-/44/knn/f1": {
+     "final": 0.9872399845916795,
+     "n": 1
+    },
+    "unsw/gat/-/44/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/44/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/44/none/f1": {
+     "final": 0.9951283040710013,
+     "n": 1
+    },
+    "unsw/gat/-/44/none/changed": {
+     "final": 0.0014585116839468594,
+     "n": 1
+    },
+    "unsw/gat/-/44/none/changed_malicious": {
+     "final": 0.0066679551604174716,
+     "n": 1
+    },
+    "unsw/gat/-/44/random/f1": {
+     "final": 0.12558319789605202,
+     "n": 3
+    },
+    "unsw/gat/-/44/random/changed": {
+     "final": 0.09364138227450318,
+     "n": 3
+    },
+    "unsw/gat/-/44/random/changed_malicious": {
+     "final": 0.9157566679551604,
+     "n": 3
+    },
+    "unsw/gat/-/45/knn/f1": {
+     "final": 0.9877546086430946,
+     "n": 1
+    },
+    "unsw/gat/-/45/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/45/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/45/none/f1": {
+     "final": 0.9950554751567777,
+     "n": 1
+    },
+    "unsw/gat/-/45/none/changed": {
+     "final": 0.0013803016371265206,
+     "n": 1
+    },
+    "unsw/gat/-/45/none/changed_malicious": {
+     "final": 0.010557595670660997,
+     "n": 1
+    },
+    "unsw/gat/-/45/random/f1": {
+     "final": 0.11351453366238977,
+     "n": 3
+    },
+    "unsw/gat/-/45/random/changed": {
+     "final": 0.09858693469461093,
+     "n": 3
+    },
+    "unsw/gat/-/45/random/changed_malicious": {
+     "final": 0.916159322252287,
+     "n": 3
+    },
+    "unsw/gat/-/46/knn/f1": {
+     "final": 0.9863076718199537,
+     "n": 1
+    },
+    "unsw/gat/-/46/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/46/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "unsw/gat/-/46/none/f1": {
+     "final": 0.9949817848440252,
+     "n": 1
+    },
+    "unsw/gat/-/46/none/changed": {
+     "final": 0.0016170455626367355,
+     "n": 1
+    },
+    "unsw/gat/-/46/none/changed_malicious": {
+     "final": 0.01299768071124855,
+     "n": 1
+    },
+    "unsw/gat/-/46/random/f1": {
+     "final": 0.12511063497358396,
+     "n": 3
+    },
+    "unsw/gat/-/46/random/changed": {
+     "final": 0.09935353407245351,
+     "n": 3
+    },
+    "unsw/gat/-/46/random/changed_malicious": {
+     "final": 0.9043696044324184,
+     "n": 3
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (11 KB)",
+    "window_counts.npz (148 KB)"
+   ],
+   "log_tail": null,
+   "sha": "21be76c",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/graph_ablation/E027/20261112_153548",
+   "label": "20261112_153548"
+  }
+ ],
+ "sha": "21be76c",
+ "host": "CoShareStation1",
+ "started": "2026-11-12 15:35:48",
+ "status": "finished",
+ "config": {},
+ "metrics": {
+  "unsw/gat/-/42/knn/f1": {
+   "final": 0.9864187667949742,
+   "n": 1
+  },
+  "unsw/gat/-/42/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/42/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/42/none/f1": {
+   "final": 0.9949463882958836,
+   "n": 1
+  },
+  "unsw/gat/-/42/none/changed": {
+   "final": 0.0016635488337190991,
+   "n": 1
+  },
+  "unsw/gat/-/42/none/changed_malicious": {
+   "final": 0.012949362195593351,
+   "n": 1
+  },
+  "unsw/gat/-/42/random/f1": {
+   "final": 0.14641516700744336,
+   "n": 3
+  },
+  "unsw/gat/-/42/random/changed": {
+   "final": 0.10288707807969673,
+   "n": 3
+  },
+  "unsw/gat/-/42/random/changed_malicious": {
+   "final": 0.8855012240690633,
+   "n": 3
+  },
+  "unsw/gcn/-/42/knn/f1": {
+   "final": 0.9747157190635451,
+   "n": 1
+  },
+  "unsw/gcn/-/42/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/42/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/42/none/f1": {
+   "final": 0.9950451482236072,
+   "n": 1
+  },
+  "unsw/gcn/-/42/none/changed": {
+   "final": 0.003686441125801917,
+   "n": 1
+  },
+  "unsw/gcn/-/42/none/changed_malicious": {
+   "final": 0.029425976034016234,
+   "n": 1
+  },
+  "unsw/gcn/-/42/random/f1": {
+   "final": 0.20898325460605183,
+   "n": 3
+  },
+  "unsw/gcn/-/42/random/changed": {
+   "final": 0.11116677411740666,
+   "n": 3
+  },
+  "unsw/gcn/-/42/random/changed_malicious": {
+   "final": 0.8056468238629043,
+   "n": 3
+  },
+  "unsw/gcn/-/43/knn/f1": {
+   "final": 0.9742588751982433,
+   "n": 1
+  },
+  "unsw/gcn/-/43/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/43/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/43/none/f1": {
+   "final": 0.9951165398574753,
+   "n": 1
+  },
+  "unsw/gcn/-/43/none/changed": {
+   "final": 0.0037857890231142396,
+   "n": 1
+  },
+  "unsw/gcn/-/43/none/changed_malicious": {
+   "final": 0.033146501739466566,
+   "n": 1
+  },
+  "unsw/gcn/-/43/random/f1": {
+   "final": 0.20428890305516323,
+   "n": 3
+  },
+  "unsw/gcn/-/43/random/changed": {
+   "final": 0.10965119023713144,
+   "n": 3
+  },
+  "unsw/gcn/-/43/random/changed_malicious": {
+   "final": 0.8089083236696301,
+   "n": 3
+  },
+  "unsw/gcn/-/44/knn/f1": {
+   "final": 0.9747790577192662,
+   "n": 1
+  },
+  "unsw/gcn/-/44/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/44/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/44/none/f1": {
+   "final": 0.9940732693584404,
+   "n": 1
+  },
+  "unsw/gcn/-/44/none/changed": {
+   "final": 0.003813268228753818,
+   "n": 1
+  },
+  "unsw/gcn/-/44/none/changed_malicious": {
+   "final": 0.03324313877077696,
+   "n": 1
+  },
+  "unsw/gcn/-/44/random/f1": {
+   "final": 0.19395493054120716,
+   "n": 3
+  },
+  "unsw/gcn/-/44/random/changed": {
+   "final": 0.10731193478268529,
+   "n": 3
+  },
+  "unsw/gcn/-/44/random/changed_malicious": {
+   "final": 0.823299188248937,
+   "n": 3
+  },
+  "unsw/gcn/-/45/knn/f1": {
+   "final": 0.9757834067903327,
+   "n": 1
+  },
+  "unsw/gcn/-/45/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/45/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/45/none/f1": {
+   "final": 0.9951521875452222,
+   "n": 1
+  },
+  "unsw/gcn/-/45/none/changed": {
+   "final": 0.0034708350507836857,
+   "n": 1
+  },
+  "unsw/gcn/-/45/none/changed_malicious": {
+   "final": 0.023845187475840742,
+   "n": 1
+  },
+  "unsw/gcn/-/45/random/f1": {
+   "final": 0.21596487371101333,
+   "n": 3
+  },
+  "unsw/gcn/-/45/random/changed": {
+   "final": 0.1139280819866761,
+   "n": 3
+  },
+  "unsw/gcn/-/45/random/changed_malicious": {
+   "final": 0.7993251513980159,
+   "n": 3
+  },
+  "unsw/gcn/-/46/knn/f1": {
+   "final": 0.974936705793994,
+   "n": 1
+  },
+  "unsw/gcn/-/46/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/46/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gcn/-/46/none/f1": {
+   "final": 0.9952246581289341,
+   "n": 1
+  },
+  "unsw/gcn/-/46/none/changed": {
+   "final": 0.0036631894902607355,
+   "n": 1
+  },
+  "unsw/gcn/-/46/none/changed_malicious": {
+   "final": 0.02556049478160031,
+   "n": 1
+  },
+  "unsw/gcn/-/46/random/f1": {
+   "final": 0.20722255898935713,
+   "n": 3
+  },
+  "unsw/gcn/-/46/random/changed": {
+   "final": 0.11198199055138082,
+   "n": 3
+  },
+  "unsw/gcn/-/46/random/changed_malicious": {
+   "final": 0.8103337198814585,
+   "n": 3
+  },
+  "unsw/gat/-/43/knn/f1": {
+   "final": 0.9874413202342351,
+   "n": 1
+  },
+  "unsw/gat/-/43/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/43/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/43/none/f1": {
+   "final": 0.9950666425426693,
+   "n": 1
+  },
+  "unsw/gat/-/43/none/changed": {
+   "final": 0.0014648530390944546,
+   "n": 1
+  },
+  "unsw/gat/-/43/none/changed_malicious": {
+   "final": 0.011958832624661771,
+   "n": 1
+  },
+  "unsw/gat/-/43/random/f1": {
+   "final": 0.17634683688776373,
+   "n": 3
+  },
+  "unsw/gat/-/43/random/changed": {
+   "final": 0.11285780215676534,
+   "n": 3
+  },
+  "unsw/gat/-/43/random/changed_malicious": {
+   "final": 0.8503172915861358,
+   "n": 3
+  },
+  "unsw/gat/-/44/knn/f1": {
+   "final": 0.9872399845916795,
+   "n": 1
+  },
+  "unsw/gat/-/44/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/44/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/44/none/f1": {
+   "final": 0.9951283040710013,
+   "n": 1
+  },
+  "unsw/gat/-/44/none/changed": {
+   "final": 0.0014585116839468594,
+   "n": 1
+  },
+  "unsw/gat/-/44/none/changed_malicious": {
+   "final": 0.0066679551604174716,
+   "n": 1
+  },
+  "unsw/gat/-/44/random/f1": {
+   "final": 0.12558319789605202,
+   "n": 3
+  },
+  "unsw/gat/-/44/random/changed": {
+   "final": 0.09364138227450318,
+   "n": 3
+  },
+  "unsw/gat/-/44/random/changed_malicious": {
+   "final": 0.9157566679551604,
+   "n": 3
+  },
+  "unsw/gat/-/45/knn/f1": {
+   "final": 0.9877546086430946,
+   "n": 1
+  },
+  "unsw/gat/-/45/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/45/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/45/none/f1": {
+   "final": 0.9950554751567777,
+   "n": 1
+  },
+  "unsw/gat/-/45/none/changed": {
+   "final": 0.0013803016371265206,
+   "n": 1
+  },
+  "unsw/gat/-/45/none/changed_malicious": {
+   "final": 0.010557595670660997,
+   "n": 1
+  },
+  "unsw/gat/-/45/random/f1": {
+   "final": 0.11351453366238977,
+   "n": 3
+  },
+  "unsw/gat/-/45/random/changed": {
+   "final": 0.09858693469461093,
+   "n": 3
+  },
+  "unsw/gat/-/45/random/changed_malicious": {
+   "final": 0.916159322252287,
+   "n": 3
+  },
+  "unsw/gat/-/46/knn/f1": {
+   "final": 0.9863076718199537,
+   "n": 1
+  },
+  "unsw/gat/-/46/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/46/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "unsw/gat/-/46/none/f1": {
+   "final": 0.9949817848440252,
+   "n": 1
+  },
+  "unsw/gat/-/46/none/changed": {
+   "final": 0.0016170455626367355,
+   "n": 1
+  },
+  "unsw/gat/-/46/none/changed_malicious": {
+   "final": 0.01299768071124855,
+   "n": 1
+  },
+  "unsw/gat/-/46/random/f1": {
+   "final": 0.12511063497358396,
+   "n": 3
+  },
+  "unsw/gat/-/46/random/changed": {
+   "final": 0.09935353407245351,
+   "n": 3
+  },
+  "unsw/gat/-/46/random/changed_malicious": {
+   "final": 0.9043696044324184,
+   "n": 3
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/graph_ablation/E027/20261112_153548"
+ ]
+}

@@ -1,0 +1,3381 @@
+{
+ "id": "E025",
+ "runs": [
+  {
+   "dir": "results/E025/seed_42/20261107_155554",
+   "started": "2026-11-07 15:55:54",
+   "status": "finished",
+   "kind": "clean_op",
+   "config": {},
+   "metrics": {
+    "clean_op/train_seed": {
+     "final": 42
+    },
+    "clean_op/mlp_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/mlp_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/mlp_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/mlp_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/mlp_host_ip/tie_frac_benign": {
+     "final": 0.013205267152495932
+    },
+    "clean_op/mlp_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/recall_at_logit0": {
+     "final": 0.8100076115106196
+    },
+    "clean_op/mlp_host_ip/fpr_at_logit0": {
+     "final": 0.06650833263653497
+    },
+    "clean_op/mlp_host_ip/thr_test_1": {
+     "final": 83.31735435485841
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_1": {
+     "final": 0.010000128639699497
+    },
+    "clean_op/mlp_host_ip/thr_val_1": {
+     "final": 3.678759880065954
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_1": {
+     "final": 0.38317723548343036
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_1": {
+     "final": 0.04258737851588379
+    },
+    "clean_op/mlp_host_ip/thr_test_5": {
+     "final": 2.437471783161157
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_5": {
+     "final": 0.48392200986313866
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_5": {
+     "final": 0.05000024119943656
+    },
+    "clean_op/mlp_host_ip/thr_val_5": {
+     "final": -1.5538578033447266
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_5": {
+     "final": 0.9835891720294223
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_5": {
+     "final": 0.08218629601281252
+    },
+    "clean_op/mlp_host_ip/prob_thr_1": {
+     "final": 1.0
+    },
+    "clean_op/mlp_host_ip/prob_recall_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/prob_fpr_1": {
+     "final": 0.013167479240768493
+    },
+    "clean_op/mlp_host_ip/thr_val_recall90": {
+     "final": -1.8144416809082031
+    },
+    "clean_op/mlp_host_ip/val_recall_at_thr90": {
+     "final": 0.9000005456797624
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_r90": {
+     "final": 0.9901086828241091
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_r90": {
+     "final": 0.08324877953085101
+    },
+    "clean_op/xgb_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_host_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/recall_at_logit0": {
+     "final": 0.1314175709203165
+    },
+    "clean_op/xgb_host_ip/fpr_at_logit0": {
+     "final": 0.011556669003621208
+    },
+    "clean_op/xgb_host_ip/thr_test_1": {
+     "final": 0.14194202423095703
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_1": {
+     "final": 0.1240122606319145
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_1": {
+     "final": 0.010019022595563217
+    },
+    "clean_op/xgb_host_ip/thr_val_1": {
+     "final": 1.562911868095398
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_1": {
+     "final": 0.043503297216229225
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_1": {
+     "final": 0.003480507869533617
+    },
+    "clean_op/xgb_host_ip/thr_test_5": {
+     "final": -1.4954547882080078
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_5": {
+     "final": 0.5454320327904938
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_5": {
+     "final": 0.05000828118065516
+    },
+    "clean_op/xgb_host_ip/thr_val_5": {
+     "final": -1.3992717266082764
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_5": {
+     "final": 0.5010140945551178
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_5": {
+     "final": 0.045029522811034714
+    },
+    "clean_op/xgb_host_ip/prob_thr_1": {
+     "final": 0.5354260802268982
+    },
+    "clean_op/xgb_host_ip/prob_recall_1": {
+     "final": 0.1240122606319145
+    },
+    "clean_op/xgb_host_ip/prob_fpr_1": {
+     "final": 0.010019022595563217
+    },
+    "clean_op/xgb_host_ip/thr_val_recall90": {
+     "final": -1.4602093696594238
+    },
+    "clean_op/xgb_host_ip/val_recall_at_thr90": {
+     "final": 0.9000823976441186
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_r90": {
+     "final": 0.5263860176284708
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_r90": {
+     "final": 0.04849998070404508
+    },
+    "clean_op/xgb_plain/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_plain/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_plain/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_plain/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_plain/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/recall_at_logit0": {
+     "final": 0.8021908950950842
+    },
+    "clean_op/xgb_plain/fpr_at_logit0": {
+     "final": 0.04563412939867372
+    },
+    "clean_op/xgb_plain/thr_test_1": {
+     "final": 3.0081515312194824
+    },
+    "clean_op/xgb_plain/recall_test_thr_1": {
+     "final": 0.1921621331324814
+    },
+    "clean_op/xgb_plain/fpr_test_thr_1": {
+     "final": 0.01009057842840879
+    },
+    "clean_op/xgb_plain/thr_val_1": {
+     "final": 2.664888620376587
+    },
+    "clean_op/xgb_plain/recall_val_thr_1": {
+     "final": 0.2638273566178372
+    },
+    "clean_op/xgb_plain/fpr_val_thr_1": {
+     "final": 0.014624725836640446
+    },
+    "clean_op/xgb_plain/thr_test_5": {
+     "final": -0.8436662554740906
+    },
+    "clean_op/xgb_plain/recall_test_thr_5": {
+     "final": 0.8242397440198589
+    },
+    "clean_op/xgb_plain/fpr_test_thr_5": {
+     "final": 0.05000385919098493
+    },
+    "clean_op/xgb_plain/thr_val_5": {
+     "final": -1.605701208114624
+    },
+    "clean_op/xgb_plain/recall_val_thr_5": {
+     "final": 0.9277615926356646
+    },
+    "clean_op/xgb_plain/fpr_val_thr_5": {
+     "final": 0.064077846314151
+    },
+    "clean_op/xgb_plain/prob_thr_1": {
+     "final": 0.9529410004615784
+    },
+    "clean_op/xgb_plain/prob_recall_1": {
+     "final": 0.1921621331324814
+    },
+    "clean_op/xgb_plain/prob_fpr_1": {
+     "final": 0.01009057842840879
+    },
+    "clean_op/xgb_plain/thr_val_recall90": {
+     "final": 1.0286332368850708
+    },
+    "clean_op/xgb_plain/val_recall_at_thr90": {
+     "final": 0.9235778524348535
+    },
+    "clean_op/xgb_plain/recall_test_thr_r90": {
+     "final": 0.6598118869518287
+    },
+    "clean_op/xgb_plain/fpr_test_thr_r90": {
+     "final": 0.03837241836203071
+    },
+    "clean_op/gnn_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/gnn_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/gnn_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/gnn_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/gnn_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/recall_at_logit0": {
+     "final": 0.9834439698669046
+    },
+    "clean_op/gnn_ip/fpr_at_logit0": {
+     "final": 0.13969668366854696
+    },
+    "clean_op/gnn_ip/thr_test_1": {
+     "final": 6.646945953369141
+    },
+    "clean_op/gnn_ip/recall_test_thr_1": {
+     "final": 0.07563375108238599
+    },
+    "clean_op/gnn_ip/fpr_test_thr_1": {
+     "final": 0.012217153460729515
+    },
+    "clean_op/gnn_ip/thr_val_1": {
+     "final": 2.8868935108184814
+    },
+    "clean_op/gnn_ip/recall_val_thr_1": {
+     "final": 0.6224863118783325
+    },
+    "clean_op/gnn_ip/fpr_val_thr_1": {
+     "final": 0.06664903230786053
+    },
+    "clean_op/gnn_ip/thr_test_5": {
+     "final": 4.508559703826904
+    },
+    "clean_op/gnn_ip/recall_test_thr_5": {
+     "final": 0.4787179378375619
+    },
+    "clean_op/gnn_ip/fpr_test_thr_5": {
+     "final": 0.05013169489236073
+    },
+    "clean_op/gnn_ip/thr_val_5": {
+     "final": 0.5055196285247803
+    },
+    "clean_op/gnn_ip/recall_val_thr_5": {
+     "final": 0.9715367295168812
+    },
+    "clean_op/gnn_ip/fpr_val_thr_5": {
+     "final": 0.13213548333151093
+    },
+    "clean_op/gnn_ip/prob_thr_1": {
+     "final": 0.9987037181854248
+    },
+    "clean_op/gnn_ip/prob_recall_1": {
+     "final": 0.07563375108238599
+    },
+    "clean_op/gnn_ip/prob_fpr_1": {
+     "final": 0.012217153460729515
+    },
+    "clean_op/gnn_ip/thr_val_recall90": {
+     "final": 0.128473162651062
+    },
+    "clean_op/gnn_ip/val_recall_at_thr90": {
+     "final": 0.9000463221487172
+    },
+    "clean_op/gnn_ip/recall_test_thr_r90": {
+     "final": 0.9807172854223659
+    },
+    "clean_op/gnn_ip/fpr_test_thr_r90": {
+     "final": 0.13773332025496388
+    }
+   },
+   "artifacts": [
+    "clean_op.json (4 KB)",
+    "config.json (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "27a3c03",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/E025/seed_42/20261107_155554",
+   "label": "20261107_155554"
+  },
+  {
+   "dir": "results/E025/seed_43/20261107_160926",
+   "started": "2026-11-07 16:09:26",
+   "status": "finished",
+   "kind": "clean_op",
+   "config": {},
+   "metrics": {
+    "clean_op/train_seed": {
+     "final": 43
+    },
+    "clean_op/mlp_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/mlp_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/mlp_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/mlp_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/mlp_host_ip/tie_frac_benign": {
+     "final": 0.01272246628031877
+    },
+    "clean_op/mlp_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/recall_at_logit0": {
+     "final": 0.9151777367292516
+    },
+    "clean_op/mlp_host_ip/fpr_at_logit0": {
+     "final": 0.08679843123886463
+    },
+    "clean_op/mlp_host_ip/thr_test_1": {
+     "final": 31.910726127624564
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_1": {
+     "final": 0.010000128639699497
+    },
+    "clean_op/mlp_host_ip/thr_val_1": {
+     "final": 1.8505815553665168
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_1": {
+     "final": 0.6523880120033788
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_1": {
+     "final": 0.052880564471001396
+    },
+    "clean_op/mlp_host_ip/thr_test_5": {
+     "final": 1.9472794055938643
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_5": {
+     "final": 0.6272149960019678
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_5": {
+     "final": 0.05000024119943656
+    },
+    "clean_op/mlp_host_ip/thr_val_5": {
+     "final": -1.5538034439086914
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_5": {
+     "final": 0.9879996048379505
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_5": {
+     "final": 0.09497629813536755
+    },
+    "clean_op/mlp_host_ip/prob_thr_1": {
+     "final": 1.0
+    },
+    "clean_op/mlp_host_ip/prob_recall_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/prob_fpr_1": {
+     "final": 0.01270075833102854
+    },
+    "clean_op/mlp_host_ip/thr_val_recall90": {
+     "final": -0.6574171066284177
+    },
+    "clean_op/mlp_host_ip/val_recall_at_thr90": {
+     "final": 0.8999999393689153
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_r90": {
+     "final": 0.9683900196387583
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_r90": {
+     "final": 0.09158664205360416
+    },
+    "clean_op/xgb_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_host_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/recall_at_logit0": {
+     "final": 0.11053696953141472
+    },
+    "clean_op/xgb_host_ip/fpr_at_logit0": {
+     "final": 0.016372617753564928
+    },
+    "clean_op/xgb_host_ip/thr_test_1": {
+     "final": 0.39770272374153137
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_1": {
+     "final": 0.06991318369333303
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_1": {
+     "final": 0.010006560624674381
+    },
+    "clean_op/xgb_host_ip/thr_val_1": {
+     "final": 1.9149025678634644
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_1": {
+     "final": 0.010108457396094261
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_1": {
+     "final": 0.0009700237340245574
+    },
+    "clean_op/xgb_host_ip/thr_test_5": {
+     "final": -1.2082098722457886
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_5": {
+     "final": 0.701302576111791
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_5": {
+     "final": 0.050029185131823535
+    },
+    "clean_op/xgb_host_ip/thr_val_5": {
+     "final": -1.6276623010635376
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_5": {
+     "final": 0.8638431365788779
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_5": {
+     "final": 0.06366740527294128
+    },
+    "clean_op/xgb_host_ip/prob_thr_1": {
+     "final": 0.5981355905532837
+    },
+    "clean_op/xgb_host_ip/prob_recall_1": {
+     "final": 0.06991318369333303
+    },
+    "clean_op/xgb_host_ip/prob_fpr_1": {
+     "final": 0.010006560624674381
+    },
+    "clean_op/xgb_host_ip/thr_val_recall90": {
+     "final": -1.3149588108062744
+    },
+    "clean_op/xgb_host_ip/val_recall_at_thr90": {
+     "final": 0.9003037011033038
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_r90": {
+     "final": 0.7528937663849701
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_r90": {
+     "final": 0.05349924102577296
+    },
+    "clean_op/xgb_plain/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_plain/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_plain/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_plain/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_plain/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/recall_at_logit0": {
+     "final": 0.8007640683656867
+    },
+    "clean_op/xgb_plain/fpr_at_logit0": {
+     "final": 0.04566910331697465
+    },
+    "clean_op/xgb_plain/thr_test_1": {
+     "final": 2.9330921173095703
+    },
+    "clean_op/xgb_plain/recall_test_thr_1": {
+     "final": 0.18346724199432188
+    },
+    "clean_op/xgb_plain/fpr_test_thr_1": {
+     "final": 0.010055202511046935
+    },
+    "clean_op/xgb_plain/thr_val_1": {
+     "final": 2.6412510871887207
+    },
+    "clean_op/xgb_plain/recall_val_thr_1": {
+     "final": 0.24334854751425833
+    },
+    "clean_op/xgb_plain/fpr_val_thr_1": {
+     "final": 0.012607494548892734
+    },
+    "clean_op/xgb_plain/thr_test_5": {
+     "final": -0.6583020091056824
+    },
+    "clean_op/xgb_plain/recall_test_thr_5": {
+     "final": 0.8198594787839086
+    },
+    "clean_op/xgb_plain/fpr_test_thr_5": {
+     "final": 0.05007943501443981
+    },
+    "clean_op/xgb_plain/thr_val_5": {
+     "final": -1.6059199571609497
+    },
+    "clean_op/xgb_plain/recall_val_thr_5": {
+     "final": 0.9274035599061689
+    },
+    "clean_op/xgb_plain/fpr_val_thr_5": {
+     "final": 0.06965678928174024
+    },
+    "clean_op/xgb_plain/prob_thr_1": {
+     "final": 0.9494582414627075
+    },
+    "clean_op/xgb_plain/prob_recall_1": {
+     "final": 0.18346724199432188
+    },
+    "clean_op/xgb_plain/prob_fpr_1": {
+     "final": 0.010055202511046935
+    },
+    "clean_op/xgb_plain/thr_val_recall90": {
+     "final": 0.6009561419487
+    },
+    "clean_op/xgb_plain/val_recall_at_thr90": {
+     "final": 0.9350243949169323
+    },
+    "clean_op/xgb_plain/recall_test_thr_r90": {
+     "final": 0.6689122170049634
+    },
+    "clean_op/xgb_plain/fpr_test_thr_r90": {
+     "final": 0.039684543296906856
+    },
+    "clean_op/gnn_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/gnn_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/gnn_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/gnn_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/gnn_ip/tie_frac_benign": {
+     "final": 4.0199906093019364e-07
+    },
+    "clean_op/gnn_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/recall_at_logit0": {
+     "final": 0.8578540446427032
+    },
+    "clean_op/gnn_ip/fpr_at_logit0": {
+     "final": 0.07357145613707847
+    },
+    "clean_op/gnn_ip/thr_test_1": {
+     "final": 7.303123474121094
+    },
+    "clean_op/gnn_ip/recall_test_thr_1": {
+     "final": 0.0005479889832003087
+    },
+    "clean_op/gnn_ip/fpr_test_thr_1": {
+     "final": 0.012538752709473671
+    },
+    "clean_op/gnn_ip/thr_val_1": {
+     "final": 2.8615331649780273
+    },
+    "clean_op/gnn_ip/recall_val_thr_1": {
+     "final": 0.395412009478585
+    },
+    "clean_op/gnn_ip/fpr_val_thr_1": {
+     "final": 0.0432466569758093
+    },
+    "clean_op/gnn_ip/thr_test_5": {
+     "final": 2.0074923038482666
+    },
+    "clean_op/gnn_ip/recall_test_thr_5": {
+     "final": 0.48096923438015915
+    },
+    "clean_op/gnn_ip/fpr_test_thr_5": {
+     "final": 0.050258324596553744
+    },
+    "clean_op/gnn_ip/thr_val_5": {
+     "final": 0.4720189869403839
+    },
+    "clean_op/gnn_ip/recall_val_thr_5": {
+     "final": 0.7373226577697743
+    },
+    "clean_op/gnn_ip/fpr_val_thr_5": {
+     "final": 0.06678892798106424
+    },
+    "clean_op/gnn_ip/prob_thr_1": {
+     "final": 0.9993270635604858
+    },
+    "clean_op/gnn_ip/prob_recall_1": {
+     "final": 0.0005479889832003087
+    },
+    "clean_op/gnn_ip/prob_fpr_1": {
+     "final": 0.012538752709473671
+    },
+    "clean_op/gnn_ip/thr_val_recall90": {
+     "final": 0.3567512333393097
+    },
+    "clean_op/gnn_ip/val_recall_at_thr90": {
+     "final": 0.9000123687412805
+    },
+    "clean_op/gnn_ip/recall_test_thr_r90": {
+     "final": 0.7820548691788188
+    },
+    "clean_op/gnn_ip/fpr_test_thr_r90": {
+     "final": 0.06869158953644684
+    }
+   },
+   "artifacts": [
+    "clean_op.json (4 KB)",
+    "config.json (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "27a3c03",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/E025/seed_43/20261107_160926",
+   "label": "20261107_160926"
+  },
+  {
+   "dir": "results/E025/seed_44/20261107_162237",
+   "started": "2026-11-07 16:22:37",
+   "status": "finished",
+   "kind": "clean_op",
+   "config": {},
+   "metrics": {
+    "clean_op/train_seed": {
+     "final": 44
+    },
+    "clean_op/mlp_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/mlp_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/mlp_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/mlp_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/mlp_host_ip/tie_frac_benign": {
+     "final": 0.012761460189228998
+    },
+    "clean_op/mlp_host_ip/tie_frac_malicious": {
+     "final": 0.0012279196574555011
+    },
+    "clean_op/mlp_host_ip/recall_at_logit0": {
+     "final": 0.8627282624406428
+    },
+    "clean_op/mlp_host_ip/fpr_at_logit0": {
+     "final": 0.06929458812784213
+    },
+    "clean_op/mlp_host_ip/thr_test_1": {
+     "final": 49.84141490936286
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_1": {
+     "final": 0.010000128639699497
+    },
+    "clean_op/mlp_host_ip/thr_val_1": {
+     "final": 2.172523021697998
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_1": {
+     "final": 0.5371561725505588
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_1": {
+     "final": 0.05208018434068938
+    },
+    "clean_op/mlp_host_ip/thr_test_5": {
+     "final": 2.385269260406483
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_5": {
+     "final": 0.501275325842935
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_5": {
+     "final": 0.05000024119943656
+    },
+    "clean_op/mlp_host_ip/thr_val_5": {
+     "final": -1.552055835723877
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_5": {
+     "final": 0.9780138068028871
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_5": {
+     "final": 0.08724786618898459
+    },
+    "clean_op/mlp_host_ip/prob_thr_1": {
+     "final": 1.0
+    },
+    "clean_op/mlp_host_ip/prob_recall_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/prob_fpr_1": {
+     "final": 0.012668598406154124
+    },
+    "clean_op/mlp_host_ip/thr_val_recall90": {
+     "final": -0.6264933347702026
+    },
+    "clean_op/mlp_host_ip/val_recall_at_thr90": {
+     "final": 0.9082348532939959
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_r90": {
+     "final": 0.9201235610730903
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_r90": {
+     "final": 0.07856549047101426
+    },
+    "clean_op/xgb_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_host_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/recall_at_logit0": {
+     "final": 0.10836490430580768
+    },
+    "clean_op/xgb_host_ip/fpr_at_logit0": {
+     "final": 0.014528246062017199
+    },
+    "clean_op/xgb_host_ip/thr_test_1": {
+     "final": 0.3731656074523926
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_1": {
+     "final": 0.08246256237394264
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_1": {
+     "final": 0.010651367118406412
+    },
+    "clean_op/xgb_host_ip/thr_val_1": {
+     "final": 1.787142038345337
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_1": {
+     "final": 0.02265385793526503
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_1": {
+     "final": 0.0012755430203315046
+    },
+    "clean_op/xgb_host_ip/thr_test_5": {
+     "final": -1.5127547979354858
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_5": {
+     "final": 0.4285283793980011
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_5": {
+     "final": 0.050003457191924
+    },
+    "clean_op/xgb_host_ip/thr_val_5": {
+     "final": -1.3890132904052734
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_5": {
+     "final": 0.39901355352788215
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_5": {
+     "final": 0.04678625870729966
+    },
+    "clean_op/xgb_host_ip/prob_thr_1": {
+     "final": 0.5922237038612366
+    },
+    "clean_op/xgb_host_ip/prob_recall_1": {
+     "final": 0.08246256237394264
+    },
+    "clean_op/xgb_host_ip/prob_fpr_1": {
+     "final": 0.010651367118406412
+    },
+    "clean_op/xgb_host_ip/thr_val_recall90": {
+     "final": -0.4577544629573822
+    },
+    "clean_op/xgb_host_ip/val_recall_at_thr90": {
+     "final": 0.9002427668631721
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_r90": {
+     "final": 0.14927345876855305
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_r90": {
+     "final": 0.020669585715847767
+    },
+    "clean_op/xgb_plain/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_plain/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_plain/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_plain/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_plain/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/recall_at_logit0": {
+     "final": 0.7951727905733961
+    },
+    "clean_op/xgb_plain/fpr_at_logit0": {
+     "final": 0.046405967595659695
+    },
+    "clean_op/xgb_plain/thr_test_1": {
+     "final": 3.0854668927192717
+    },
+    "clean_op/xgb_plain/recall_test_thr_1": {
+     "final": 0.17650847808242975
+    },
+    "clean_op/xgb_plain/fpr_test_thr_1": {
+     "final": 0.010000128639699497
+    },
+    "clean_op/xgb_plain/thr_val_1": {
+     "final": 2.8827056884765625
+    },
+    "clean_op/xgb_plain/recall_val_thr_1": {
+     "final": 0.19023173999928394
+    },
+    "clean_op/xgb_plain/fpr_val_thr_1": {
+     "final": 0.011375769426202621
+    },
+    "clean_op/xgb_plain/thr_test_5": {
+     "final": -0.43079859018325806
+    },
+    "clean_op/xgb_plain/recall_test_thr_5": {
+     "final": 0.8237010373666825
+    },
+    "clean_op/xgb_plain/fpr_test_thr_5": {
+     "final": 0.050020743151544
+    },
+    "clean_op/xgb_plain/thr_val_5": {
+     "final": -1.6252844333648682
+    },
+    "clean_op/xgb_plain/recall_val_thr_5": {
+     "final": 0.9291380295735034
+    },
+    "clean_op/xgb_plain/fpr_val_thr_5": {
+     "final": 0.0754278878004541
+    },
+    "clean_op/xgb_plain/prob_thr_1": {
+     "final": 0.956289286017418
+    },
+    "clean_op/xgb_plain/prob_recall_1": {
+     "final": 0.17650847808242975
+    },
+    "clean_op/xgb_plain/prob_fpr_1": {
+     "final": 0.010000128639699497
+    },
+    "clean_op/xgb_plain/thr_val_recall90": {
+     "final": 0.7265944480895996
+    },
+    "clean_op/xgb_plain/val_recall_at_thr90": {
+     "final": 0.9361697161070721
+    },
+    "clean_op/xgb_plain/recall_test_thr_r90": {
+     "final": 0.6822867285223458
+    },
+    "clean_op/xgb_plain/fpr_test_thr_r90": {
+     "final": 0.040630045088214675
+    },
+    "clean_op/gnn_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/gnn_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/gnn_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/gnn_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/gnn_ip/tie_frac_benign": {
+     "final": 4.0199906093019364e-07
+    },
+    "clean_op/gnn_ip/tie_frac_malicious": {
+     "final": 2.9836060791305373e-06
+    },
+    "clean_op/gnn_ip/recall_at_logit0": {
+     "final": 0.9905648430424295
+    },
+    "clean_op/gnn_ip/fpr_at_logit0": {
+     "final": 0.12718164890366815
+    },
+    "clean_op/gnn_ip/thr_test_1": {
+     "final": 10.820140838623047
+    },
+    "clean_op/gnn_ip/recall_test_thr_1": {
+     "final": 0.010894803353838443
+    },
+    "clean_op/gnn_ip/fpr_test_thr_1": {
+     "final": 0.01349068648575637
+    },
+    "clean_op/gnn_ip/thr_val_1": {
+     "final": 4.387310981750488
+    },
+    "clean_op/gnn_ip/recall_val_thr_1": {
+     "final": 0.5026162910196109
+    },
+    "clean_op/gnn_ip/fpr_val_thr_1": {
+     "final": 0.0530976439639037
+    },
+    "clean_op/gnn_ip/thr_test_5": {
+     "final": 5.4105224609375
+    },
+    "clean_op/gnn_ip/recall_test_thr_5": {
+     "final": 0.47567698021935473
+    },
+    "clean_op/gnn_ip/fpr_test_thr_5": {
+     "final": 0.05000627118535051
+    },
+    "clean_op/gnn_ip/thr_val_5": {
+     "final": 1.910532832145691
+    },
+    "clean_op/gnn_ip/recall_val_thr_5": {
+     "final": 0.9521489257029044
+    },
+    "clean_op/gnn_ip/fpr_val_thr_5": {
+     "final": 0.08395147388935699
+    },
+    "clean_op/gnn_ip/prob_thr_1": {
+     "final": 0.9999799728393555
+    },
+    "clean_op/gnn_ip/prob_recall_1": {
+     "final": 0.010920992784977476
+    },
+    "clean_op/gnn_ip/prob_fpr_1": {
+     "final": 0.01349068648575637
+    },
+    "clean_op/gnn_ip/thr_val_recall90": {
+     "final": 1.046912670135498
+    },
+    "clean_op/gnn_ip/val_recall_at_thr90": {
+     "final": 0.9000620862307412
+    },
+    "clean_op/gnn_ip/recall_test_thr_r90": {
+     "final": 0.974360546914885
+    },
+    "clean_op/gnn_ip/fpr_test_thr_r90": {
+     "final": 0.1037535456317174
+    }
+   },
+   "artifacts": [
+    "clean_op.json (4 KB)",
+    "config.json (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "27a3c03",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/E025/seed_44/20261107_162237",
+   "label": "20261107_162237"
+  },
+  {
+   "dir": "results/E025/seed_45/20261107_163545",
+   "started": "2026-11-07 16:35:45",
+   "status": "finished",
+   "kind": "clean_op",
+   "config": {},
+   "metrics": {
+    "clean_op/train_seed": {
+     "final": 45
+    },
+    "clean_op/mlp_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/mlp_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/mlp_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/mlp_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/mlp_host_ip/tie_frac_benign": {
+     "final": 0.014291066616068385
+    },
+    "clean_op/mlp_host_ip/tie_frac_malicious": {
+     "final": 0.005492818791679319
+    },
+    "clean_op/mlp_host_ip/recall_at_logit0": {
+     "final": 0.9365323999729487
+    },
+    "clean_op/mlp_host_ip/fpr_at_logit0": {
+     "final": 0.07266615425186367
+    },
+    "clean_op/mlp_host_ip/thr_test_1": {
+     "final": 26.400091171264677
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_1": {
+     "final": 0.010000128639699497
+    },
+    "clean_op/mlp_host_ip/thr_val_1": {
+     "final": 1.8726056766510224
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_1": {
+     "final": 0.8168844920112289
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_1": {
+     "final": 0.06116536311771176
+    },
+    "clean_op/mlp_host_ip/thr_test_5": {
+     "final": 3.077507913112639
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_5": {
+     "final": 0.6817284626737619
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_5": {
+     "final": 0.05000024119943656
+    },
+    "clean_op/mlp_host_ip/thr_val_5": {
+     "final": -1.5947120189666748
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_5": {
+     "final": 0.985184738258184
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_5": {
+     "final": 0.09138403452689535
+    },
+    "clean_op/mlp_host_ip/prob_thr_1": {
+     "final": 1.0
+    },
+    "clean_op/mlp_host_ip/prob_recall_1": {
+     "final": 0.002476061533891776
+    },
+    "clean_op/mlp_host_ip/prob_fpr_1": {
+     "final": 0.013124063342188033
+    },
+    "clean_op/mlp_host_ip/thr_val_recall90": {
+     "final": -1.2424144744873047
+    },
+    "clean_op/mlp_host_ip/val_recall_at_thr90": {
+     "final": 0.9000005456797624
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_r90": {
+     "final": 0.9780552457762083
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_r90": {
+     "final": 0.08787056273436546
+    },
+    "clean_op/xgb_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_host_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/recall_at_logit0": {
+     "final": 0.09004224786208048
+    },
+    "clean_op/xgb_host_ip/fpr_at_logit0": {
+     "final": 0.01478110347134229
+    },
+    "clean_op/xgb_host_ip/thr_test_1": {
+     "final": 0.4067736864089966
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_1": {
+     "final": 0.056162737809980094
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_1": {
+     "final": 0.011112058042232413
+    },
+    "clean_op/xgb_host_ip/thr_val_1": {
+     "final": 1.4287841320037842
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_1": {
+     "final": 0.019785286446074305
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_1": {
+     "final": 0.0016389501714123996
+    },
+    "clean_op/xgb_host_ip/thr_test_5": {
+     "final": -1.7010546922683716
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_5": {
+     "final": 0.6381078102850869
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_5": {
+     "final": 0.05006938503791655
+    },
+    "clean_op/xgb_host_ip/thr_val_5": {
+     "final": -1.4359172582626343
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_5": {
+     "final": 0.4779770089945778
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_5": {
+     "final": 0.04226336727277405
+    },
+    "clean_op/xgb_host_ip/prob_thr_1": {
+     "final": 0.6003140211105347
+    },
+    "clean_op/xgb_host_ip/prob_recall_1": {
+     "final": 0.056162737809980094
+    },
+    "clean_op/xgb_host_ip/prob_fpr_1": {
+     "final": 0.011112058042232413
+    },
+    "clean_op/xgb_host_ip/thr_val_recall90": {
+     "final": -1.6402889490127563
+    },
+    "clean_op/xgb_host_ip/val_recall_at_thr90": {
+     "final": 0.900001455146033
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_r90": {
+     "final": 0.6056014220529596
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_r90": {
+     "final": 0.04787165617181118
+    },
+    "clean_op/xgb_plain/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_plain/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_plain/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_plain/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_plain/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/recall_at_logit0": {
+     "final": 0.788363538477247
+    },
+    "clean_op/xgb_plain/fpr_at_logit0": {
+     "final": 0.045968592617367646
+    },
+    "clean_op/xgb_plain/thr_test_1": {
+     "final": 2.850658416748047
+    },
+    "clean_op/xgb_plain/recall_test_thr_1": {
+     "final": 0.1606708339908317
+    },
+    "clean_op/xgb_plain/fpr_test_thr_1": {
+     "final": 0.010002138635004149
+    },
+    "clean_op/xgb_plain/thr_val_1": {
+     "final": 3.185023784637451
+    },
+    "clean_op/xgb_plain/recall_val_thr_1": {
+     "final": 0.1254894771528707
+    },
+    "clean_op/xgb_plain/fpr_val_thr_1": {
+     "final": 0.007551954358634618
+    },
+    "clean_op/xgb_plain/thr_test_5": {
+     "final": -0.4855691194534302
+    },
+    "clean_op/xgb_plain/recall_test_thr_5": {
+     "final": 0.8221691214009423
+    },
+    "clean_op/xgb_plain/fpr_test_thr_5": {
+     "final": 0.05000064319849749
+    },
+    "clean_op/xgb_plain/thr_val_5": {
+     "final": -1.5683900117874146
+    },
+    "clean_op/xgb_plain/recall_val_thr_5": {
+     "final": 0.9292507435809373
+    },
+    "clean_op/xgb_plain/fpr_val_thr_5": {
+     "final": 0.07304564136538177
+    },
+    "clean_op/xgb_plain/prob_thr_1": {
+     "final": 0.9453526735305786
+    },
+    "clean_op/xgb_plain/prob_recall_1": {
+     "final": 0.1606708339908317
+    },
+    "clean_op/xgb_plain/prob_fpr_1": {
+     "final": 0.010002138635004149
+    },
+    "clean_op/xgb_plain/thr_val_recall90": {
+     "final": 1.1113697290420532
+    },
+    "clean_op/xgb_plain/val_recall_at_thr90": {
+     "final": 0.9324897124207021
+    },
+    "clean_op/xgb_plain/recall_test_thr_r90": {
+     "final": 0.5844662196119721
+    },
+    "clean_op/xgb_plain/fpr_test_thr_r90": {
+     "final": 0.03608383770815511
+    },
+    "clean_op/gnn_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/gnn_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/gnn_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/gnn_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/gnn_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/recall_at_logit0": {
+     "final": 0.5843644454934951
+    },
+    "clean_op/gnn_ip/fpr_at_logit0": {
+     "final": 0.06255869186289581
+    },
+    "clean_op/gnn_ip/thr_test_1": {
+     "final": 7.950937271118164
+    },
+    "clean_op/gnn_ip/recall_test_thr_1": {
+     "final": 0.04738198511909893
+    },
+    "clean_op/gnn_ip/fpr_test_thr_1": {
+     "final": 0.011387427398969596
+    },
+    "clean_op/gnn_ip/thr_val_1": {
+     "final": 2.5418663311005885
+    },
+    "clean_op/gnn_ip/recall_val_thr_1": {
+     "final": 0.45565300528694996
+    },
+    "clean_op/gnn_ip/fpr_val_thr_1": {
+     "final": 0.048827609938703186
+    },
+    "clean_op/gnn_ip/thr_test_5": {
+     "final": 2.413217067718506
+    },
+    "clean_op/gnn_ip/recall_test_thr_5": {
+     "final": 0.46360133188175373
+    },
+    "clean_op/gnn_ip/fpr_test_thr_5": {
+     "final": 0.05000426119004586
+    },
+    "clean_op/gnn_ip/thr_val_5": {
+     "final": 0.41809868812561035
+    },
+    "clean_op/gnn_ip/recall_val_thr_5": {
+     "final": 0.5835940121015063
+    },
+    "clean_op/gnn_ip/fpr_val_thr_5": {
+     "final": 0.05996016993304304
+    },
+    "clean_op/gnn_ip/prob_thr_1": {
+     "final": 0.9996477365493774
+    },
+    "clean_op/gnn_ip/prob_recall_1": {
+     "final": 0.04738198511909893
+    },
+    "clean_op/gnn_ip/prob_fpr_1": {
+     "final": 0.011387427398969596
+    },
+    "clean_op/gnn_ip/thr_val_recall90": {
+     "final": 0.06673052906990051
+    },
+    "clean_op/gnn_ip/val_recall_at_thr90": {
+     "final": 0.9004955984864056
+    },
+    "clean_op/gnn_ip/recall_test_thr_r90": {
+     "final": 0.584316707796229
+    },
+    "clean_op/gnn_ip/fpr_test_thr_r90": {
+     "final": 0.062165536781306076
+    }
+   },
+   "artifacts": [
+    "clean_op.json (4 KB)",
+    "config.json (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "27a3c03",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/E025/seed_45/20261107_163545",
+   "label": "20261107_163545"
+  },
+  {
+   "dir": "results/E025/seed_46/20261107_164825",
+   "started": "2026-11-07 16:48:25",
+   "status": "finished",
+   "kind": "clean_op",
+   "config": {},
+   "metrics": {
+    "clean_op/train_seed": {
+     "final": 46
+    },
+    "clean_op/mlp_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/mlp_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/mlp_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/mlp_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/mlp_host_ip/tie_frac_benign": {
+     "final": 0.012977735684009442
+    },
+    "clean_op/mlp_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/recall_at_logit0": {
+     "final": 0.874156799770859
+    },
+    "clean_op/mlp_host_ip/fpr_at_logit0": {
+     "final": 0.08017308471567411
+    },
+    "clean_op/mlp_host_ip/thr_test_1": {
+     "final": 41.86504970550538
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_1": {
+     "final": 0.010000128639699497
+    },
+    "clean_op/mlp_host_ip/thr_val_1": {
+     "final": 1.2969880104064941
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_1": {
+     "final": 0.651300653343429
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_1": {
+     "final": 0.05843739749023946
+    },
+    "clean_op/mlp_host_ip/thr_test_5": {
+     "final": 1.9721823930740356
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_5": {
+     "final": 0.49474785876537053
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_5": {
+     "final": 0.05000104519755842
+    },
+    "clean_op/mlp_host_ip/thr_val_5": {
+     "final": -1.5346053838729858
+    },
+    "clean_op/mlp_host_ip/recall_val_thr_5": {
+     "final": 0.9818314965370278
+    },
+    "clean_op/mlp_host_ip/fpr_val_thr_5": {
+     "final": 0.09068254616557216
+    },
+    "clean_op/mlp_host_ip/prob_thr_1": {
+     "final": 1.0
+    },
+    "clean_op/mlp_host_ip/prob_recall_1": {
+     "final": 0.0
+    },
+    "clean_op/mlp_host_ip/prob_fpr_1": {
+     "final": 0.012942359766647584
+    },
+    "clean_op/mlp_host_ip/thr_val_recall90": {
+     "final": -0.8534339666366577
+    },
+    "clean_op/mlp_host_ip/val_recall_at_thr90": {
+     "final": 0.9000008488351859
+    },
+    "clean_op/mlp_host_ip/recall_test_thr_r90": {
+     "final": 0.9644828217222435
+    },
+    "clean_op/mlp_host_ip/fpr_test_thr_r90": {
+     "final": 0.08758795739453153
+    },
+    "clean_op/xgb_host_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_host_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_host_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_host_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_host_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_host_ip/recall_at_logit0": {
+     "final": 0.1406863089610288
+    },
+    "clean_op/xgb_host_ip/fpr_at_logit0": {
+     "final": 0.020545770005081267
+    },
+    "clean_op/xgb_host_ip/thr_test_1": {
+     "final": 0.34056487679481506
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_1": {
+     "final": 0.10319796160032674
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_1": {
+     "final": 0.010002540634065079
+    },
+    "clean_op/xgb_host_ip/thr_val_1": {
+     "final": 1.7521687746047974
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_1": {
+     "final": 0.022230185872028494
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_1": {
+     "final": 0.0015979462671975198
+    },
+    "clean_op/xgb_host_ip/thr_test_5": {
+     "final": -0.9960392713546753
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_5": {
+     "final": 0.6063711924213754
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_5": {
+     "final": 0.05001109517408167
+    },
+    "clean_op/xgb_host_ip/thr_val_5": {
+     "final": -1.5419392585754395
+    },
+    "clean_op/xgb_host_ip/recall_val_thr_5": {
+     "final": 0.8273347380592769
+    },
+    "clean_op/xgb_host_ip/fpr_val_thr_5": {
+     "final": 0.06239950023476745
+    },
+    "clean_op/xgb_host_ip/prob_thr_1": {
+     "final": 0.584327757358551
+    },
+    "clean_op/xgb_host_ip/prob_recall_1": {
+     "final": 0.10319796160032674
+    },
+    "clean_op/xgb_host_ip/prob_fpr_1": {
+     "final": 0.010002540634065079
+    },
+    "clean_op/xgb_host_ip/thr_val_recall90": {
+     "final": -1.0844804048538208
+    },
+    "clean_op/xgb_host_ip/val_recall_at_thr90": {
+     "final": 0.9000044867002684
+    },
+    "clean_op/xgb_host_ip/recall_test_thr_r90": {
+     "final": 0.6545905763133503
+    },
+    "clean_op/xgb_host_ip/fpr_test_thr_r90": {
+     "final": 0.05291634238742418
+    },
+    "clean_op/xgb_plain/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/xgb_plain/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/xgb_plain/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/xgb_plain/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/xgb_plain/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/xgb_plain/recall_at_logit0": {
+     "final": 0.80369231197646
+    },
+    "clean_op/xgb_plain/fpr_at_logit0": {
+     "final": 0.046836106590855006
+    },
+    "clean_op/xgb_plain/thr_test_1": {
+     "final": 3.515143871307373
+    },
+    "clean_op/xgb_plain/recall_test_thr_1": {
+     "final": 0.15968392340221263
+    },
+    "clean_op/xgb_plain/fpr_test_thr_1": {
+     "final": 0.010002138635004149
+    },
+    "clean_op/xgb_plain/thr_val_1": {
+     "final": 3.3910012245178223
+    },
+    "clean_op/xgb_plain/recall_val_thr_1": {
+     "final": 0.19292726233588509
+    },
+    "clean_op/xgb_plain/fpr_val_thr_1": {
+     "final": 0.011712644639262122
+    },
+    "clean_op/xgb_plain/thr_test_5": {
+     "final": -0.3871491551399231
+    },
+    "clean_op/xgb_plain/recall_test_thr_5": {
+     "final": 0.8230698389250531
+    },
+    "clean_op/xgb_plain/fpr_test_thr_5": {
+     "final": 0.0507716773973616
+    },
+    "clean_op/xgb_plain/thr_val_5": {
+     "final": -1.606086254119873
+    },
+    "clean_op/xgb_plain/recall_val_thr_5": {
+     "final": 0.9282926745177498
+    },
+    "clean_op/xgb_plain/fpr_val_thr_5": {
+     "final": 0.07673760074096467
+    },
+    "clean_op/xgb_plain/prob_thr_1": {
+     "final": 0.9711155891418457
+    },
+    "clean_op/xgb_plain/prob_recall_1": {
+     "final": 0.15968392340221263
+    },
+    "clean_op/xgb_plain/prob_fpr_1": {
+     "final": 0.010002138635004149
+    },
+    "clean_op/xgb_plain/thr_val_recall90": {
+     "final": 0.6375380754470825
+    },
+    "clean_op/xgb_plain/val_recall_at_thr90": {
+     "final": 0.9307974988464937
+    },
+    "clean_op/xgb_plain/recall_test_thr_r90": {
+     "final": 0.6893648366774032
+    },
+    "clean_op/xgb_plain/fpr_test_thr_r90": {
+     "final": 0.04122982768712252
+    },
+    "clean_op/gnn_ip/n_test_benign": {
+     "final": 2487568
+    },
+    "clean_op/gnn_ip/n_test_malicious": {
+     "final": 3016484
+    },
+    "clean_op/gnn_ip/n_val_benign": {
+     "final": 2205414
+    },
+    "clean_op/gnn_ip/n_val_malicious": {
+     "final": 3298638
+    },
+    "clean_op/gnn_ip/tie_frac_benign": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/tie_frac_malicious": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/recall_at_logit0": {
+     "final": 0.9217443221976314
+    },
+    "clean_op/gnn_ip/fpr_at_logit0": {
+     "final": 0.08842331144314447
+    },
+    "clean_op/gnn_ip/thr_test_1": {
+     "final": 9.163480758666992
+    },
+    "clean_op/gnn_ip/recall_test_thr_1": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/fpr_test_thr_1": {
+     "final": 0.0115618949914133
+    },
+    "clean_op/gnn_ip/thr_val_1": {
+     "final": 2.5334415435791016
+    },
+    "clean_op/gnn_ip/recall_val_thr_1": {
+     "final": 0.4179697289957447
+    },
+    "clean_op/gnn_ip/fpr_val_thr_1": {
+     "final": 0.046639529050060136
+    },
+    "clean_op/gnn_ip/thr_test_5": {
+     "final": 2.3664660453796387
+    },
+    "clean_op/gnn_ip/recall_test_thr_5": {
+     "final": 0.43714470224274354
+    },
+    "clean_op/gnn_ip/fpr_test_thr_5": {
+     "final": 0.0500247631421533
+    },
+    "clean_op/gnn_ip/thr_val_5": {
+     "final": 0.9407358169555664
+    },
+    "clean_op/gnn_ip/recall_val_thr_5": {
+     "final": 0.7945734172632773
+    },
+    "clean_op/gnn_ip/fpr_val_thr_5": {
+     "final": 0.07446067805985605
+    },
+    "clean_op/gnn_ip/prob_thr_1": {
+     "final": 0.9998952150344849
+    },
+    "clean_op/gnn_ip/prob_recall_1": {
+     "final": 0.0
+    },
+    "clean_op/gnn_ip/prob_fpr_1": {
+     "final": 0.0115618949914133
+    },
+    "clean_op/gnn_ip/thr_val_recall90": {
+     "final": 0.36147016286849976
+    },
+    "clean_op/gnn_ip/val_recall_at_thr90": {
+     "final": 0.9001418161071327
+    },
+    "clean_op/gnn_ip/recall_test_thr_r90": {
+     "final": 0.9021987187732473
+    },
+    "clean_op/gnn_ip/fpr_test_thr_r90": {
+     "final": 0.08345982903783937
+    }
+   },
+   "artifacts": [
+    "clean_op.json (4 KB)",
+    "config.json (0 KB)"
+   ],
+   "log_tail": null,
+   "sha": "27a3c03",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/E025/seed_46/20261107_164825",
+   "label": "20261107_164825"
+  }
+ ],
+ "sha": "27a3c03",
+ "host": "CoShareStation1",
+ "started": "2026-11-07 15:55:54",
+ "status": "finished",
+ "config": {
+  "runs": 5
+ },
+ "metrics": {
+  "20261107_155554/clean_op/train_seed": {
+   "final": 42
+  },
+  "20261107_155554/clean_op/mlp_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_155554/clean_op/mlp_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_155554/clean_op/mlp_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_155554/clean_op/mlp_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_155554/clean_op/mlp_host_ip/tie_frac_benign": {
+   "final": 0.013205267152495932
+  },
+  "20261107_155554/clean_op/mlp_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/mlp_host_ip/recall_at_logit0": {
+   "final": 0.8100076115106196
+  },
+  "20261107_155554/clean_op/mlp_host_ip/fpr_at_logit0": {
+   "final": 0.06650833263653497
+  },
+  "20261107_155554/clean_op/mlp_host_ip/thr_test_1": {
+   "final": 83.31735435485841
+  },
+  "20261107_155554/clean_op/mlp_host_ip/recall_test_thr_1": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/mlp_host_ip/fpr_test_thr_1": {
+   "final": 0.010000128639699497
+  },
+  "20261107_155554/clean_op/mlp_host_ip/thr_val_1": {
+   "final": 3.678759880065954
+  },
+  "20261107_155554/clean_op/mlp_host_ip/recall_val_thr_1": {
+   "final": 0.38317723548343036
+  },
+  "20261107_155554/clean_op/mlp_host_ip/fpr_val_thr_1": {
+   "final": 0.04258737851588379
+  },
+  "20261107_155554/clean_op/mlp_host_ip/thr_test_5": {
+   "final": 2.437471783161157
+  },
+  "20261107_155554/clean_op/mlp_host_ip/recall_test_thr_5": {
+   "final": 0.48392200986313866
+  },
+  "20261107_155554/clean_op/mlp_host_ip/fpr_test_thr_5": {
+   "final": 0.05000024119943656
+  },
+  "20261107_155554/clean_op/mlp_host_ip/thr_val_5": {
+   "final": -1.5538578033447266
+  },
+  "20261107_155554/clean_op/mlp_host_ip/recall_val_thr_5": {
+   "final": 0.9835891720294223
+  },
+  "20261107_155554/clean_op/mlp_host_ip/fpr_val_thr_5": {
+   "final": 0.08218629601281252
+  },
+  "20261107_155554/clean_op/mlp_host_ip/prob_thr_1": {
+   "final": 1.0
+  },
+  "20261107_155554/clean_op/mlp_host_ip/prob_recall_1": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/mlp_host_ip/prob_fpr_1": {
+   "final": 0.013167479240768493
+  },
+  "20261107_155554/clean_op/mlp_host_ip/thr_val_recall90": {
+   "final": -1.8144416809082031
+  },
+  "20261107_155554/clean_op/mlp_host_ip/val_recall_at_thr90": {
+   "final": 0.9000005456797624
+  },
+  "20261107_155554/clean_op/mlp_host_ip/recall_test_thr_r90": {
+   "final": 0.9901086828241091
+  },
+  "20261107_155554/clean_op/mlp_host_ip/fpr_test_thr_r90": {
+   "final": 0.08324877953085101
+  },
+  "20261107_155554/clean_op/xgb_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_155554/clean_op/xgb_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_155554/clean_op/xgb_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_155554/clean_op/xgb_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_155554/clean_op/xgb_host_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/xgb_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/xgb_host_ip/recall_at_logit0": {
+   "final": 0.1314175709203165
+  },
+  "20261107_155554/clean_op/xgb_host_ip/fpr_at_logit0": {
+   "final": 0.011556669003621208
+  },
+  "20261107_155554/clean_op/xgb_host_ip/thr_test_1": {
+   "final": 0.14194202423095703
+  },
+  "20261107_155554/clean_op/xgb_host_ip/recall_test_thr_1": {
+   "final": 0.1240122606319145
+  },
+  "20261107_155554/clean_op/xgb_host_ip/fpr_test_thr_1": {
+   "final": 0.010019022595563217
+  },
+  "20261107_155554/clean_op/xgb_host_ip/thr_val_1": {
+   "final": 1.562911868095398
+  },
+  "20261107_155554/clean_op/xgb_host_ip/recall_val_thr_1": {
+   "final": 0.043503297216229225
+  },
+  "20261107_155554/clean_op/xgb_host_ip/fpr_val_thr_1": {
+   "final": 0.003480507869533617
+  },
+  "20261107_155554/clean_op/xgb_host_ip/thr_test_5": {
+   "final": -1.4954547882080078
+  },
+  "20261107_155554/clean_op/xgb_host_ip/recall_test_thr_5": {
+   "final": 0.5454320327904938
+  },
+  "20261107_155554/clean_op/xgb_host_ip/fpr_test_thr_5": {
+   "final": 0.05000828118065516
+  },
+  "20261107_155554/clean_op/xgb_host_ip/thr_val_5": {
+   "final": -1.3992717266082764
+  },
+  "20261107_155554/clean_op/xgb_host_ip/recall_val_thr_5": {
+   "final": 0.5010140945551178
+  },
+  "20261107_155554/clean_op/xgb_host_ip/fpr_val_thr_5": {
+   "final": 0.045029522811034714
+  },
+  "20261107_155554/clean_op/xgb_host_ip/prob_thr_1": {
+   "final": 0.5354260802268982
+  },
+  "20261107_155554/clean_op/xgb_host_ip/prob_recall_1": {
+   "final": 0.1240122606319145
+  },
+  "20261107_155554/clean_op/xgb_host_ip/prob_fpr_1": {
+   "final": 0.010019022595563217
+  },
+  "20261107_155554/clean_op/xgb_host_ip/thr_val_recall90": {
+   "final": -1.4602093696594238
+  },
+  "20261107_155554/clean_op/xgb_host_ip/val_recall_at_thr90": {
+   "final": 0.9000823976441186
+  },
+  "20261107_155554/clean_op/xgb_host_ip/recall_test_thr_r90": {
+   "final": 0.5263860176284708
+  },
+  "20261107_155554/clean_op/xgb_host_ip/fpr_test_thr_r90": {
+   "final": 0.04849998070404508
+  },
+  "20261107_155554/clean_op/xgb_plain/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_155554/clean_op/xgb_plain/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_155554/clean_op/xgb_plain/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_155554/clean_op/xgb_plain/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_155554/clean_op/xgb_plain/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/xgb_plain/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/xgb_plain/recall_at_logit0": {
+   "final": 0.8021908950950842
+  },
+  "20261107_155554/clean_op/xgb_plain/fpr_at_logit0": {
+   "final": 0.04563412939867372
+  },
+  "20261107_155554/clean_op/xgb_plain/thr_test_1": {
+   "final": 3.0081515312194824
+  },
+  "20261107_155554/clean_op/xgb_plain/recall_test_thr_1": {
+   "final": 0.1921621331324814
+  },
+  "20261107_155554/clean_op/xgb_plain/fpr_test_thr_1": {
+   "final": 0.01009057842840879
+  },
+  "20261107_155554/clean_op/xgb_plain/thr_val_1": {
+   "final": 2.664888620376587
+  },
+  "20261107_155554/clean_op/xgb_plain/recall_val_thr_1": {
+   "final": 0.2638273566178372
+  },
+  "20261107_155554/clean_op/xgb_plain/fpr_val_thr_1": {
+   "final": 0.014624725836640446
+  },
+  "20261107_155554/clean_op/xgb_plain/thr_test_5": {
+   "final": -0.8436662554740906
+  },
+  "20261107_155554/clean_op/xgb_plain/recall_test_thr_5": {
+   "final": 0.8242397440198589
+  },
+  "20261107_155554/clean_op/xgb_plain/fpr_test_thr_5": {
+   "final": 0.05000385919098493
+  },
+  "20261107_155554/clean_op/xgb_plain/thr_val_5": {
+   "final": -1.605701208114624
+  },
+  "20261107_155554/clean_op/xgb_plain/recall_val_thr_5": {
+   "final": 0.9277615926356646
+  },
+  "20261107_155554/clean_op/xgb_plain/fpr_val_thr_5": {
+   "final": 0.064077846314151
+  },
+  "20261107_155554/clean_op/xgb_plain/prob_thr_1": {
+   "final": 0.9529410004615784
+  },
+  "20261107_155554/clean_op/xgb_plain/prob_recall_1": {
+   "final": 0.1921621331324814
+  },
+  "20261107_155554/clean_op/xgb_plain/prob_fpr_1": {
+   "final": 0.01009057842840879
+  },
+  "20261107_155554/clean_op/xgb_plain/thr_val_recall90": {
+   "final": 1.0286332368850708
+  },
+  "20261107_155554/clean_op/xgb_plain/val_recall_at_thr90": {
+   "final": 0.9235778524348535
+  },
+  "20261107_155554/clean_op/xgb_plain/recall_test_thr_r90": {
+   "final": 0.6598118869518287
+  },
+  "20261107_155554/clean_op/xgb_plain/fpr_test_thr_r90": {
+   "final": 0.03837241836203071
+  },
+  "20261107_155554/clean_op/gnn_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_155554/clean_op/gnn_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_155554/clean_op/gnn_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_155554/clean_op/gnn_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_155554/clean_op/gnn_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/gnn_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_155554/clean_op/gnn_ip/recall_at_logit0": {
+   "final": 0.9834439698669046
+  },
+  "20261107_155554/clean_op/gnn_ip/fpr_at_logit0": {
+   "final": 0.13969668366854696
+  },
+  "20261107_155554/clean_op/gnn_ip/thr_test_1": {
+   "final": 6.646945953369141
+  },
+  "20261107_155554/clean_op/gnn_ip/recall_test_thr_1": {
+   "final": 0.07563375108238599
+  },
+  "20261107_155554/clean_op/gnn_ip/fpr_test_thr_1": {
+   "final": 0.012217153460729515
+  },
+  "20261107_155554/clean_op/gnn_ip/thr_val_1": {
+   "final": 2.8868935108184814
+  },
+  "20261107_155554/clean_op/gnn_ip/recall_val_thr_1": {
+   "final": 0.6224863118783325
+  },
+  "20261107_155554/clean_op/gnn_ip/fpr_val_thr_1": {
+   "final": 0.06664903230786053
+  },
+  "20261107_155554/clean_op/gnn_ip/thr_test_5": {
+   "final": 4.508559703826904
+  },
+  "20261107_155554/clean_op/gnn_ip/recall_test_thr_5": {
+   "final": 0.4787179378375619
+  },
+  "20261107_155554/clean_op/gnn_ip/fpr_test_thr_5": {
+   "final": 0.05013169489236073
+  },
+  "20261107_155554/clean_op/gnn_ip/thr_val_5": {
+   "final": 0.5055196285247803
+  },
+  "20261107_155554/clean_op/gnn_ip/recall_val_thr_5": {
+   "final": 0.9715367295168812
+  },
+  "20261107_155554/clean_op/gnn_ip/fpr_val_thr_5": {
+   "final": 0.13213548333151093
+  },
+  "20261107_155554/clean_op/gnn_ip/prob_thr_1": {
+   "final": 0.9987037181854248
+  },
+  "20261107_155554/clean_op/gnn_ip/prob_recall_1": {
+   "final": 0.07563375108238599
+  },
+  "20261107_155554/clean_op/gnn_ip/prob_fpr_1": {
+   "final": 0.012217153460729515
+  },
+  "20261107_155554/clean_op/gnn_ip/thr_val_recall90": {
+   "final": 0.128473162651062
+  },
+  "20261107_155554/clean_op/gnn_ip/val_recall_at_thr90": {
+   "final": 0.9000463221487172
+  },
+  "20261107_155554/clean_op/gnn_ip/recall_test_thr_r90": {
+   "final": 0.9807172854223659
+  },
+  "20261107_155554/clean_op/gnn_ip/fpr_test_thr_r90": {
+   "final": 0.13773332025496388
+  },
+  "20261107_160926/clean_op/train_seed": {
+   "final": 43
+  },
+  "20261107_160926/clean_op/mlp_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_160926/clean_op/mlp_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_160926/clean_op/mlp_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_160926/clean_op/mlp_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_160926/clean_op/mlp_host_ip/tie_frac_benign": {
+   "final": 0.01272246628031877
+  },
+  "20261107_160926/clean_op/mlp_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/mlp_host_ip/recall_at_logit0": {
+   "final": 0.9151777367292516
+  },
+  "20261107_160926/clean_op/mlp_host_ip/fpr_at_logit0": {
+   "final": 0.08679843123886463
+  },
+  "20261107_160926/clean_op/mlp_host_ip/thr_test_1": {
+   "final": 31.910726127624564
+  },
+  "20261107_160926/clean_op/mlp_host_ip/recall_test_thr_1": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/mlp_host_ip/fpr_test_thr_1": {
+   "final": 0.010000128639699497
+  },
+  "20261107_160926/clean_op/mlp_host_ip/thr_val_1": {
+   "final": 1.8505815553665168
+  },
+  "20261107_160926/clean_op/mlp_host_ip/recall_val_thr_1": {
+   "final": 0.6523880120033788
+  },
+  "20261107_160926/clean_op/mlp_host_ip/fpr_val_thr_1": {
+   "final": 0.052880564471001396
+  },
+  "20261107_160926/clean_op/mlp_host_ip/thr_test_5": {
+   "final": 1.9472794055938643
+  },
+  "20261107_160926/clean_op/mlp_host_ip/recall_test_thr_5": {
+   "final": 0.6272149960019678
+  },
+  "20261107_160926/clean_op/mlp_host_ip/fpr_test_thr_5": {
+   "final": 0.05000024119943656
+  },
+  "20261107_160926/clean_op/mlp_host_ip/thr_val_5": {
+   "final": -1.5538034439086914
+  },
+  "20261107_160926/clean_op/mlp_host_ip/recall_val_thr_5": {
+   "final": 0.9879996048379505
+  },
+  "20261107_160926/clean_op/mlp_host_ip/fpr_val_thr_5": {
+   "final": 0.09497629813536755
+  },
+  "20261107_160926/clean_op/mlp_host_ip/prob_thr_1": {
+   "final": 1.0
+  },
+  "20261107_160926/clean_op/mlp_host_ip/prob_recall_1": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/mlp_host_ip/prob_fpr_1": {
+   "final": 0.01270075833102854
+  },
+  "20261107_160926/clean_op/mlp_host_ip/thr_val_recall90": {
+   "final": -0.6574171066284177
+  },
+  "20261107_160926/clean_op/mlp_host_ip/val_recall_at_thr90": {
+   "final": 0.8999999393689153
+  },
+  "20261107_160926/clean_op/mlp_host_ip/recall_test_thr_r90": {
+   "final": 0.9683900196387583
+  },
+  "20261107_160926/clean_op/mlp_host_ip/fpr_test_thr_r90": {
+   "final": 0.09158664205360416
+  },
+  "20261107_160926/clean_op/xgb_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_160926/clean_op/xgb_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_160926/clean_op/xgb_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_160926/clean_op/xgb_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_160926/clean_op/xgb_host_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/xgb_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/xgb_host_ip/recall_at_logit0": {
+   "final": 0.11053696953141472
+  },
+  "20261107_160926/clean_op/xgb_host_ip/fpr_at_logit0": {
+   "final": 0.016372617753564928
+  },
+  "20261107_160926/clean_op/xgb_host_ip/thr_test_1": {
+   "final": 0.39770272374153137
+  },
+  "20261107_160926/clean_op/xgb_host_ip/recall_test_thr_1": {
+   "final": 0.06991318369333303
+  },
+  "20261107_160926/clean_op/xgb_host_ip/fpr_test_thr_1": {
+   "final": 0.010006560624674381
+  },
+  "20261107_160926/clean_op/xgb_host_ip/thr_val_1": {
+   "final": 1.9149025678634644
+  },
+  "20261107_160926/clean_op/xgb_host_ip/recall_val_thr_1": {
+   "final": 0.010108457396094261
+  },
+  "20261107_160926/clean_op/xgb_host_ip/fpr_val_thr_1": {
+   "final": 0.0009700237340245574
+  },
+  "20261107_160926/clean_op/xgb_host_ip/thr_test_5": {
+   "final": -1.2082098722457886
+  },
+  "20261107_160926/clean_op/xgb_host_ip/recall_test_thr_5": {
+   "final": 0.701302576111791
+  },
+  "20261107_160926/clean_op/xgb_host_ip/fpr_test_thr_5": {
+   "final": 0.050029185131823535
+  },
+  "20261107_160926/clean_op/xgb_host_ip/thr_val_5": {
+   "final": -1.6276623010635376
+  },
+  "20261107_160926/clean_op/xgb_host_ip/recall_val_thr_5": {
+   "final": 0.8638431365788779
+  },
+  "20261107_160926/clean_op/xgb_host_ip/fpr_val_thr_5": {
+   "final": 0.06366740527294128
+  },
+  "20261107_160926/clean_op/xgb_host_ip/prob_thr_1": {
+   "final": 0.5981355905532837
+  },
+  "20261107_160926/clean_op/xgb_host_ip/prob_recall_1": {
+   "final": 0.06991318369333303
+  },
+  "20261107_160926/clean_op/xgb_host_ip/prob_fpr_1": {
+   "final": 0.010006560624674381
+  },
+  "20261107_160926/clean_op/xgb_host_ip/thr_val_recall90": {
+   "final": -1.3149588108062744
+  },
+  "20261107_160926/clean_op/xgb_host_ip/val_recall_at_thr90": {
+   "final": 0.9003037011033038
+  },
+  "20261107_160926/clean_op/xgb_host_ip/recall_test_thr_r90": {
+   "final": 0.7528937663849701
+  },
+  "20261107_160926/clean_op/xgb_host_ip/fpr_test_thr_r90": {
+   "final": 0.05349924102577296
+  },
+  "20261107_160926/clean_op/xgb_plain/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_160926/clean_op/xgb_plain/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_160926/clean_op/xgb_plain/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_160926/clean_op/xgb_plain/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_160926/clean_op/xgb_plain/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/xgb_plain/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/xgb_plain/recall_at_logit0": {
+   "final": 0.8007640683656867
+  },
+  "20261107_160926/clean_op/xgb_plain/fpr_at_logit0": {
+   "final": 0.04566910331697465
+  },
+  "20261107_160926/clean_op/xgb_plain/thr_test_1": {
+   "final": 2.9330921173095703
+  },
+  "20261107_160926/clean_op/xgb_plain/recall_test_thr_1": {
+   "final": 0.18346724199432188
+  },
+  "20261107_160926/clean_op/xgb_plain/fpr_test_thr_1": {
+   "final": 0.010055202511046935
+  },
+  "20261107_160926/clean_op/xgb_plain/thr_val_1": {
+   "final": 2.6412510871887207
+  },
+  "20261107_160926/clean_op/xgb_plain/recall_val_thr_1": {
+   "final": 0.24334854751425833
+  },
+  "20261107_160926/clean_op/xgb_plain/fpr_val_thr_1": {
+   "final": 0.012607494548892734
+  },
+  "20261107_160926/clean_op/xgb_plain/thr_test_5": {
+   "final": -0.6583020091056824
+  },
+  "20261107_160926/clean_op/xgb_plain/recall_test_thr_5": {
+   "final": 0.8198594787839086
+  },
+  "20261107_160926/clean_op/xgb_plain/fpr_test_thr_5": {
+   "final": 0.05007943501443981
+  },
+  "20261107_160926/clean_op/xgb_plain/thr_val_5": {
+   "final": -1.6059199571609497
+  },
+  "20261107_160926/clean_op/xgb_plain/recall_val_thr_5": {
+   "final": 0.9274035599061689
+  },
+  "20261107_160926/clean_op/xgb_plain/fpr_val_thr_5": {
+   "final": 0.06965678928174024
+  },
+  "20261107_160926/clean_op/xgb_plain/prob_thr_1": {
+   "final": 0.9494582414627075
+  },
+  "20261107_160926/clean_op/xgb_plain/prob_recall_1": {
+   "final": 0.18346724199432188
+  },
+  "20261107_160926/clean_op/xgb_plain/prob_fpr_1": {
+   "final": 0.010055202511046935
+  },
+  "20261107_160926/clean_op/xgb_plain/thr_val_recall90": {
+   "final": 0.6009561419487
+  },
+  "20261107_160926/clean_op/xgb_plain/val_recall_at_thr90": {
+   "final": 0.9350243949169323
+  },
+  "20261107_160926/clean_op/xgb_plain/recall_test_thr_r90": {
+   "final": 0.6689122170049634
+  },
+  "20261107_160926/clean_op/xgb_plain/fpr_test_thr_r90": {
+   "final": 0.039684543296906856
+  },
+  "20261107_160926/clean_op/gnn_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_160926/clean_op/gnn_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_160926/clean_op/gnn_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_160926/clean_op/gnn_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_160926/clean_op/gnn_ip/tie_frac_benign": {
+   "final": 4.0199906093019364e-07
+  },
+  "20261107_160926/clean_op/gnn_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_160926/clean_op/gnn_ip/recall_at_logit0": {
+   "final": 0.8578540446427032
+  },
+  "20261107_160926/clean_op/gnn_ip/fpr_at_logit0": {
+   "final": 0.07357145613707847
+  },
+  "20261107_160926/clean_op/gnn_ip/thr_test_1": {
+   "final": 7.303123474121094
+  },
+  "20261107_160926/clean_op/gnn_ip/recall_test_thr_1": {
+   "final": 0.0005479889832003087
+  },
+  "20261107_160926/clean_op/gnn_ip/fpr_test_thr_1": {
+   "final": 0.012538752709473671
+  },
+  "20261107_160926/clean_op/gnn_ip/thr_val_1": {
+   "final": 2.8615331649780273
+  },
+  "20261107_160926/clean_op/gnn_ip/recall_val_thr_1": {
+   "final": 0.395412009478585
+  },
+  "20261107_160926/clean_op/gnn_ip/fpr_val_thr_1": {
+   "final": 0.0432466569758093
+  },
+  "20261107_160926/clean_op/gnn_ip/thr_test_5": {
+   "final": 2.0074923038482666
+  },
+  "20261107_160926/clean_op/gnn_ip/recall_test_thr_5": {
+   "final": 0.48096923438015915
+  },
+  "20261107_160926/clean_op/gnn_ip/fpr_test_thr_5": {
+   "final": 0.050258324596553744
+  },
+  "20261107_160926/clean_op/gnn_ip/thr_val_5": {
+   "final": 0.4720189869403839
+  },
+  "20261107_160926/clean_op/gnn_ip/recall_val_thr_5": {
+   "final": 0.7373226577697743
+  },
+  "20261107_160926/clean_op/gnn_ip/fpr_val_thr_5": {
+   "final": 0.06678892798106424
+  },
+  "20261107_160926/clean_op/gnn_ip/prob_thr_1": {
+   "final": 0.9993270635604858
+  },
+  "20261107_160926/clean_op/gnn_ip/prob_recall_1": {
+   "final": 0.0005479889832003087
+  },
+  "20261107_160926/clean_op/gnn_ip/prob_fpr_1": {
+   "final": 0.012538752709473671
+  },
+  "20261107_160926/clean_op/gnn_ip/thr_val_recall90": {
+   "final": 0.3567512333393097
+  },
+  "20261107_160926/clean_op/gnn_ip/val_recall_at_thr90": {
+   "final": 0.9000123687412805
+  },
+  "20261107_160926/clean_op/gnn_ip/recall_test_thr_r90": {
+   "final": 0.7820548691788188
+  },
+  "20261107_160926/clean_op/gnn_ip/fpr_test_thr_r90": {
+   "final": 0.06869158953644684
+  },
+  "20261107_162237/clean_op/train_seed": {
+   "final": 44
+  },
+  "20261107_162237/clean_op/mlp_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_162237/clean_op/mlp_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_162237/clean_op/mlp_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_162237/clean_op/mlp_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_162237/clean_op/mlp_host_ip/tie_frac_benign": {
+   "final": 0.012761460189228998
+  },
+  "20261107_162237/clean_op/mlp_host_ip/tie_frac_malicious": {
+   "final": 0.0012279196574555011
+  },
+  "20261107_162237/clean_op/mlp_host_ip/recall_at_logit0": {
+   "final": 0.8627282624406428
+  },
+  "20261107_162237/clean_op/mlp_host_ip/fpr_at_logit0": {
+   "final": 0.06929458812784213
+  },
+  "20261107_162237/clean_op/mlp_host_ip/thr_test_1": {
+   "final": 49.84141490936286
+  },
+  "20261107_162237/clean_op/mlp_host_ip/recall_test_thr_1": {
+   "final": 0.0
+  },
+  "20261107_162237/clean_op/mlp_host_ip/fpr_test_thr_1": {
+   "final": 0.010000128639699497
+  },
+  "20261107_162237/clean_op/mlp_host_ip/thr_val_1": {
+   "final": 2.172523021697998
+  },
+  "20261107_162237/clean_op/mlp_host_ip/recall_val_thr_1": {
+   "final": 0.5371561725505588
+  },
+  "20261107_162237/clean_op/mlp_host_ip/fpr_val_thr_1": {
+   "final": 0.05208018434068938
+  },
+  "20261107_162237/clean_op/mlp_host_ip/thr_test_5": {
+   "final": 2.385269260406483
+  },
+  "20261107_162237/clean_op/mlp_host_ip/recall_test_thr_5": {
+   "final": 0.501275325842935
+  },
+  "20261107_162237/clean_op/mlp_host_ip/fpr_test_thr_5": {
+   "final": 0.05000024119943656
+  },
+  "20261107_162237/clean_op/mlp_host_ip/thr_val_5": {
+   "final": -1.552055835723877
+  },
+  "20261107_162237/clean_op/mlp_host_ip/recall_val_thr_5": {
+   "final": 0.9780138068028871
+  },
+  "20261107_162237/clean_op/mlp_host_ip/fpr_val_thr_5": {
+   "final": 0.08724786618898459
+  },
+  "20261107_162237/clean_op/mlp_host_ip/prob_thr_1": {
+   "final": 1.0
+  },
+  "20261107_162237/clean_op/mlp_host_ip/prob_recall_1": {
+   "final": 0.0
+  },
+  "20261107_162237/clean_op/mlp_host_ip/prob_fpr_1": {
+   "final": 0.012668598406154124
+  },
+  "20261107_162237/clean_op/mlp_host_ip/thr_val_recall90": {
+   "final": -0.6264933347702026
+  },
+  "20261107_162237/clean_op/mlp_host_ip/val_recall_at_thr90": {
+   "final": 0.9082348532939959
+  },
+  "20261107_162237/clean_op/mlp_host_ip/recall_test_thr_r90": {
+   "final": 0.9201235610730903
+  },
+  "20261107_162237/clean_op/mlp_host_ip/fpr_test_thr_r90": {
+   "final": 0.07856549047101426
+  },
+  "20261107_162237/clean_op/xgb_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_162237/clean_op/xgb_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_162237/clean_op/xgb_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_162237/clean_op/xgb_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_162237/clean_op/xgb_host_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_162237/clean_op/xgb_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_162237/clean_op/xgb_host_ip/recall_at_logit0": {
+   "final": 0.10836490430580768
+  },
+  "20261107_162237/clean_op/xgb_host_ip/fpr_at_logit0": {
+   "final": 0.014528246062017199
+  },
+  "20261107_162237/clean_op/xgb_host_ip/thr_test_1": {
+   "final": 0.3731656074523926
+  },
+  "20261107_162237/clean_op/xgb_host_ip/recall_test_thr_1": {
+   "final": 0.08246256237394264
+  },
+  "20261107_162237/clean_op/xgb_host_ip/fpr_test_thr_1": {
+   "final": 0.010651367118406412
+  },
+  "20261107_162237/clean_op/xgb_host_ip/thr_val_1": {
+   "final": 1.787142038345337
+  },
+  "20261107_162237/clean_op/xgb_host_ip/recall_val_thr_1": {
+   "final": 0.02265385793526503
+  },
+  "20261107_162237/clean_op/xgb_host_ip/fpr_val_thr_1": {
+   "final": 0.0012755430203315046
+  },
+  "20261107_162237/clean_op/xgb_host_ip/thr_test_5": {
+   "final": -1.5127547979354858
+  },
+  "20261107_162237/clean_op/xgb_host_ip/recall_test_thr_5": {
+   "final": 0.4285283793980011
+  },
+  "20261107_162237/clean_op/xgb_host_ip/fpr_test_thr_5": {
+   "final": 0.050003457191924
+  },
+  "20261107_162237/clean_op/xgb_host_ip/thr_val_5": {
+   "final": -1.3890132904052734
+  },
+  "20261107_162237/clean_op/xgb_host_ip/recall_val_thr_5": {
+   "final": 0.39901355352788215
+  },
+  "20261107_162237/clean_op/xgb_host_ip/fpr_val_thr_5": {
+   "final": 0.04678625870729966
+  },
+  "20261107_162237/clean_op/xgb_host_ip/prob_thr_1": {
+   "final": 0.5922237038612366
+  },
+  "20261107_162237/clean_op/xgb_host_ip/prob_recall_1": {
+   "final": 0.08246256237394264
+  },
+  "20261107_162237/clean_op/xgb_host_ip/prob_fpr_1": {
+   "final": 0.010651367118406412
+  },
+  "20261107_162237/clean_op/xgb_host_ip/thr_val_recall90": {
+   "final": -0.4577544629573822
+  },
+  "20261107_162237/clean_op/xgb_host_ip/val_recall_at_thr90": {
+   "final": 0.9002427668631721
+  },
+  "20261107_162237/clean_op/xgb_host_ip/recall_test_thr_r90": {
+   "final": 0.14927345876855305
+  },
+  "20261107_162237/clean_op/xgb_host_ip/fpr_test_thr_r90": {
+   "final": 0.020669585715847767
+  },
+  "20261107_162237/clean_op/xgb_plain/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_162237/clean_op/xgb_plain/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_162237/clean_op/xgb_plain/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_162237/clean_op/xgb_plain/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_162237/clean_op/xgb_plain/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_162237/clean_op/xgb_plain/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_162237/clean_op/xgb_plain/recall_at_logit0": {
+   "final": 0.7951727905733961
+  },
+  "20261107_162237/clean_op/xgb_plain/fpr_at_logit0": {
+   "final": 0.046405967595659695
+  },
+  "20261107_162237/clean_op/xgb_plain/thr_test_1": {
+   "final": 3.0854668927192717
+  },
+  "20261107_162237/clean_op/xgb_plain/recall_test_thr_1": {
+   "final": 0.17650847808242975
+  },
+  "20261107_162237/clean_op/xgb_plain/fpr_test_thr_1": {
+   "final": 0.010000128639699497
+  },
+  "20261107_162237/clean_op/xgb_plain/thr_val_1": {
+   "final": 2.8827056884765625
+  },
+  "20261107_162237/clean_op/xgb_plain/recall_val_thr_1": {
+   "final": 0.19023173999928394
+  },
+  "20261107_162237/clean_op/xgb_plain/fpr_val_thr_1": {
+   "final": 0.011375769426202621
+  },
+  "20261107_162237/clean_op/xgb_plain/thr_test_5": {
+   "final": -0.43079859018325806
+  },
+  "20261107_162237/clean_op/xgb_plain/recall_test_thr_5": {
+   "final": 0.8237010373666825
+  },
+  "20261107_162237/clean_op/xgb_plain/fpr_test_thr_5": {
+   "final": 0.050020743151544
+  },
+  "20261107_162237/clean_op/xgb_plain/thr_val_5": {
+   "final": -1.6252844333648682
+  },
+  "20261107_162237/clean_op/xgb_plain/recall_val_thr_5": {
+   "final": 0.9291380295735034
+  },
+  "20261107_162237/clean_op/xgb_plain/fpr_val_thr_5": {
+   "final": 0.0754278878004541
+  },
+  "20261107_162237/clean_op/xgb_plain/prob_thr_1": {
+   "final": 0.956289286017418
+  },
+  "20261107_162237/clean_op/xgb_plain/prob_recall_1": {
+   "final": 0.17650847808242975
+  },
+  "20261107_162237/clean_op/xgb_plain/prob_fpr_1": {
+   "final": 0.010000128639699497
+  },
+  "20261107_162237/clean_op/xgb_plain/thr_val_recall90": {
+   "final": 0.7265944480895996
+  },
+  "20261107_162237/clean_op/xgb_plain/val_recall_at_thr90": {
+   "final": 0.9361697161070721
+  },
+  "20261107_162237/clean_op/xgb_plain/recall_test_thr_r90": {
+   "final": 0.6822867285223458
+  },
+  "20261107_162237/clean_op/xgb_plain/fpr_test_thr_r90": {
+   "final": 0.040630045088214675
+  },
+  "20261107_162237/clean_op/gnn_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_162237/clean_op/gnn_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_162237/clean_op/gnn_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_162237/clean_op/gnn_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_162237/clean_op/gnn_ip/tie_frac_benign": {
+   "final": 4.0199906093019364e-07
+  },
+  "20261107_162237/clean_op/gnn_ip/tie_frac_malicious": {
+   "final": 2.9836060791305373e-06
+  },
+  "20261107_162237/clean_op/gnn_ip/recall_at_logit0": {
+   "final": 0.9905648430424295
+  },
+  "20261107_162237/clean_op/gnn_ip/fpr_at_logit0": {
+   "final": 0.12718164890366815
+  },
+  "20261107_162237/clean_op/gnn_ip/thr_test_1": {
+   "final": 10.820140838623047
+  },
+  "20261107_162237/clean_op/gnn_ip/recall_test_thr_1": {
+   "final": 0.010894803353838443
+  },
+  "20261107_162237/clean_op/gnn_ip/fpr_test_thr_1": {
+   "final": 0.01349068648575637
+  },
+  "20261107_162237/clean_op/gnn_ip/thr_val_1": {
+   "final": 4.387310981750488
+  },
+  "20261107_162237/clean_op/gnn_ip/recall_val_thr_1": {
+   "final": 0.5026162910196109
+  },
+  "20261107_162237/clean_op/gnn_ip/fpr_val_thr_1": {
+   "final": 0.0530976439639037
+  },
+  "20261107_162237/clean_op/gnn_ip/thr_test_5": {
+   "final": 5.4105224609375
+  },
+  "20261107_162237/clean_op/gnn_ip/recall_test_thr_5": {
+   "final": 0.47567698021935473
+  },
+  "20261107_162237/clean_op/gnn_ip/fpr_test_thr_5": {
+   "final": 0.05000627118535051
+  },
+  "20261107_162237/clean_op/gnn_ip/thr_val_5": {
+   "final": 1.910532832145691
+  },
+  "20261107_162237/clean_op/gnn_ip/recall_val_thr_5": {
+   "final": 0.9521489257029044
+  },
+  "20261107_162237/clean_op/gnn_ip/fpr_val_thr_5": {
+   "final": 0.08395147388935699
+  },
+  "20261107_162237/clean_op/gnn_ip/prob_thr_1": {
+   "final": 0.9999799728393555
+  },
+  "20261107_162237/clean_op/gnn_ip/prob_recall_1": {
+   "final": 0.010920992784977476
+  },
+  "20261107_162237/clean_op/gnn_ip/prob_fpr_1": {
+   "final": 0.01349068648575637
+  },
+  "20261107_162237/clean_op/gnn_ip/thr_val_recall90": {
+   "final": 1.046912670135498
+  },
+  "20261107_162237/clean_op/gnn_ip/val_recall_at_thr90": {
+   "final": 0.9000620862307412
+  },
+  "20261107_162237/clean_op/gnn_ip/recall_test_thr_r90": {
+   "final": 0.974360546914885
+  },
+  "20261107_162237/clean_op/gnn_ip/fpr_test_thr_r90": {
+   "final": 0.1037535456317174
+  },
+  "20261107_163545/clean_op/train_seed": {
+   "final": 45
+  },
+  "20261107_163545/clean_op/mlp_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_163545/clean_op/mlp_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_163545/clean_op/mlp_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_163545/clean_op/mlp_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_163545/clean_op/mlp_host_ip/tie_frac_benign": {
+   "final": 0.014291066616068385
+  },
+  "20261107_163545/clean_op/mlp_host_ip/tie_frac_malicious": {
+   "final": 0.005492818791679319
+  },
+  "20261107_163545/clean_op/mlp_host_ip/recall_at_logit0": {
+   "final": 0.9365323999729487
+  },
+  "20261107_163545/clean_op/mlp_host_ip/fpr_at_logit0": {
+   "final": 0.07266615425186367
+  },
+  "20261107_163545/clean_op/mlp_host_ip/thr_test_1": {
+   "final": 26.400091171264677
+  },
+  "20261107_163545/clean_op/mlp_host_ip/recall_test_thr_1": {
+   "final": 0.0
+  },
+  "20261107_163545/clean_op/mlp_host_ip/fpr_test_thr_1": {
+   "final": 0.010000128639699497
+  },
+  "20261107_163545/clean_op/mlp_host_ip/thr_val_1": {
+   "final": 1.8726056766510224
+  },
+  "20261107_163545/clean_op/mlp_host_ip/recall_val_thr_1": {
+   "final": 0.8168844920112289
+  },
+  "20261107_163545/clean_op/mlp_host_ip/fpr_val_thr_1": {
+   "final": 0.06116536311771176
+  },
+  "20261107_163545/clean_op/mlp_host_ip/thr_test_5": {
+   "final": 3.077507913112639
+  },
+  "20261107_163545/clean_op/mlp_host_ip/recall_test_thr_5": {
+   "final": 0.6817284626737619
+  },
+  "20261107_163545/clean_op/mlp_host_ip/fpr_test_thr_5": {
+   "final": 0.05000024119943656
+  },
+  "20261107_163545/clean_op/mlp_host_ip/thr_val_5": {
+   "final": -1.5947120189666748
+  },
+  "20261107_163545/clean_op/mlp_host_ip/recall_val_thr_5": {
+   "final": 0.985184738258184
+  },
+  "20261107_163545/clean_op/mlp_host_ip/fpr_val_thr_5": {
+   "final": 0.09138403452689535
+  },
+  "20261107_163545/clean_op/mlp_host_ip/prob_thr_1": {
+   "final": 1.0
+  },
+  "20261107_163545/clean_op/mlp_host_ip/prob_recall_1": {
+   "final": 0.002476061533891776
+  },
+  "20261107_163545/clean_op/mlp_host_ip/prob_fpr_1": {
+   "final": 0.013124063342188033
+  },
+  "20261107_163545/clean_op/mlp_host_ip/thr_val_recall90": {
+   "final": -1.2424144744873047
+  },
+  "20261107_163545/clean_op/mlp_host_ip/val_recall_at_thr90": {
+   "final": 0.9000005456797624
+  },
+  "20261107_163545/clean_op/mlp_host_ip/recall_test_thr_r90": {
+   "final": 0.9780552457762083
+  },
+  "20261107_163545/clean_op/mlp_host_ip/fpr_test_thr_r90": {
+   "final": 0.08787056273436546
+  },
+  "20261107_163545/clean_op/xgb_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_163545/clean_op/xgb_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_163545/clean_op/xgb_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_163545/clean_op/xgb_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_163545/clean_op/xgb_host_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_163545/clean_op/xgb_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_163545/clean_op/xgb_host_ip/recall_at_logit0": {
+   "final": 0.09004224786208048
+  },
+  "20261107_163545/clean_op/xgb_host_ip/fpr_at_logit0": {
+   "final": 0.01478110347134229
+  },
+  "20261107_163545/clean_op/xgb_host_ip/thr_test_1": {
+   "final": 0.4067736864089966
+  },
+  "20261107_163545/clean_op/xgb_host_ip/recall_test_thr_1": {
+   "final": 0.056162737809980094
+  },
+  "20261107_163545/clean_op/xgb_host_ip/fpr_test_thr_1": {
+   "final": 0.011112058042232413
+  },
+  "20261107_163545/clean_op/xgb_host_ip/thr_val_1": {
+   "final": 1.4287841320037842
+  },
+  "20261107_163545/clean_op/xgb_host_ip/recall_val_thr_1": {
+   "final": 0.019785286446074305
+  },
+  "20261107_163545/clean_op/xgb_host_ip/fpr_val_thr_1": {
+   "final": 0.0016389501714123996
+  },
+  "20261107_163545/clean_op/xgb_host_ip/thr_test_5": {
+   "final": -1.7010546922683716
+  },
+  "20261107_163545/clean_op/xgb_host_ip/recall_test_thr_5": {
+   "final": 0.6381078102850869
+  },
+  "20261107_163545/clean_op/xgb_host_ip/fpr_test_thr_5": {
+   "final": 0.05006938503791655
+  },
+  "20261107_163545/clean_op/xgb_host_ip/thr_val_5": {
+   "final": -1.4359172582626343
+  },
+  "20261107_163545/clean_op/xgb_host_ip/recall_val_thr_5": {
+   "final": 0.4779770089945778
+  },
+  "20261107_163545/clean_op/xgb_host_ip/fpr_val_thr_5": {
+   "final": 0.04226336727277405
+  },
+  "20261107_163545/clean_op/xgb_host_ip/prob_thr_1": {
+   "final": 0.6003140211105347
+  },
+  "20261107_163545/clean_op/xgb_host_ip/prob_recall_1": {
+   "final": 0.056162737809980094
+  },
+  "20261107_163545/clean_op/xgb_host_ip/prob_fpr_1": {
+   "final": 0.011112058042232413
+  },
+  "20261107_163545/clean_op/xgb_host_ip/thr_val_recall90": {
+   "final": -1.6402889490127563
+  },
+  "20261107_163545/clean_op/xgb_host_ip/val_recall_at_thr90": {
+   "final": 0.900001455146033
+  },
+  "20261107_163545/clean_op/xgb_host_ip/recall_test_thr_r90": {
+   "final": 0.6056014220529596
+  },
+  "20261107_163545/clean_op/xgb_host_ip/fpr_test_thr_r90": {
+   "final": 0.04787165617181118
+  },
+  "20261107_163545/clean_op/xgb_plain/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_163545/clean_op/xgb_plain/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_163545/clean_op/xgb_plain/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_163545/clean_op/xgb_plain/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_163545/clean_op/xgb_plain/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_163545/clean_op/xgb_plain/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_163545/clean_op/xgb_plain/recall_at_logit0": {
+   "final": 0.788363538477247
+  },
+  "20261107_163545/clean_op/xgb_plain/fpr_at_logit0": {
+   "final": 0.045968592617367646
+  },
+  "20261107_163545/clean_op/xgb_plain/thr_test_1": {
+   "final": 2.850658416748047
+  },
+  "20261107_163545/clean_op/xgb_plain/recall_test_thr_1": {
+   "final": 0.1606708339908317
+  },
+  "20261107_163545/clean_op/xgb_plain/fpr_test_thr_1": {
+   "final": 0.010002138635004149
+  },
+  "20261107_163545/clean_op/xgb_plain/thr_val_1": {
+   "final": 3.185023784637451
+  },
+  "20261107_163545/clean_op/xgb_plain/recall_val_thr_1": {
+   "final": 0.1254894771528707
+  },
+  "20261107_163545/clean_op/xgb_plain/fpr_val_thr_1": {
+   "final": 0.007551954358634618
+  },
+  "20261107_163545/clean_op/xgb_plain/thr_test_5": {
+   "final": -0.4855691194534302
+  },
+  "20261107_163545/clean_op/xgb_plain/recall_test_thr_5": {
+   "final": 0.8221691214009423
+  },
+  "20261107_163545/clean_op/xgb_plain/fpr_test_thr_5": {
+   "final": 0.05000064319849749
+  },
+  "20261107_163545/clean_op/xgb_plain/thr_val_5": {
+   "final": -1.5683900117874146
+  },
+  "20261107_163545/clean_op/xgb_plain/recall_val_thr_5": {
+   "final": 0.9292507435809373
+  },
+  "20261107_163545/clean_op/xgb_plain/fpr_val_thr_5": {
+   "final": 0.07304564136538177
+  },
+  "20261107_163545/clean_op/xgb_plain/prob_thr_1": {
+   "final": 0.9453526735305786
+  },
+  "20261107_163545/clean_op/xgb_plain/prob_recall_1": {
+   "final": 0.1606708339908317
+  },
+  "20261107_163545/clean_op/xgb_plain/prob_fpr_1": {
+   "final": 0.010002138635004149
+  },
+  "20261107_163545/clean_op/xgb_plain/thr_val_recall90": {
+   "final": 1.1113697290420532
+  },
+  "20261107_163545/clean_op/xgb_plain/val_recall_at_thr90": {
+   "final": 0.9324897124207021
+  },
+  "20261107_163545/clean_op/xgb_plain/recall_test_thr_r90": {
+   "final": 0.5844662196119721
+  },
+  "20261107_163545/clean_op/xgb_plain/fpr_test_thr_r90": {
+   "final": 0.03608383770815511
+  },
+  "20261107_163545/clean_op/gnn_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_163545/clean_op/gnn_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_163545/clean_op/gnn_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_163545/clean_op/gnn_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_163545/clean_op/gnn_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_163545/clean_op/gnn_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_163545/clean_op/gnn_ip/recall_at_logit0": {
+   "final": 0.5843644454934951
+  },
+  "20261107_163545/clean_op/gnn_ip/fpr_at_logit0": {
+   "final": 0.06255869186289581
+  },
+  "20261107_163545/clean_op/gnn_ip/thr_test_1": {
+   "final": 7.950937271118164
+  },
+  "20261107_163545/clean_op/gnn_ip/recall_test_thr_1": {
+   "final": 0.04738198511909893
+  },
+  "20261107_163545/clean_op/gnn_ip/fpr_test_thr_1": {
+   "final": 0.011387427398969596
+  },
+  "20261107_163545/clean_op/gnn_ip/thr_val_1": {
+   "final": 2.5418663311005885
+  },
+  "20261107_163545/clean_op/gnn_ip/recall_val_thr_1": {
+   "final": 0.45565300528694996
+  },
+  "20261107_163545/clean_op/gnn_ip/fpr_val_thr_1": {
+   "final": 0.048827609938703186
+  },
+  "20261107_163545/clean_op/gnn_ip/thr_test_5": {
+   "final": 2.413217067718506
+  },
+  "20261107_163545/clean_op/gnn_ip/recall_test_thr_5": {
+   "final": 0.46360133188175373
+  },
+  "20261107_163545/clean_op/gnn_ip/fpr_test_thr_5": {
+   "final": 0.05000426119004586
+  },
+  "20261107_163545/clean_op/gnn_ip/thr_val_5": {
+   "final": 0.41809868812561035
+  },
+  "20261107_163545/clean_op/gnn_ip/recall_val_thr_5": {
+   "final": 0.5835940121015063
+  },
+  "20261107_163545/clean_op/gnn_ip/fpr_val_thr_5": {
+   "final": 0.05996016993304304
+  },
+  "20261107_163545/clean_op/gnn_ip/prob_thr_1": {
+   "final": 0.9996477365493774
+  },
+  "20261107_163545/clean_op/gnn_ip/prob_recall_1": {
+   "final": 0.04738198511909893
+  },
+  "20261107_163545/clean_op/gnn_ip/prob_fpr_1": {
+   "final": 0.011387427398969596
+  },
+  "20261107_163545/clean_op/gnn_ip/thr_val_recall90": {
+   "final": 0.06673052906990051
+  },
+  "20261107_163545/clean_op/gnn_ip/val_recall_at_thr90": {
+   "final": 0.9004955984864056
+  },
+  "20261107_163545/clean_op/gnn_ip/recall_test_thr_r90": {
+   "final": 0.584316707796229
+  },
+  "20261107_163545/clean_op/gnn_ip/fpr_test_thr_r90": {
+   "final": 0.062165536781306076
+  },
+  "20261107_164825/clean_op/train_seed": {
+   "final": 46
+  },
+  "20261107_164825/clean_op/mlp_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_164825/clean_op/mlp_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_164825/clean_op/mlp_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_164825/clean_op/mlp_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_164825/clean_op/mlp_host_ip/tie_frac_benign": {
+   "final": 0.012977735684009442
+  },
+  "20261107_164825/clean_op/mlp_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/mlp_host_ip/recall_at_logit0": {
+   "final": 0.874156799770859
+  },
+  "20261107_164825/clean_op/mlp_host_ip/fpr_at_logit0": {
+   "final": 0.08017308471567411
+  },
+  "20261107_164825/clean_op/mlp_host_ip/thr_test_1": {
+   "final": 41.86504970550538
+  },
+  "20261107_164825/clean_op/mlp_host_ip/recall_test_thr_1": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/mlp_host_ip/fpr_test_thr_1": {
+   "final": 0.010000128639699497
+  },
+  "20261107_164825/clean_op/mlp_host_ip/thr_val_1": {
+   "final": 1.2969880104064941
+  },
+  "20261107_164825/clean_op/mlp_host_ip/recall_val_thr_1": {
+   "final": 0.651300653343429
+  },
+  "20261107_164825/clean_op/mlp_host_ip/fpr_val_thr_1": {
+   "final": 0.05843739749023946
+  },
+  "20261107_164825/clean_op/mlp_host_ip/thr_test_5": {
+   "final": 1.9721823930740356
+  },
+  "20261107_164825/clean_op/mlp_host_ip/recall_test_thr_5": {
+   "final": 0.49474785876537053
+  },
+  "20261107_164825/clean_op/mlp_host_ip/fpr_test_thr_5": {
+   "final": 0.05000104519755842
+  },
+  "20261107_164825/clean_op/mlp_host_ip/thr_val_5": {
+   "final": -1.5346053838729858
+  },
+  "20261107_164825/clean_op/mlp_host_ip/recall_val_thr_5": {
+   "final": 0.9818314965370278
+  },
+  "20261107_164825/clean_op/mlp_host_ip/fpr_val_thr_5": {
+   "final": 0.09068254616557216
+  },
+  "20261107_164825/clean_op/mlp_host_ip/prob_thr_1": {
+   "final": 1.0
+  },
+  "20261107_164825/clean_op/mlp_host_ip/prob_recall_1": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/mlp_host_ip/prob_fpr_1": {
+   "final": 0.012942359766647584
+  },
+  "20261107_164825/clean_op/mlp_host_ip/thr_val_recall90": {
+   "final": -0.8534339666366577
+  },
+  "20261107_164825/clean_op/mlp_host_ip/val_recall_at_thr90": {
+   "final": 0.9000008488351859
+  },
+  "20261107_164825/clean_op/mlp_host_ip/recall_test_thr_r90": {
+   "final": 0.9644828217222435
+  },
+  "20261107_164825/clean_op/mlp_host_ip/fpr_test_thr_r90": {
+   "final": 0.08758795739453153
+  },
+  "20261107_164825/clean_op/xgb_host_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_164825/clean_op/xgb_host_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_164825/clean_op/xgb_host_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_164825/clean_op/xgb_host_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_164825/clean_op/xgb_host_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/xgb_host_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/xgb_host_ip/recall_at_logit0": {
+   "final": 0.1406863089610288
+  },
+  "20261107_164825/clean_op/xgb_host_ip/fpr_at_logit0": {
+   "final": 0.020545770005081267
+  },
+  "20261107_164825/clean_op/xgb_host_ip/thr_test_1": {
+   "final": 0.34056487679481506
+  },
+  "20261107_164825/clean_op/xgb_host_ip/recall_test_thr_1": {
+   "final": 0.10319796160032674
+  },
+  "20261107_164825/clean_op/xgb_host_ip/fpr_test_thr_1": {
+   "final": 0.010002540634065079
+  },
+  "20261107_164825/clean_op/xgb_host_ip/thr_val_1": {
+   "final": 1.7521687746047974
+  },
+  "20261107_164825/clean_op/xgb_host_ip/recall_val_thr_1": {
+   "final": 0.022230185872028494
+  },
+  "20261107_164825/clean_op/xgb_host_ip/fpr_val_thr_1": {
+   "final": 0.0015979462671975198
+  },
+  "20261107_164825/clean_op/xgb_host_ip/thr_test_5": {
+   "final": -0.9960392713546753
+  },
+  "20261107_164825/clean_op/xgb_host_ip/recall_test_thr_5": {
+   "final": 0.6063711924213754
+  },
+  "20261107_164825/clean_op/xgb_host_ip/fpr_test_thr_5": {
+   "final": 0.05001109517408167
+  },
+  "20261107_164825/clean_op/xgb_host_ip/thr_val_5": {
+   "final": -1.5419392585754395
+  },
+  "20261107_164825/clean_op/xgb_host_ip/recall_val_thr_5": {
+   "final": 0.8273347380592769
+  },
+  "20261107_164825/clean_op/xgb_host_ip/fpr_val_thr_5": {
+   "final": 0.06239950023476745
+  },
+  "20261107_164825/clean_op/xgb_host_ip/prob_thr_1": {
+   "final": 0.584327757358551
+  },
+  "20261107_164825/clean_op/xgb_host_ip/prob_recall_1": {
+   "final": 0.10319796160032674
+  },
+  "20261107_164825/clean_op/xgb_host_ip/prob_fpr_1": {
+   "final": 0.010002540634065079
+  },
+  "20261107_164825/clean_op/xgb_host_ip/thr_val_recall90": {
+   "final": -1.0844804048538208
+  },
+  "20261107_164825/clean_op/xgb_host_ip/val_recall_at_thr90": {
+   "final": 0.9000044867002684
+  },
+  "20261107_164825/clean_op/xgb_host_ip/recall_test_thr_r90": {
+   "final": 0.6545905763133503
+  },
+  "20261107_164825/clean_op/xgb_host_ip/fpr_test_thr_r90": {
+   "final": 0.05291634238742418
+  },
+  "20261107_164825/clean_op/xgb_plain/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_164825/clean_op/xgb_plain/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_164825/clean_op/xgb_plain/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_164825/clean_op/xgb_plain/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_164825/clean_op/xgb_plain/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/xgb_plain/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/xgb_plain/recall_at_logit0": {
+   "final": 0.80369231197646
+  },
+  "20261107_164825/clean_op/xgb_plain/fpr_at_logit0": {
+   "final": 0.046836106590855006
+  },
+  "20261107_164825/clean_op/xgb_plain/thr_test_1": {
+   "final": 3.515143871307373
+  },
+  "20261107_164825/clean_op/xgb_plain/recall_test_thr_1": {
+   "final": 0.15968392340221263
+  },
+  "20261107_164825/clean_op/xgb_plain/fpr_test_thr_1": {
+   "final": 0.010002138635004149
+  },
+  "20261107_164825/clean_op/xgb_plain/thr_val_1": {
+   "final": 3.3910012245178223
+  },
+  "20261107_164825/clean_op/xgb_plain/recall_val_thr_1": {
+   "final": 0.19292726233588509
+  },
+  "20261107_164825/clean_op/xgb_plain/fpr_val_thr_1": {
+   "final": 0.011712644639262122
+  },
+  "20261107_164825/clean_op/xgb_plain/thr_test_5": {
+   "final": -0.3871491551399231
+  },
+  "20261107_164825/clean_op/xgb_plain/recall_test_thr_5": {
+   "final": 0.8230698389250531
+  },
+  "20261107_164825/clean_op/xgb_plain/fpr_test_thr_5": {
+   "final": 0.0507716773973616
+  },
+  "20261107_164825/clean_op/xgb_plain/thr_val_5": {
+   "final": -1.606086254119873
+  },
+  "20261107_164825/clean_op/xgb_plain/recall_val_thr_5": {
+   "final": 0.9282926745177498
+  },
+  "20261107_164825/clean_op/xgb_plain/fpr_val_thr_5": {
+   "final": 0.07673760074096467
+  },
+  "20261107_164825/clean_op/xgb_plain/prob_thr_1": {
+   "final": 0.9711155891418457
+  },
+  "20261107_164825/clean_op/xgb_plain/prob_recall_1": {
+   "final": 0.15968392340221263
+  },
+  "20261107_164825/clean_op/xgb_plain/prob_fpr_1": {
+   "final": 0.010002138635004149
+  },
+  "20261107_164825/clean_op/xgb_plain/thr_val_recall90": {
+   "final": 0.6375380754470825
+  },
+  "20261107_164825/clean_op/xgb_plain/val_recall_at_thr90": {
+   "final": 0.9307974988464937
+  },
+  "20261107_164825/clean_op/xgb_plain/recall_test_thr_r90": {
+   "final": 0.6893648366774032
+  },
+  "20261107_164825/clean_op/xgb_plain/fpr_test_thr_r90": {
+   "final": 0.04122982768712252
+  },
+  "20261107_164825/clean_op/gnn_ip/n_test_benign": {
+   "final": 2487568
+  },
+  "20261107_164825/clean_op/gnn_ip/n_test_malicious": {
+   "final": 3016484
+  },
+  "20261107_164825/clean_op/gnn_ip/n_val_benign": {
+   "final": 2205414
+  },
+  "20261107_164825/clean_op/gnn_ip/n_val_malicious": {
+   "final": 3298638
+  },
+  "20261107_164825/clean_op/gnn_ip/tie_frac_benign": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/gnn_ip/tie_frac_malicious": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/gnn_ip/recall_at_logit0": {
+   "final": 0.9217443221976314
+  },
+  "20261107_164825/clean_op/gnn_ip/fpr_at_logit0": {
+   "final": 0.08842331144314447
+  },
+  "20261107_164825/clean_op/gnn_ip/thr_test_1": {
+   "final": 9.163480758666992
+  },
+  "20261107_164825/clean_op/gnn_ip/recall_test_thr_1": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/gnn_ip/fpr_test_thr_1": {
+   "final": 0.0115618949914133
+  },
+  "20261107_164825/clean_op/gnn_ip/thr_val_1": {
+   "final": 2.5334415435791016
+  },
+  "20261107_164825/clean_op/gnn_ip/recall_val_thr_1": {
+   "final": 0.4179697289957447
+  },
+  "20261107_164825/clean_op/gnn_ip/fpr_val_thr_1": {
+   "final": 0.046639529050060136
+  },
+  "20261107_164825/clean_op/gnn_ip/thr_test_5": {
+   "final": 2.3664660453796387
+  },
+  "20261107_164825/clean_op/gnn_ip/recall_test_thr_5": {
+   "final": 0.43714470224274354
+  },
+  "20261107_164825/clean_op/gnn_ip/fpr_test_thr_5": {
+   "final": 0.0500247631421533
+  },
+  "20261107_164825/clean_op/gnn_ip/thr_val_5": {
+   "final": 0.9407358169555664
+  },
+  "20261107_164825/clean_op/gnn_ip/recall_val_thr_5": {
+   "final": 0.7945734172632773
+  },
+  "20261107_164825/clean_op/gnn_ip/fpr_val_thr_5": {
+   "final": 0.07446067805985605
+  },
+  "20261107_164825/clean_op/gnn_ip/prob_thr_1": {
+   "final": 0.9998952150344849
+  },
+  "20261107_164825/clean_op/gnn_ip/prob_recall_1": {
+   "final": 0.0
+  },
+  "20261107_164825/clean_op/gnn_ip/prob_fpr_1": {
+   "final": 0.0115618949914133
+  },
+  "20261107_164825/clean_op/gnn_ip/thr_val_recall90": {
+   "final": 0.36147016286849976
+  },
+  "20261107_164825/clean_op/gnn_ip/val_recall_at_thr90": {
+   "final": 0.9001418161071327
+  },
+  "20261107_164825/clean_op/gnn_ip/recall_test_thr_r90": {
+   "final": 0.9021987187732473
+  },
+  "20261107_164825/clean_op/gnn_ip/fpr_test_thr_r90": {
+   "final": 0.08345982903783937
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/E025/seed_42/20261107_155554",
+  "CoShareStation1:results/E025/seed_43/20261107_160926",
+  "CoShareStation1:results/E025/seed_44/20261107_162237",
+  "CoShareStation1:results/E025/seed_45/20261107_163545",
+  "CoShareStation1:results/E025/seed_46/20261107_164825"
+ ]
+}

@@ -1,0 +1,1223 @@
+{
+ "id": "E014",
+ "runs": [
+  {
+   "dir": "results/runs/20261015_215403_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43",
+   "started": "2026-10-15 21:54:03",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261015_215403_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43",
+    "seed": 43,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.8123530232211148
+    },
+    "test_roc_auc": {
+     "final": 0.9943195381371891
+    },
+    "test_precision": {
+     "final": 0.8779815741870346
+    },
+    "test_recall": {
+     "final": 0.7558534686215451
+    },
+    "train_f1": {
+     "final": 0.5396997465625121
+    },
+    "val_f1": {
+     "final": 0.7066222090912927,
+     "best": 0.7696594719690172,
+     "best_step": 30
+    },
+    "epochs_run": {
+     "final": 45
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (28 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (10 KB)"
+   ],
+   "log_tail": "2026-10-15 23:14:22,242 - __main__ - INFO - Saved checkpoint: results/runs/20261015_215403_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/best_checkpoint.pt",
+   "sha": "9b85766",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261015_215403_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43",
+   "label": "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43"
+  },
+  {
+   "dir": "results/runs/20261015_231426_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43",
+   "started": "2026-10-15 23:14:26",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261015_231426_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43",
+    "seed": 43,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.6356226078208643
+    },
+    "test_roc_auc": {
+     "final": 0.9221979865714702
+    },
+    "test_precision": {
+     "final": 0.7092011953079702
+    },
+    "test_recall": {
+     "final": 0.5758762849261488
+    },
+    "train_f1": {
+     "final": 0.34901611264912663
+    },
+    "val_f1": {
+     "final": 0.7132487975513773,
+     "best": 0.7425209777453484,
+     "best_step": 22
+    },
+    "epochs_run": {
+     "final": 37
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (23 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (11 KB)"
+   ],
+   "log_tail": "2026-10-15 23:57:44,569 - __main__ - INFO - Saved checkpoint: results/runs/20261015_231426_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261015_231426_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43",
+   "label": "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43"
+  },
+  {
+   "dir": "results/runs/20261015_235749_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43",
+   "started": "2026-10-15 23:57:49",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261015_235749_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43",
+    "seed": 43,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.6638824487317491
+    },
+    "test_roc_auc": {
+     "final": 0.9362675470667734
+    },
+    "test_precision": {
+     "final": 0.774801291704583
+    },
+    "test_recall": {
+     "final": 0.5807443668475473
+    },
+    "train_f1": {
+     "final": 0.47959669029650487
+    },
+    "val_f1": {
+     "final": 0.7008846531903071,
+     "best": 0.7722894424673784,
+     "best_step": 9
+    },
+    "epochs_run": {
+     "final": 24
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (15 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (9 KB)"
+   ],
+   "log_tail": "2026-10-16 00:44:07,055 - __main__ - INFO - Saved checkpoint: results/runs/20261015_235749_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261015_235749_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43",
+   "label": "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43"
+  },
+  {
+   "dir": "results/runs/20261016_004411_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44",
+   "started": "2026-10-16 00:44:11",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_004411_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44",
+    "seed": 44,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.8825251913704945
+    },
+    "test_roc_auc": {
+     "final": 0.9939451472042486
+    },
+    "test_precision": {
+     "final": 0.8764726893883018
+    },
+    "test_recall": {
+     "final": 0.8886618659874088
+    },
+    "train_f1": {
+     "final": 0.5565292765964407
+    },
+    "val_f1": {
+     "final": 0.7435920256318974,
+     "best": 0.7643556930577041,
+     "best_step": 11
+    },
+    "epochs_run": {
+     "final": 26
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (17 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (4 KB)"
+   ],
+   "log_tail": "2026-10-16 01:26:55,434 - __main__ - INFO - Saved checkpoint: results/runs/20261016_004411_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_004411_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44",
+   "label": "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44"
+  },
+  {
+   "dir": "results/runs/20261016_012700_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44",
+   "started": "2026-10-16 01:27:00",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_012700_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44",
+    "seed": 44,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.5821245860014238
+    },
+    "test_roc_auc": {
+     "final": 0.8917093890588166
+    },
+    "test_precision": {
+     "final": 0.7171727882860791
+    },
+    "test_recall": {
+     "final": 0.48987752835438914
+    },
+    "train_f1": {
+     "final": 0.3401410701947965
+    },
+    "val_f1": {
+     "final": 0.7155963302752293,
+     "best": 0.7627419807350604,
+     "best_step": 10
+    },
+    "epochs_run": {
+     "final": 25
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (16 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (4 KB)"
+   ],
+   "log_tail": "2026-10-16 01:50:14,273 - __main__ - INFO - Saved checkpoint: results/runs/20261016_012700_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_012700_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44",
+   "label": "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44"
+  },
+  {
+   "dir": "results/runs/20261016_015018_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44",
+   "started": "2026-10-16 01:50:18",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_015018_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44",
+    "seed": 44,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.6768089660244562
+    },
+    "test_roc_auc": {
+     "final": 0.9353494154860261
+    },
+    "test_precision": {
+     "final": 0.7983076777943209
+    },
+    "test_recall": {
+     "final": 0.5874081764460889
+    },
+    "train_f1": {
+     "final": 0.5325910164431176
+    },
+    "val_f1": {
+     "final": 0.6587453992638822,
+     "best": 0.7647527536911178,
+     "best_step": 17
+    },
+    "epochs_run": {
+     "final": 32
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (20 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (5 KB)"
+   ],
+   "log_tail": "2026-10-16 02:41:51,769 - __main__ - INFO - Saved checkpoint: results/runs/20261016_015018_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_015018_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44",
+   "label": "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44"
+  },
+  {
+   "dir": "results/runs/20261016_024156_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45",
+   "started": "2026-10-16 02:41:56",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_024156_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45",
+    "seed": 45,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.8490660871171849
+    },
+    "test_roc_auc": {
+     "final": 0.9926991749471207
+    },
+    "test_precision": {
+     "final": 0.8822576184045686
+    },
+    "test_recall": {
+     "final": 0.8182814131622311
+    },
+    "train_f1": {
+     "final": 0.6681795343606193
+    },
+    "val_f1": {
+     "final": 0.737769942706038,
+     "best": 0.7757102745919192,
+     "best_step": 12
+    },
+    "epochs_run": {
+     "final": 27
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (17 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (4 KB)"
+   ],
+   "log_tail": "2026-10-16 03:26:25,959 - __main__ - INFO - Saved checkpoint: results/runs/20261016_024156_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_024156_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45",
+   "label": "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45"
+  },
+  {
+   "dir": "results/runs/20261016_032630_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45",
+   "started": "2026-10-16 03:26:30",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_032630_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45",
+    "seed": 45,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.5808305693531304
+    },
+    "test_roc_auc": {
+     "final": 0.8915336504474055
+    },
+    "test_precision": {
+     "final": 0.7114671894074972
+    },
+    "test_recall": {
+     "final": 0.49072559470275423
+    },
+    "train_f1": {
+     "final": 0.3250250003768901
+    },
+    "val_f1": {
+     "final": 0.7237968507429585,
+     "best": 0.7686278213240154,
+     "best_step": 6
+    },
+    "epochs_run": {
+     "final": 21
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (14 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (4 KB)"
+   ],
+   "log_tail": "2026-10-16 03:46:23,428 - __main__ - INFO - Saved checkpoint: results/runs/20261016_032630_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_032630_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45",
+   "label": "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45"
+  },
+  {
+   "dir": "results/runs/20261016_034627_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45",
+   "started": "2026-10-16 03:46:27",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_034627_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45",
+    "seed": 45,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.6250275109905251
+    },
+    "test_roc_auc": {
+     "final": 0.9542392894247868
+    },
+    "test_precision": {
+     "final": 0.8071325190708427
+    },
+    "test_recall": {
+     "final": 0.5099685521304271
+    },
+    "train_f1": {
+     "final": 0.6614747986877423
+    },
+    "val_f1": {
+     "final": 0.5475204558253554,
+     "best": 0.7735598367656829,
+     "best_step": 28
+    },
+    "epochs_run": {
+     "final": 43
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (26 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (5 KB)"
+   ],
+   "log_tail": "2026-10-16 04:55:10,190 - __main__ - INFO - Saved checkpoint: results/runs/20261016_034627_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_034627_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45",
+   "label": "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45"
+  },
+  {
+   "dir": "results/runs/20261016_045515_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46",
+   "started": "2026-10-16 04:55:15",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_045515_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46",
+    "seed": 46,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.8888375891799173
+    },
+    "test_roc_auc": {
+     "final": 0.9936797232467318
+    },
+    "test_precision": {
+     "final": 0.8614655228568434
+    },
+    "test_recall": {
+     "final": 0.9180061688527262
+    },
+    "train_f1": {
+     "final": 0.48551645280142297
+    },
+    "val_f1": {
+     "final": 0.6724036307909937,
+     "best": 0.7458325700677779,
+     "best_step": 8
+    },
+    "epochs_run": {
+     "final": 23
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (15 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (4 KB)"
+   ],
+   "log_tail": "2026-10-16 05:32:55,996 - __main__ - INFO - Saved checkpoint: results/runs/20261016_045515_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_045515_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46",
+   "label": "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46"
+  },
+  {
+   "dir": "results/runs/20261016_053301_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46",
+   "started": "2026-10-16 05:33:01",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_053301_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46",
+    "seed": 46,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.6403229190604175
+    },
+    "test_roc_auc": {
+     "final": 0.9137847765636287
+    },
+    "test_precision": {
+     "final": 0.7142581172449662
+    },
+    "test_recall": {
+     "final": 0.5802584640643202
+    },
+    "train_f1": {
+     "final": 0.3272660380378563
+    },
+    "val_f1": {
+     "final": 0.6029535095715588,
+     "best": 0.7442241968557757,
+     "best_step": 12
+    },
+    "epochs_run": {
+     "final": 27
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (17 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (5 KB)"
+   ],
+   "log_tail": "2026-10-16 05:58:44,777 - __main__ - INFO - Saved checkpoint: results/runs/20261016_053301_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_053301_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46",
+   "label": "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46"
+  },
+  {
+   "dir": "results/runs/20261016_055849_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46",
+   "started": "2026-10-16 05:58:49",
+   "status": "finished",
+   "kind": "gnn",
+   "config": {
+    "dataset": "ctu13",
+    "model": "egraphsage",
+    "run_id": "20261016_055849_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46",
+    "seed": 46,
+    "window_size": 10000,
+    "hidden_layers": 2,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "k": 5,
+    "max_flows": null
+   },
+   "metrics": {
+    "test_f1": {
+     "final": 0.6380784921040725
+    },
+    "test_roc_auc": {
+     "final": 0.9440790226928619
+    },
+    "test_precision": {
+     "final": 0.8168405884458174
+    },
+    "test_recall": {
+     "final": 0.5235104514368839
+    },
+    "train_f1": {
+     "final": 0.6664092490403072
+    },
+    "val_f1": {
+     "final": 0.7227386879323259,
+     "best": 0.7802917962209998,
+     "best_step": 19
+    },
+    "epochs_run": {
+     "final": 34
+    }
+   },
+   "artifacts": [
+    "best_checkpoint.pt (163 KB)",
+    "config.yaml (0 KB)",
+    "metrics.json (21 KB)",
+    "summary.csv (0 KB)",
+    "training_log.txt (5 KB)"
+   ],
+   "log_tail": "2026-10-16 06:53:25,508 - __main__ - INFO - Saved checkpoint: results/runs/20261016_055849_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/best_checkpoint.pt",
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/runs/20261016_055849_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46",
+   "label": "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46"
+  },
+  {
+   "dir": "results/graph_ablation/20261016_130624",
+   "started": "2026-10-16 13:06:24",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "ctu13/egraphsage/ip/knn/f1": {
+     "final": 0.85526973959838,
+     "n": 5
+    },
+    "ctu13/egraphsage/ip/knn/changed": {
+     "final": 0.0,
+     "n": 5
+    },
+    "ctu13/egraphsage/ip/none/f1": {
+     "final": 0.49234194589340186,
+     "n": 5
+    },
+    "ctu13/egraphsage/ip/none/changed": {
+     "final": 0.0450990221041145,
+     "n": 5
+    },
+    "ctu13/egraphsage/ip/random_dst/f1": {
+     "final": 0.3942833899519163,
+     "n": 15
+    },
+    "ctu13/egraphsage/ip/random_dst/changed": {
+     "final": 0.047312377061582686,
+     "n": 15
+    },
+    "ctu13/egraphsage/ip/random_src/f1": {
+     "final": 0.4505849280949856,
+     "n": 15
+    },
+    "ctu13/egraphsage/ip/random_src/changed": {
+     "final": 0.048071914778062025,
+     "n": 15
+    },
+    "ctu13/egraphsage/ip/random/f1": {
+     "final": 0.3931565821213744,
+     "n": 15
+    },
+    "ctu13/egraphsage/ip/random/changed": {
+     "final": 0.059046351102600404,
+     "n": 15
+    },
+    "ctu13/egraphsage/isolated/knn/f1": {
+     "final": 0.6156016427353288,
+     "n": 5
+    },
+    "ctu13/egraphsage/isolated/knn/changed": {
+     "final": 0.0,
+     "n": 5
+    },
+    "ctu13/egraphsage/isolated/none/f1": {
+     "final": 0.6156016427353288,
+     "n": 5
+    },
+    "ctu13/egraphsage/isolated/none/changed": {
+     "final": 0.0,
+     "n": 5
+    },
+    "ctu13/egraphsage/isolated/random_dst/f1": {
+     "final": 0.615601642735329,
+     "n": 15
+    },
+    "ctu13/egraphsage/isolated/random_dst/changed": {
+     "final": 0.0,
+     "n": 15
+    },
+    "ctu13/egraphsage/isolated/random_src/f1": {
+     "final": 0.615601642735329,
+     "n": 15
+    },
+    "ctu13/egraphsage/isolated/random_src/changed": {
+     "final": 0.0,
+     "n": 15
+    },
+    "ctu13/egraphsage/isolated/random/f1": {
+     "final": 0.615601642735329,
+     "n": 15
+    },
+    "ctu13/egraphsage/isolated/random/changed": {
+     "final": 0.0,
+     "n": 15
+    },
+    "ctu13/egraphsage/ipport/knn/f1": {
+     "final": 0.6558107408099827,
+     "n": 5
+    },
+    "ctu13/egraphsage/ipport/knn/changed": {
+     "final": 0.0,
+     "n": 5
+    },
+    "ctu13/egraphsage/ipport/none/f1": {
+     "final": 0.5846401191785149,
+     "n": 5
+    },
+    "ctu13/egraphsage/ipport/none/changed": {
+     "final": 0.021917208021572026,
+     "n": 5
+    },
+    "ctu13/egraphsage/ipport/random_dst/f1": {
+     "final": 0.4864317844763573,
+     "n": 15
+    },
+    "ctu13/egraphsage/ipport/random_dst/changed": {
+     "final": 0.025250624023632238,
+     "n": 15
+    },
+    "ctu13/egraphsage/ipport/random_src/f1": {
+     "final": 0.6188709770613324,
+     "n": 15
+    },
+    "ctu13/egraphsage/ipport/random_src/changed": {
+     "final": 0.006987699394464101,
+     "n": 15
+    },
+    "ctu13/egraphsage/ipport/random/f1": {
+     "final": 0.4631123782975467,
+     "n": 15
+    },
+    "ctu13/egraphsage/ipport/random/changed": {
+     "final": 0.030676285298293814,
+     "n": 15
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (42 KB)",
+    "window_counts.npz (630 KB)"
+   ],
+   "log_tail": null,
+   "sha": "28f76c3",
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/graph_ablation/20261016_130624",
+   "label": "20261016_130624"
+  }
+ ],
+ "sha": "9b85766",
+ "host": "CoSHARE2",
+ "started": "2026-10-15 21:54:03",
+ "status": "finished",
+ "config": {
+  "runs": 13
+ },
+ "metrics": {
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/test_f1": {
+   "final": 0.8123530232211148
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/test_roc_auc": {
+   "final": 0.9943195381371891
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/test_precision": {
+   "final": 0.8779815741870346
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/test_recall": {
+   "final": 0.7558534686215451
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/train_f1": {
+   "final": 0.5396997465625121
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/val_f1": {
+   "final": 0.7066222090912927,
+   "best": 0.7696594719690172,
+   "best_step": 30
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43/epochs_run": {
+   "final": 45
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/test_f1": {
+   "final": 0.6356226078208643
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/test_roc_auc": {
+   "final": 0.9221979865714702
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/test_precision": {
+   "final": 0.7092011953079702
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/test_recall": {
+   "final": 0.5758762849261488
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/train_f1": {
+   "final": 0.34901611264912663
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/val_f1": {
+   "final": 0.7132487975513773,
+   "best": 0.7425209777453484,
+   "best_step": 22
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43/epochs_run": {
+   "final": 37
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/test_f1": {
+   "final": 0.6638824487317491
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/test_roc_auc": {
+   "final": 0.9362675470667734
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/test_precision": {
+   "final": 0.774801291704583
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/test_recall": {
+   "final": 0.5807443668475473
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/train_f1": {
+   "final": 0.47959669029650487
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/val_f1": {
+   "final": 0.7008846531903071,
+   "best": 0.7722894424673784,
+   "best_step": 9
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43/epochs_run": {
+   "final": 24
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/test_f1": {
+   "final": 0.8825251913704945
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/test_roc_auc": {
+   "final": 0.9939451472042486
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/test_precision": {
+   "final": 0.8764726893883018
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/test_recall": {
+   "final": 0.8886618659874088
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/train_f1": {
+   "final": 0.5565292765964407
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/val_f1": {
+   "final": 0.7435920256318974,
+   "best": 0.7643556930577041,
+   "best_step": 11
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44/epochs_run": {
+   "final": 26
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/test_f1": {
+   "final": 0.5821245860014238
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/test_roc_auc": {
+   "final": 0.8917093890588166
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/test_precision": {
+   "final": 0.7171727882860791
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/test_recall": {
+   "final": 0.48987752835438914
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/train_f1": {
+   "final": 0.3401410701947965
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/val_f1": {
+   "final": 0.7155963302752293,
+   "best": 0.7627419807350604,
+   "best_step": 10
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44/epochs_run": {
+   "final": 25
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/test_f1": {
+   "final": 0.6768089660244562
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/test_roc_auc": {
+   "final": 0.9353494154860261
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/test_precision": {
+   "final": 0.7983076777943209
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/test_recall": {
+   "final": 0.5874081764460889
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/train_f1": {
+   "final": 0.5325910164431176
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/val_f1": {
+   "final": 0.6587453992638822,
+   "best": 0.7647527536911178,
+   "best_step": 17
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44/epochs_run": {
+   "final": 32
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/test_f1": {
+   "final": 0.8490660871171849
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/test_roc_auc": {
+   "final": 0.9926991749471207
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/test_precision": {
+   "final": 0.8822576184045686
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/test_recall": {
+   "final": 0.8182814131622311
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/train_f1": {
+   "final": 0.6681795343606193
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/val_f1": {
+   "final": 0.737769942706038,
+   "best": 0.7757102745919192,
+   "best_step": 12
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45/epochs_run": {
+   "final": 27
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/test_f1": {
+   "final": 0.5808305693531304
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/test_roc_auc": {
+   "final": 0.8915336504474055
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/test_precision": {
+   "final": 0.7114671894074972
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/test_recall": {
+   "final": 0.49072559470275423
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/train_f1": {
+   "final": 0.3250250003768901
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/val_f1": {
+   "final": 0.7237968507429585,
+   "best": 0.7686278213240154,
+   "best_step": 6
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45/epochs_run": {
+   "final": 21
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/test_f1": {
+   "final": 0.6250275109905251
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/test_roc_auc": {
+   "final": 0.9542392894247868
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/test_precision": {
+   "final": 0.8071325190708427
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/test_recall": {
+   "final": 0.5099685521304271
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/train_f1": {
+   "final": 0.6614747986877423
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/val_f1": {
+   "final": 0.5475204558253554,
+   "best": 0.7735598367656829,
+   "best_step": 28
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45/epochs_run": {
+   "final": 43
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/test_f1": {
+   "final": 0.8888375891799173
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/test_roc_auc": {
+   "final": 0.9936797232467318
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/test_precision": {
+   "final": 0.8614655228568434
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/test_recall": {
+   "final": 0.9180061688527262
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/train_f1": {
+   "final": 0.48551645280142297
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/val_f1": {
+   "final": 0.6724036307909937,
+   "best": 0.7458325700677779,
+   "best_step": 8
+  },
+  "ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46/epochs_run": {
+   "final": 23
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/test_f1": {
+   "final": 0.6403229190604175
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/test_roc_auc": {
+   "final": 0.9137847765636287
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/test_precision": {
+   "final": 0.7142581172449662
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/test_recall": {
+   "final": 0.5802584640643202
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/train_f1": {
+   "final": 0.3272660380378563
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/val_f1": {
+   "final": 0.6029535095715588,
+   "best": 0.7442241968557757,
+   "best_step": 12
+  },
+  "ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46/epochs_run": {
+   "final": 27
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/test_f1": {
+   "final": 0.6380784921040725
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/test_roc_auc": {
+   "final": 0.9440790226928619
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/test_precision": {
+   "final": 0.8168405884458174
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/test_recall": {
+   "final": 0.5235104514368839
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/train_f1": {
+   "final": 0.6664092490403072
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/val_f1": {
+   "final": 0.7227386879323259,
+   "best": 0.7802917962209998,
+   "best_step": 19
+  },
+  "ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46/epochs_run": {
+   "final": 34
+  },
+  "20261016_130624/ctu13/egraphsage/ip/knn/f1": {
+   "final": 0.85526973959838,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ip/knn/changed": {
+   "final": 0.0,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ip/none/f1": {
+   "final": 0.49234194589340186,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ip/none/changed": {
+   "final": 0.0450990221041145,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ip/random_dst/f1": {
+   "final": 0.3942833899519163,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ip/random_dst/changed": {
+   "final": 0.047312377061582686,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ip/random_src/f1": {
+   "final": 0.4505849280949856,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ip/random_src/changed": {
+   "final": 0.048071914778062025,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ip/random/f1": {
+   "final": 0.3931565821213744,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ip/random/changed": {
+   "final": 0.059046351102600404,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/knn/f1": {
+   "final": 0.6156016427353288,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/knn/changed": {
+   "final": 0.0,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/none/f1": {
+   "final": 0.6156016427353288,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/none/changed": {
+   "final": 0.0,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/random_dst/f1": {
+   "final": 0.615601642735329,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/random_dst/changed": {
+   "final": 0.0,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/random_src/f1": {
+   "final": 0.615601642735329,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/random_src/changed": {
+   "final": 0.0,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/random/f1": {
+   "final": 0.615601642735329,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/isolated/random/changed": {
+   "final": 0.0,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/knn/f1": {
+   "final": 0.6558107408099827,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/knn/changed": {
+   "final": 0.0,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/none/f1": {
+   "final": 0.5846401191785149,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/none/changed": {
+   "final": 0.021917208021572026,
+   "n": 5
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/random_dst/f1": {
+   "final": 0.4864317844763573,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/random_dst/changed": {
+   "final": 0.025250624023632238,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/random_src/f1": {
+   "final": 0.6188709770613324,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/random_src/changed": {
+   "final": 0.006987699394464101,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/random/f1": {
+   "final": 0.4631123782975467,
+   "n": 15
+  },
+  "20261016_130624/ctu13/egraphsage/ipport/random/changed": {
+   "final": 0.030676285298293814,
+   "n": 15
+  }
+ },
+ "artifacts": [
+  "CoSHARE2:results/runs/20261015_215403_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_43",
+  "CoSHARE2:results/runs/20261015_231426_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_43",
+  "CoSHARE2:results/runs/20261015_235749_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_43",
+  "CoSHARE2:results/runs/20261016_004411_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_44",
+  "CoSHARE2:results/runs/20261016_012700_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_44",
+  "CoSHARE2:results/runs/20261016_015018_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_44",
+  "CoSHARE2:results/runs/20261016_024156_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_45",
+  "CoSHARE2:results/runs/20261016_032630_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_45",
+  "CoSHARE2:results/runs/20261016_034627_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_45",
+  "CoSHARE2:results/runs/20261016_045515_ctu13_egraphsage_endpoint_ip_w10000_cwbal_L2_seed_46",
+  "CoSHARE2:results/runs/20261016_053301_ctu13_egraphsage_endpoint_isolated_w10000_cwbal_L2_seed_46",
+  "CoSHARE2:results/runs/20261016_055849_ctu13_egraphsage_endpoint_ipport_w10000_cwbal_L2_seed_46",
+  "CoSHARE2:results/graph_ablation/20261016_130624"
+ ]
+}
