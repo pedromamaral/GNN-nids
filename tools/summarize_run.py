@@ -29,7 +29,11 @@ REMOTE_REPO = "~/GNN-nids"
 TEST_KEYS = ("f1", "roc_auc", "precision", "recall")
 # Report CSVs: file -> (row key columns, value columns); rows sharing a key are averaged.
 CSV_SPECS = {
-    "graph_ablation.csv": (("dataset", "model", "node_key", "graph"), ("f1", "changed")),
+    # training_seed in the key since E027 (per-seed rows; random-graph draws are averaged). E014/E016 JSONs predate it.
+    "graph_ablation.csv": (("dataset", "model", "node_key", "training_seed", "graph"), ("f1", "changed", "changed_malicious")),
+    # E023 per-seed dirs (05): one checkpoint, attack seeds averaged; churn = ncr_*
+    "decomposition.csv": (("model", "training_seed", "attack", "epsilon", "condition"),
+                          ("clean_f1", "f1", "delta_f1", "ncr_global", "ncr_malicious")),
     "go_no_go.csv": (("dataset", "model", "epsilon"), ("structure_effect_mean", "adaptive_gain_mean")),
     # E023 (05b): A/B/C effects over training x attack seeds, per dataset x model x eps x attack
     "decomposition_effects.csv": (("dataset", "model", "epsilon", "attack"),
@@ -71,6 +75,9 @@ def numeric_leaves(obj, prefix="", out=None, limit=40):
     if isinstance(obj, dict):
         for k, v in obj.items():
             numeric_leaves(v, f"{prefix}{k}/" if not isinstance(v, (int, float)) else f"{prefix}{k}", out, limit)
+    elif isinstance(obj, list) and 0 < len(obj) <= 2 and all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in obj):
+        for name, x in zip(("lo", "hi"), obj):  # CI pairs, e.g. 07's ci95_mean
+            out[f"{prefix.rstrip('/')}/{name}"] = {"final": x}
     elif isinstance(obj, (int, float)) and not isinstance(obj, bool):
         out[prefix.rstrip("/")] = {"final": obj}
     return out
@@ -131,6 +138,9 @@ def extract(run_dir):
         else:
             rec["kind"], rec["status"] = "generic", "finished"
             rec["metrics"] = numeric_leaves(m)
+            if (d / "decomposition.csv").exists():  # E023 per-seed dir (05): metrics.json + decomposition.csv
+                rec["kind"] = "table"
+                rec["metrics"].update(table_metrics(d / "decomposition.csv", *CSV_SPECS["decomposition.csv"]))
     elif summary_path.exists() and (d / "config.json").exists() and not (d / "rows.csv").exists():
         rec["kind"], rec["status"] = "tabular", "finished"
         cfg = json.loads((d / "config.json").read_text())
@@ -157,7 +167,7 @@ def extract(run_dir):
             rec["metrics"].update(numeric_leaves(json.loads((d / "clean_stats.json").read_text()), "clean_stats/"))
     elif (d / "clean_op.json").exists():  # E025: clean-only operating-point diagnostic (no attack tables)
         rec["kind"], rec["status"] = "clean_op", "finished"
-        rec["metrics"].update(numeric_leaves(json.loads((d / "clean_op.json").read_text()), "clean_op/"))
+        rec["metrics"].update(numeric_leaves(json.loads((d / "clean_op.json").read_text()), "clean_op/", limit=5000))
     else:
         jsons = sorted(d.glob("*.json"))
         if jsons:
