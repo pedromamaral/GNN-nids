@@ -148,3 +148,6 @@ docs/lit-graph/gnn-nids/raw/harvest_all.json
 !.mem/results/
 .mem/results/*
 !.mem/results/*.json
+
+# research-harness session markers
+.claude/.state/
