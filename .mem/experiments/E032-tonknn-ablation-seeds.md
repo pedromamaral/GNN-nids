@@ -1,0 +1,22 @@
+# E032 — tonknn-ablation-seeds
+- Avenue A040 · claims C1a · D32 · follows K04, E007 (ToN GCN s42: knn .812 / none .814 / random .815). Host: GPUserver1 (E023/E005 ckpts and NetFlow-v3 data there; disk must be freed first, see STATE Open for Pedro).
+## Hypotheses (written before runs; confirmatory, pre-registered 2026-12-02)
+- P1: on ToN the k-NN graph is redundant over training seeds 42-46: F1(knn) − F1(none) ≤ max(.01, seed sd of F1(knn)) in ≥4/5 seeds. Falsified if knn − none > that bound in ≥3/5 seeds (graph helps on ToN → C1a restricted to UNSW).
+## Change / config
+- Config only: run_phase1-style training of GCN k=5 w1000 on nf-ton-iot-v3 for seeds 43-46 (01, --deterministic), then 06 on all 5 ckpts (--random-seeds 0 1 2 --save-window-counts). Output results/graph_ablation/E032. No new code.
+## Contract (the agent may act alone only inside this block)
+```yaml
+contract:
+  budget: {gpu_h: 5, max_relaunches: 2, max_sessions: 3}   # E032+E033 share ~9 GPU-h (D32)
+  may_do_alone: [config/queue script, smoke test, deploy on GPUserver1, status, fetch, summarize, analyze]
+  must_ask: [model/reward/metric definition change, baseline change, pre-registration edit,
+             new avenue or off-strategy idea, docker rm/stop, any host other than GPUserver1, deleting anything outside data/graphs/*, paper/ edits]
+  stop_when: [P1 decided, guardrail hit, 2 relaunches failed, budget spent, NaN/OOM twice, disk < 2 GB free]
+  on_stop: write verdict + "Open for Pedro" in STATE.md; never start the next E### without a D#
+```
+## Success / guardrails
+- Smoke: seed 43 trains, F1(knn) within .05 of E005 ToN GCN s42 (.812); else stop and ask.
+## Status
+PLANNED 2026-12-02 (D32). Next: research-do implement E032 (queue script only), after Pedro frees GPUserver1 disk.
+## Results
+## Verdict

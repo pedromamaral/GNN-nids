@@ -2,6 +2,7 @@
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
+- ideate → D32: E032 (A040, ToN k-NN ablation 5 seeds) + E033 (A041, k-NN decomposition ε .15/.25 on E023 ckpts) cards with contracts; GPUserver1, after disk freed. P3 (A032) not run. Non-experiment gaps before writing: figs scripts (0/11), commit .mem/results/*.json, README/code availability, K16 vs D'Amour paragraph.
 - analyze E031 (reviewer used): P1 MIXED (ens Δ_A β.5 .238/.504/.375 vs single median .463; no mean effect), P2 NOT MET (sd .133), G=0. FLAG: transfer from ensemble > white-box on robust seeds 42/49/55 → K16 revised (CV .39, ×11, 1/15 robust; lower bounds). K15 + E031, A036 tried, LEDGER row. Pedro accepted verdicts + D31 (K16 ×11 headline, F5 both attacks; E030 P2 on max(white, ensemble transfer)); eval cases recorded.
 - deploy E030 FULL launched 12-02 18:05 server clock (pid 358805, logs/queue_E030.log, ends E030_DONE). Smoke earlier: pytest 13 passed; seed 42 test PR-AUC .889, recall@1%FPR .897, recall@.5 .739 (computed from scores.npz, not yet in results json) -> guardrail (>=.5) passed; early stop at epoch 20. Next: deploy E030 MODE=full.
 - implement E030 (sha e7b97b9): E-ResGAT (src/models/eresgat.py, --model eresgat in 01/06), tests, scripts/queue_E030.sh (MODE=smoke|full). Untested: torch absent locally; first check = smoke on a server. Design choice (within card): attention keys/values from [h_u||e_uv] because node feats are constant.
@@ -22,7 +23,7 @@ Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next)
 - E028 analysed → K17 extended, A035 tried, D26 recorded. MLP host-ip gain holds on unseen hosts (+.199, 5/5; ROC-AUC gap equal seen/unseen). XGB uninformative: no gain on the default split on any subset (+.017 unseen, +.018 all), literal kill rule fires.
 
 ## Active runs
-None. E031 done (~1.9 GPU-h) and fetched 12-02 → .mem/results/E031.json (5 runs). GPUserver1 2.0 GB free (E027 ckpts deletable), GPUserver2 30 GB free (12-02). runs_status.sh prints queues as "ended" while alive: check pgrep.
+E030 FULL on GPUserver2 (pid 358805, since 12-02 18:05 server clock, ends E030_DONE). E031 done + fetched. GPUserver1 2.0 GB free (E027 ckpts deletable), GPUserver2 30 GB free (12-02). runs_status.sh prints queues as "ended" while alive: check pgrep.
 
 ## Decided 11-15 (D27)
 - C3: XGB kill-rule firing read as uninformative; C3 kept, limitation stated (XGB evidence family-disjoint only). project.md updated.
@@ -30,6 +31,7 @@ None. E031 done (~1.9 GPU-h) and fetched 12-02 → .mem/results/E031.json (5 run
 - .gitignore exception for `.mem/results/*.json` added (24 files, 8.3 MB, now untracked-visible; not committed).
 
 ## Open for Pedro
+- GPUserver1 disk 3.4 GB free (100%). E023 ckpts are only 8.8 MB and are NEEDED by E033 (do not delete results/runs). Candidates (Pedro runs them): `rm -rf ~/.MathWorks/ServiceHost` (4.5 G, MATLAB service cache), `rm -rf ~/netslice-drl/results` (2.8 G, other project, only if backed up), `find ~/GNN-nids/logs -name 'gnn_pedroamaral_*.log' -mtime +14 -delete` (≤478 M), `rm -rf ~/GNN-nids/results/E019_tab_* ~/GNN-nids/results/E019_gnn_*` (~470 M, summarised in E019.json). Target ≥8 GB free before E032.
 - After E031 finishes on GPUserver2: `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (graph cache cleanup; hook blocks the agent from scripting it).
 
 ## Open problems
