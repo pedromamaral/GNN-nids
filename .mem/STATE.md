@@ -27,4 +27,4 @@ Host queue: GPUserver1 E032 smoke → E032 full → E033 → E034. GPUserver2 E0
 - Undiagnosed: ToN benign tail (K18); K16 novelty vs D'Amour et al.
 
 ## EXACT next step
-`research-do status` → when GPUserver1 free after E033: `research-do deploy E034` (MODE=smoke, check F1(knn) ≥ .90); when E030_DONE on GPUserver2: `research-do deploy E035` (MODE=smoke, PR-AUC/recall@1%FPR ≥ .5). Push sha 1cdaab9 to origin first.
+`research-do status` → when GPUserver1 free after E033: `research-do deploy E034` (MODE=smoke, check F1(knn) ≥ .90); when E030_DONE on GPUserver2: `research-do deploy E035` (MODE=smoke, PR-AUC/recall@1%FPR ≥ .5). (1cdaab9 pushed to origin; `git pull` on the host first.)
