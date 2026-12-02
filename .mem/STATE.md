@@ -1,8 +1,8 @@
-# STATE — 2026-12-02 (E031 implemented 5ec810e, smoke on GPUserver2; next: research-do deploy E031)
+# STATE — 2026-12-02 (E031 implemented, smoke OK 5321c9f; next: research-do deploy E031)
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
-- implement E031 (sha 5ec810e): ensemble detector in 08 behind --ensemble-checkpoints/--families, unit tests, scripts/queue_E031.sh. GPUserver2 pre-check OK (15 ckpts + scaler). Smoke: see card Status.
+- implement E031 (sha 5ec810e): ensemble detector in 08 behind --ensemble-checkpoints/--families, unit tests, scripts/queue_E031.sh. GPUserver2 pre-check OK (15 ckpts + scaler). Smoke OK on GPUserver2 (sha 5321c9f); results/E031/smoke/ can be deleted.
 - ideate → D30: E030 (A034, E-ResGAT, 15 seeds, C2 + K16 replication) and E031 (A036, 3 disjoint 5-seed ensembles of E021 ckpts) cards written with pre-registered hypotheses and contracts (35 GPU-h total, both servers). LEDGER PLANNED rows added.
 - paper-plan: .mem/paper.md rebuilt. Every claim (protocol, T2, C1a/b, C2, C3, C4 per detector, K16, operating-point X) maps to K#/E#/json → ready; no needed-for-paper avenues. 5 figures + 6 tables planned (paper/figs/*.py), outline in 10 sections. Kill rules 1-3 rechecked: none flips a claim. A034/A036 optional (stretch venue only).
 
