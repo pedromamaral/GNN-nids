@@ -22,7 +22,7 @@ except ModuleNotFoundError:  # pragma: no cover - exercised in lightweight test 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 from data.dataset import load_split_datasets
-from models import GCN_NIDS, GAT_NIDS, EGraphSAGE_NIDS
+from models import GCN_NIDS, GAT_NIDS, EGraphSAGE_NIDS, EResGAT_NIDS
 from training.trainer import Trainer
 from torch_geometric.data import Data
 from data.download import DATASET_CHOICES, DEFAULT_DATASET
@@ -52,6 +52,9 @@ def set_seed(seed: int) -> None:
         torch.cuda.manual_seed_all(seed)
 
 
+ENDPOINT_MODELS = ("egraphsage", "eresgat")
+
+
 def build_model(
     model_name: str,
     num_node_features: int,
@@ -64,6 +67,10 @@ def build_model(
         if num_edge_features is None:
             raise ValueError("egraphsage needs num_edge_features (endpoint graphs carry flow features on edges)")
         return EGraphSAGE_NIDS(num_node_features, num_edge_features, hidden_dim, dropout=dropout, hidden_layers=hidden_layers)
+    if model_name == "eresgat":
+        if num_edge_features is None:
+            raise ValueError("eresgat needs num_edge_features (endpoint graphs carry flow features on edges)")
+        return EResGAT_NIDS(num_node_features, num_edge_features, hidden_dim, dropout=dropout, hidden_layers=hidden_layers)
     if model_name == "gcn":
         return GCN_NIDS(num_node_features, hidden_dim, dropout=dropout, hidden_layers=hidden_layers)
     if model_name == "gat":
@@ -185,11 +192,11 @@ def run_training(args: argparse.Namespace) -> dict:
 
     graph = getattr(args, "graph", "knn") or "knn"
     node_key = getattr(args, "node_key", "ipport") or "ipport"
-    if (args.model == "egraphsage") != (graph == "endpoint"):
-        raise ValueError("--model egraphsage goes with --graph endpoint; gcn/gat go with --graph knn")
+    if (args.model in ENDPOINT_MODELS) != (graph == "endpoint"):
+        raise ValueError("--model egraphsage/eresgat go with --graph endpoint; gcn/gat go with --graph knn")
     hidden_layers = getattr(args, "hidden_layers", None)
     if hidden_layers is None:
-        hidden_layers = 2 if args.model == "egraphsage" else 1  # E-GraphSAGE uses K=2 in the original paper
+        hidden_layers = 2 if args.model in ENDPOINT_MODELS else 1  # E-GraphSAGE uses K=2 in the original paper
     graph_tag = f"k_{args.k}" if graph == "knn" else f"endpoint_{node_key}_w{window_size}"
     class_weight = getattr(args, "class_weight", "none")
     if class_weight == "balanced":
@@ -373,7 +380,7 @@ def run_training(args: argparse.Namespace) -> dict:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Train and evaluate a flow-centric GNN baseline.")
-    parser.add_argument("--model", choices=["gcn", "gat", "egraphsage"], default="gcn")
+    parser.add_argument("--model", choices=["gcn", "gat", "egraphsage", "eresgat"], default="gcn")
     parser.add_argument("--graph", choices=["knn", "endpoint"], default="knn",
                         help="knn: flows are nodes (k-NN in feature space); endpoint: endpoints are nodes, flows are edges")
     parser.add_argument("--node-key", choices=["ipport", "ip", "isolated"], default="ipport",

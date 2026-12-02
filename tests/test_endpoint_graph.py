@@ -161,3 +161,37 @@ class TestEndpointDataset(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestEResGAT(unittest.TestCase):
+    def _graph(self, X, src, dst):
+        return build_endpoint_graph(X, np.zeros(len(src), dtype=np.int64), np.asarray(src), np.asarray(dst))
+
+    def test_output_is_one_row_per_flow_also_when_batched(self):
+        from models import EResGAT_NIDS
+        torch.manual_seed(0)
+        model = EResGAT_NIDS(num_node_features=1, num_edge_features=3, hidden_dim=8, hidden_layers=2, heads=4).eval()
+        rng = np.random.default_rng(0)
+        g1 = self._graph(rng.normal(size=(5, 3)), [1, 1, 2, 3, 4], [2, 3, 3, 1, 1])
+        g2 = self._graph(rng.normal(size=(2, 3)), [7, 8], [8, 9])
+        self.assertEqual(tuple(model(g1).shape), (5, 2))
+        batched = model(Batch.from_data_list([g1, g2]))
+        self.assertEqual(tuple(batched.shape), (7, 2))
+        torch.testing.assert_close(batched[:5], model(g1), atol=1e-5, rtol=1e-4)
+        torch.testing.assert_close(batched[5:], model(g2), atol=1e-5, rtol=1e-4)
+
+    def test_shared_endpoints_propagate_isolated_do_not_and_grad_reaches_edges(self):
+        from models import EResGAT_NIDS
+        torch.manual_seed(0)
+        model = EResGAT_NIDS(num_node_features=1, num_edge_features=3, hidden_dim=8, hidden_layers=2).eval()
+        X = np.random.default_rng(1).normal(size=(3, 3)).astype(np.float32)
+        X_changed = X.copy()
+        X_changed[2] += 5.0
+        shared = ([1, 1, 1], [2, 3, 4])
+        self.assertFalse(torch.allclose(model(self._graph(X, *shared))[0], model(self._graph(X_changed, *shared))[0]))
+        iso = endpoint_keys(np.zeros(3), np.zeros(3), np.zeros(3), np.zeros(3), "isolated")
+        torch.testing.assert_close(model(self._graph(X, *iso))[0], model(self._graph(X_changed, *iso))[0])
+        g = self._graph(X, *shared)
+        g.edge_attr = g.edge_attr.clone().requires_grad_(True)
+        model(g)[:, 1].sum().backward()
+        self.assertGreater(float(g.edge_attr.grad.abs().sum()), 0.0)

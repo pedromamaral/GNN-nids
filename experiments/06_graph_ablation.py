@@ -42,7 +42,7 @@ from torch_geometric.data import Data
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 from data.dataset import load_split_datasets  # noqa: E402
-from models import EGraphSAGE_NIDS, GAT_NIDS, GCN_NIDS  # noqa: E402
+from models import EGraphSAGE_NIDS, EResGAT_NIDS, GAT_NIDS, GCN_NIDS  # noqa: E402
 from utils.metrics import binary_classification_metrics  # noqa: E402
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
@@ -102,8 +102,9 @@ def with_graph(data: Data, graph: str, k: int, rng: np.random.Generator) -> Data
 
 
 def build_model(metadata: dict, num_features: int, num_edge_features: int = None) -> torch.nn.Module:
-    if metadata["model"] == "egraphsage":
-        return EGraphSAGE_NIDS(
+    if metadata["model"] in ("egraphsage", "eresgat"):
+        cls = EGraphSAGE_NIDS if metadata["model"] == "egraphsage" else EResGAT_NIDS
+        return cls(
             num_features, num_edge_features, int(metadata.get("hidden_dim", 64)),
             dropout=float(metadata.get("dropout", 0.5)), hidden_layers=int(metadata.get("hidden_layers", 2)),
         )
