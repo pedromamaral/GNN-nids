@@ -1,7 +1,8 @@
-# STATE — 2026-12-02 (ideate: E030 + E031 planned, D30; next: research-do implement E031)
+# STATE — 2026-12-02 (E031 implemented 5ec810e, smoke on GPUserver2; next: research-do deploy E031)
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
+- implement E031 (sha 5ec810e): ensemble detector in 08 behind --ensemble-checkpoints/--families, unit tests, scripts/queue_E031.sh. GPUserver2 pre-check OK (15 ckpts + scaler). Smoke: see card Status.
 - ideate → D30: E030 (A034, E-ResGAT, 15 seeds, C2 + K16 replication) and E031 (A036, 3 disjoint 5-seed ensembles of E021 ckpts) cards written with pre-registered hypotheses and contracts (35 GPU-h total, both servers). LEDGER PLANNED rows added.
 - paper-plan: .mem/paper.md rebuilt. Every claim (protocol, T2, C1a/b, C2, C3, C4 per detector, K16, operating-point X) maps to K#/E#/json → ready; no needed-for-paper avenues. 5 figures + 6 tables planned (paper/figs/*.py), outline in 10 sections. Kill rules 1-3 rechecked: none flips a claim. A034/A036 optional (stretch venue only).
 
@@ -23,6 +24,9 @@ None. E029 finished 11-16 00:02 server clock (E029_DONE), fetched 12-01 → .mem
 - A039 active → E029 (card + PLANNED ledger row written, success criterion pre-set).
 - .gitignore exception for `.mem/results/*.json` added (24 files, 8.3 MB, now untracked-visible; not committed).
 
+## Open for Pedro
+- After E031 finishes on GPUserver2: `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (graph cache cleanup; hook blocks the agent from scripting it).
+
 ## Open problems
 1. (closed) D25 confirmed 11-12 (decisions.md), D28 confirmed 12-01.
 2. Undiagnosed: ToN benign tail (K18); K16 novelty vs D'Amour et al.
@@ -30,7 +34,7 @@ None. E029 finished 11-16 00:02 server clock (E029_DONE), fetched 12-01 → .mem
 ## EXACT next step
 1. `research-do figures`: write paper/figs/{t1..t6,f1..f5}_*.py from .mem/results/*.json per paper.md table; first check each json has the per-seed fields the figure needs (E021 per-seed Δ_A, E019/E016 CIs, E023/E027 per-seed).
 2. Then `research-paper-writer` with paper.md, project.md, conclusions.md, strategy.md + figs.
-3. `research-do implement E031` (first: check E021 ckpts 42-56 exist on servers), then `research-do implement E030`. Figures (step 1) can run in parallel.
+3. `research-do deploy E031` (GPUserver2: `logs/queue_E031.sh` via launch pattern in infra.md), then `research-do implement E030`. Figures (step 1) can run in parallel.
 4. Small: E027 ckpts on GPUserver1 deletable if disk is needed.
 
 ## Read next

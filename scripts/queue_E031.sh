@@ -20,7 +20,7 @@ ens() { local out=""; for s in $(seq $1 $(($1 + 4))); do out="$out $(ckpt $s)"; 
 COMMON="--ctu13-dir data/raw/ctu13/CTU-13-Dataset --seed 42 --model-cache results/E020_models/seed_42 --families gnn --delay-modes off"
 if [ "$MODE" = smoke ]; then
   run "python -m pytest -q tests/test_context_attack.py"
-  run "python experiments/08_context_decomposition.py $COMMON --ensemble-checkpoints $(ens 42) --attack-seeds 0 --betas 0.5 --rhos 0 --no-superadd --steps 3 --max-chunks 1 --output-dir results/E031/smoke"
+  run "python experiments/08_context_decomposition.py $COMMON --ensemble-checkpoints $(ens 42) --attack-seeds 0 --betas 0.5 --rhos 0 1 --no-superadd --steps 3 --max-chunks 1 --output-dir results/E031/smoke"
   echo E031_SMOKE_DONE; exit 0
 fi
 for e in 42 47 52; do
