@@ -26,7 +26,7 @@ None. E029 finished 11-16 00:02 server clock (E029_DONE), fetched 12-01 → .mem
 ## EXACT next step
 1. (DONE) E029 deployed, finished, fetched 12-01 → .mem/results/E029.json (labels steps100_s4x, restarts3_s4x).
 2. (DONE 12-01: analyze E029 → D28) next `research-think paper-plan` (paper.md C2-C4 rows stale; add K19, E028, E029 rows).
-3. Commit .mem + .gitignore + .mem/results/*.json when Pedro asks.
+3. (DONE 12-01, sha 349f36b) .mem + .gitignore + E029.json committed, not pushed. Harness files (.claude/*, CLAUDE.md) still uncommitted.
 4. Small TODOs: paper/figs/*.py scripts (none yet); E027 ckpts on GPUserver1 deletable if disk is needed.
 
 ## Read next

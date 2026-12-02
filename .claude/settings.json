@@ -2,7 +2,6 @@
   "permissions": {
     "deny": [
       "Read(//Users/pedroamaral/Documents/gnn-adversarial-nids/data/**)",
-
       "Read(//Users/pedroamaral/Documents/gnn-adversarial-nids/results/**)",
       "Read(./logs/**)",
       "Read(./docs/lit-graph/gnn-nids/raw/**)"
@@ -17,7 +16,48 @@
         "hooks": [
           {
             "type": "command",
-            "command": "head -n 40 \"$CLAUDE_PROJECT_DIR/.mem/STATE.md\" 2>/dev/null || true"
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/session_start.py\""
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_bash.py\""
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_edit.py\""
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/mem_budget.py\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/stop_check.py\""
           }
         ]
       }

@@ -1,0 +1,27 @@
+{
+  "append_only": [],
+  "generated": [
+    ".mem/results/*.json"
+  ],
+  "extra_deny": [
+    {
+      "pattern": "\\bgit\\s+push\\s+student\\b",
+      "why": "push to origin only, never to the student remote"
+    },
+    {
+      "pattern": "^\\s*(python3?|torchrun)\\s+(\\S*/)?(train|run|attack|eval)\\w*\\.py\\b",
+      "why": "never run experiments locally (no torch/data): commit, push, git pull on GPUserver1/2, scripts/container.sh"
+    }
+  ],
+  "skip_dirs": [
+    "results",
+    "runs",
+    "data",
+    "wandb",
+    "checkpoints",
+    "outputs",
+    "logs",
+    "lit-graph"
+  ],
+  "budgets": {}
+}

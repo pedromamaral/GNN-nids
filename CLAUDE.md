@@ -21,3 +21,8 @@ Skills: research-memory (init/state/tidy), research-think (analyse, ideate, publ
 - Numbers in .mem only from .mem/results/*.json or cited papers. No secrets in .mem.
 - Fixed protocol: chronological 60/20/20, 44 features (no TTL, IPs, ports), identity hidden from models, 5 seeds for claims.
 - Shared disks are nearly full: delete data/graphs/* caches after each batch.
+
+## Harness (research-harness; hooks in .claude/settings.json, rules in .claude/harness.json)
+- SessionStart injects STATE.md; Stop blocks ending a session that changed files without updating STATE.md.
+- Destructive/shared-server commands and edits to append-only or generated files are denied: put them under 'Open for Pedro'.
+- Autonomy only within the card's `contract:` block (template: .mem/experiments/_TEMPLATE.md).
