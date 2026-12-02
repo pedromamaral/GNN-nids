@@ -18,6 +18,6 @@ contract:
 ## Success / guardrails
 - Smoke: L3 seed 42 clean PR-AUC ≥ .5 and recall@1%FPR ≥ .5 (as E030); else stop and ask.
 ## Status
-PLANNED 2026-12-02 (D33). Next: research-do implement E035.
+IMPLEMENTED 2026-12-02 (sha 1cdaab9): scripts/queue_E035.sh, config-only (MODE=smoke: L3 s42 + scores → results/E035/smoke, ends E035_SMOKE_DONE; full ends E035_DONE). L1 dirs have no _L tag, so trained L1 ckpts are listed in results/E035_ckpts_L1.txt. Untested (no torch locally). Next: deploy smoke on GPUserver2 after E030.
 ## Results
 ## Verdict

@@ -18,6 +18,6 @@ contract:
 ## Success / guardrails
 - Smoke: GCN L3 seed 42 trains; clean F1(knn) ≥ .90 (L1 ref .975); else flag oversmoothing/training failure and ask before full (a collapsed model makes the ablation uninformative).
 ## Status
-PLANNED 2026-12-02 (D33). Next: research-do implement E034.
+IMPLEMENTED 2026-12-02 (sha 1cdaab9): scripts/queue_E034.sh, config-only (MODE=smoke: GCN L3 s42 + 06 → results/graph_ablation/E034_smoke, ends E034_SMOKE_DONE; full reuses smoke ckpt, ends E034_DONE). Untested (no torch locally). Next: deploy smoke on GPUserver1 after E032/E033.
 ## Results
 ## Verdict
