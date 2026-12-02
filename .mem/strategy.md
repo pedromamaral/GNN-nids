@@ -55,3 +55,6 @@ REF lines live in conclusions.md. Literature numbers are on random splits and no
 | C4 separate suffices (GNN; per detector, D28) | K15 CTU-13 15 seeds; K19 ToN 5 seeds, strength-checked (E029) | MLP exception rests on 1/5 ToN seeds; D28 confirmed 12-01; D25 not confirmed by Pedro |
 | seed lottery | K16, CTU-13 only, 1 architecture, 15 seeds | E026; A034 (2nd GNN) parked |
 Verdict: **iterate**, unchanged from 10-29: publishable in C&S after E027, E026, A035, E022 CIs. Since 10-29: E023 closed C1's attack half; E024 did not deliver (K18) → E026 replaces it. Main risk: findings (3) and (4) rest on CTU-13 + E-GraphSAGE only until E026.
+
+## Publishability check (2026-12-02, paper-plan)
+All closers from strategist rev 1 done: E023+E027 (C1), E026+E029 (ToN Part 3, replaces E024), E022 CIs, E028 (replaces A035). Kill rules 1-3 do not flip a claim; C4 per detector (D28). Verdict: **write** (C&S). Stretch venue would need A034 (+A036).

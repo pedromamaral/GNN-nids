@@ -1,15 +1,33 @@
-# Paper plan (Computers & Security). Outline: docs/PAPER_ROADMAP.md (Direction + Phases). Writing: research-paper-writer skill.
-# claim → figure/table → experiments → status
+# Paper plan (Computers & Security; refreshed 2026-12-02). Framing D22, C4 wording D28. Writing: research-paper-writer skill with paper.md + project.md + conclusions.md + strategy.md + paper/figs outputs.
+# Figure/table scripts: paper/figs/<id>_*.py, read .mem/results/*.json only, write paper/figs/out/. None exist yet.
 
-| claim | figure / table | experiments | status |
-|---|---|---|---|
-| protocol | T1 datasets, splits, attack fractions, dropped features (TTL evidence) | E001,E002 | data in hand |
-| baselines | T2 test F1/AUC: XGB, MLP, k-NN GCN/GAT, E-GraphSAGE ipport/ip/isolated, context controls × UNSW/ToN/CTU-13 | E002,E005,E008,E010,E011,E013+ | partial (ToN controls missing; GNN 1 seed) |
-| C1 k-NN redundant | F1 graph ablation bars (knn/none/random), 5 seeds | E027 (E007 for ToN, 1 seed) | data in hand (K04); figure script missing |
-| C1 coupling inconsequential | F2 A/B/C at ε .05/.10 + neighbour churn, 5×5 seeds | E023 (+ per-seed in E023.json), E006 for larger ε (1 seed) | data in hand (K05); figure script missing |
-| C2 endpoint vs tabular | F3 ablation (graph/none/shuffled) + controls | E008,E009,E013 | OPEN (K06) |
-| C3 CTU-13 | rows of T2 | E011,E013 | GNN degenerate (K09) |
-| C4 decomposition + joint attacker | F4 A/B/C/interaction vs budget; T3 separate vs injection-only vs joint | - | not started (A012) |
-| C5 construction as defence | F5 clean F1 vs robust F1 Pareto | - | parked (A013) |
+## Claim → evidence → figure/table → status
+| claim | evidence | fig/table (script) | experiments (json) | status |
+|---|---|---|---|---|
+| protocol | K01 TTL artefact; D03/D04/D06 | T1 datasets, splits, attack %, dropped features, TTL evidence (t1_protocol.py) | E001, E002, E011 | ready |
+| baselines | REF lines | T2 test F1 / ROC-AUC / PR-AUC: XGB, MLP, k-NN GCN/GAT, E-GraphSAGE ip/ipport/isolated, host/window ctx × UNSW/ToN/CTU-13 (t2_baselines.py) | E002, E005, E008, E011, E013, E014, E016, E019 | ready; 1-seed cells marked (k-NN ToN E005, UNSW endpoint E008); UNSW saturated (K02) |
+| C1a k-NN graph redundant | K04 (5 seeds UNSW, ToN 1 seed) | F1 knn/none/random bars, GCN+GAT (f1_knn_ablation.py) | E027, E007 | ready |
+| C1b rewiring inconsequential | K05 (5×5, ε ≤.10) | F2 feature vs structure effect vs adaptive gain + churn, per seed (f2_knn_decomp.py) | E023, E027 (per seed), E006 (ε >.10, 1 seed) | ready |
+| C2 endpoint gain = host context | K11 (ToN), K14 (CTU-13), 5 seeds, block-bootstrap CIs | F3 PR-AUC per detector × dataset with seed dots + CI of gap (f3_prauc_gap.py); shuffle ablation in text (K07, K13) | E013, E014, E016, E018, E019 | ready |
+| C3 context transfers, GNN does not | K17 (family-disjoint E022; host-disjoint MLP E028) | T3 unseen families + unseen hosts PR-AUC gaps with CIs (t3_transfer.py) | E022, E028 | ready; XGB family-disjoint only (D27, limitation) |
+| C4 separate eval suffices for the GNN, per detector | K15 (CTU-13, 15 seeds), K19 (ToN 5 seeds, PGD checked E029), D28 | F4 Δ recall vs budget β: A / B / joint vs best single, 4 detectors × 2 datasets (f4_joint_budget.py); T4 G and S per detector, seeds with G ≥ .03 (t4_gain.py) | E020, E021, E026, E029 (E017 pilot not plotted) | ready; MLP ToN exception n=1/5 → caveat, not headline |
+| C5' seed-dependent robustness (K16) | K16 (CTU-13 15 seeds), K19c (ToN replicates in ratio) | F5 Δ_A per training seed GNN vs MLP, paired (f5_seed_lottery.py); T5 Spearman of 7 clean predictors (t5_predictors.py) | E021, E026 | ready; 1 architecture (A034 parked) |
+| X operating points under drift | K10, K11 (F1@.5 fragile), K14 (val thresholds), K18 (ToN 1% FPR not evaluable) | T6 realised test FPR of val thresholds + recall@1/5% FPR per detector (t6_operating_point.py) | E016, E025 | ready; benign-tail cause undiagnosed (state as open) |
+| C5 construction as defence | - | - | - | out of scope (A013 = Avenue #2) |
 
-Figure scripts: paper/figs/*.py reading .mem/results/*.json only (none yet).
+Kill rules (strategy-plan digest), checked 12-02: Kill 1 → GNN ToN CV(Δ_A β.5) ≈ 1.3 > .3 keeps "seed-dependent"; G ≥ .03 0/5 GNN, 1/5 MLP (s43 .028 < .03) → C4 per detector by D28 anyway. Kill 2 → MLP unseen-host gain +.199 ≥ .10 (XGB uninformative, D27). Kill 3 → not fired (E023).
+
+## Outline (section → claims → figs)
+1. Introduction: GNN-NIDS claims vs protocol; 4 pitfalls + operating-point note; contributions → all C.
+2. Background and related work: E-GraphSAGE, k-NN flow graphs (#10), adversarial GNN-NIDS (Venturi 2024/25, GIANT, Mouzaoui), evaluation critiques (Arp, R+R, Zhao & Hassan, Berhili), underspecification (D'Amour, Ennadir, Le & Cao).
+3. Evaluation protocol: datasets, chronological 60/20/20 (CTU-13 by scenario + unseen-family split), 44 features, identity hidden, controls (isolated, host ctx, window ctx), metrics (PR-AUC, block bootstrap, recall@FPR), 5 seeds → T1, T2.
+4. Pitfall 1, the k-NN graph adds nothing → C1 → F1, F2.
+5. Pitfall 2, host context posing as topology → C2, C3 → F3, T3.
+6. Pitfall 3, attacking features and structure separately → C4: threat model, byte budget, A/B/C, G and S → F4, T4.
+7. Pitfall 4, robustness from one training seed → K16 → F5, T5.
+8. Operating points under temporal drift → X → T6.
+9. Discussion: checklist for GNN-NIDS evaluation; limitations (UNSW saturated, C1 ToN 1 seed, ε >.10 1 seed, XGB family-disjoint only, MLP exception 1/5, one GNN architecture, L1 frozen pkt-size/IAT → Δ_A lower bound, 5% vs 1% FPR not comparable, benign tail undiagnosed).
+10. Conclusion.
+
+## Optional, before submission only if Pedro wants the stretch venue
+A034 2nd endpoint GNN (C2 + K16 generality, ~8 GPU-h) · A036 seed ensemble as mitigation for K16 (turns finding into a recommendation). Neither is needed for C&S (strategist rev 1).

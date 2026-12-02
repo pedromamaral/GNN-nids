@@ -1,7 +1,10 @@
-# STATE — 2026-12-01 (E029 analysed → D28 C4 per detector; next: paper-plan)
-Branch main, sha af3c1cd + uncommitted .mem edits · Phase: Avenue #1 closers before paper-plan. Publishability verdict (strategy.md, 11-12): iterate; C&S. Model for next sessions: strongest (think phases).
+# STATE — 2026-12-02 (paper-plan done: all claims ready; next: research-do figures)
+Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
-## Just done (12-01)
+## Just done (12-02)
+- paper-plan: .mem/paper.md rebuilt. Every claim (protocol, T2, C1a/b, C2, C3, C4 per detector, K16, operating-point X) maps to K#/E#/json → ready; no needed-for-paper avenues. 5 figures + 6 tables planned (paper/figs/*.py), outline in 10 sections. Kill rules 1-3 rechecked: none flips a claim. A034/A036 optional (stretch venue only).
+
+## Done 12-01
 - E029 analysed (reviewer used): converged (max Δ change .0086, white-box ≤ .0037), MLP host-ip G s45 .113 survives 100 steps / 3 restarts, GNN Δ_A rise ≤ .001 → SUPPORTED; K15/K19 updated (ToN attack noise ≈ .001; 3/5 seeds checked); A039 tried; D28 confirmed by Pedro (C4 per detector); eval cases recorded.
 
 ## Done 11-15
@@ -20,14 +23,14 @@ None. E029 finished 11-16 00:02 server clock (E029_DONE), fetched 12-01 → .mem
 - .gitignore exception for `.mem/results/*.json` added (24 files, 8.3 MB, now untracked-visible; not committed).
 
 ## Open problems
-1. Pedro to confirm D25 (ToN at 5% FPR, test-benign threshold). D28 confirmed 12-01.
+1. (closed) D25 confirmed 11-12 (decisions.md), D28 confirmed 12-01.
 2. Undiagnosed: ToN benign tail (K18); K16 novelty vs D'Amour et al.
 
 ## EXACT next step
-1. (DONE) E029 deployed, finished, fetched 12-01 → .mem/results/E029.json (labels steps100_s4x, restarts3_s4x).
-2. (DONE 12-01: analyze E029 → D28) next `research-think paper-plan` (paper.md C2-C4 rows stale; add K19, E028, E029 rows).
-3. (DONE 12-01, sha 349f36b) .mem + .gitignore + E029.json committed, not pushed. Harness files (.claude/*, CLAUDE.md) still uncommitted.
-4. Small TODOs: paper/figs/*.py scripts (none yet); E027 ckpts on GPUserver1 deletable if disk is needed.
+1. `research-do figures`: write paper/figs/{t1..t6,f1..f5}_*.py from .mem/results/*.json per paper.md table; first check each json has the per-seed fields the figure needs (E021 per-seed Δ_A, E019/E016 CIs, E023/E027 per-seed).
+2. Then `research-paper-writer` with paper.md, project.md, conclusions.md, strategy.md + figs.
+3. Pedro: decide on A034/A036 (stretch venue only); commit + push .mem and harness files (.claude/*, CLAUDE.md uncommitted).
+4. Small: E027 ckpts on GPUserver1 deletable if disk is needed.
 
 ## Read next
-STATE + INDEX; E029 card; K15, K19; infra.md, runs.md; strategy.md (11-12 publishability table); paper.md.
+STATE + INDEX; paper.md; results/*.json named there; codebase.md only if a script needs a loader.
