@@ -17,6 +17,6 @@ contract:
 ## Success / guardrails
 - Feature effect at ε .25 must be ≥ E023's ε .10 value (monotone); else flag (attack/budget bug).
 ## Status
-IMPLEMENTED 2026-12-02, sha 4ef63ac, scripts/queue_E033.sh (MODE=smoke: GCN s42, atk 42, ε .25, 20 windows | full). Output results/E033_decomposition (outside results/decomposition so the E023 05b rglob never mixes grids). All 10 E023 ckpts present on GPUserver1. Next: deploy E033 smoke after E032 smoke (same GPU).
+DEPLOYED 12-02 20:20 server clock, FULL (no smoke: card has none) in chain logs/queue_chain_E032_E034.sh on GPUserver1 after E032 full, log logs/queue_E033.log, ends E033_DONE. IMPLEMENTED 2026-12-02, sha 4ef63ac, scripts/queue_E033.sh (MODE=smoke: GCN s42, atk 42, ε .25, 20 windows | full). Output results/E033_decomposition (outside results/decomposition so the E023 05b rglob never mixes grids). All 10 E023 ckpts present on GPUserver1. Next: deploy E033 smoke after E032 smoke (same GPU).
 ## Results
 ## Verdict
