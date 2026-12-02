@@ -37,7 +37,7 @@ None. E031 done (~1.9 GPU-h) and fetched 12-02 → .mem/results/E031.json (5 run
 ## EXACT next step
 1. `research-do figures`: write paper/figs/{t1..t6,f1..f5}_*.py from .mem/results/*.json per paper.md table; first check each json has the per-seed fields the figure needs (E021 per-seed Δ_A, E019/E016 CIs, E023/E027 per-seed).
 2. Then `research-paper-writer` with paper.md, project.md, conclusions.md, strategy.md + figs.
-3. `research-think analyze E031` (strongest model); `research-do implement E030` (GPUserver2 now free). Figures (step 1) can run in parallel.
+3. `research-think analyze E031` (strongest model); `research-do deploy E030` MODE=smoke (GPUserver2 free; implement done e7b97b9). Figures (step 1) can run in parallel.
 4. Small: E027 ckpts on GPUserver1 deletable if disk is needed.
 
 ## Read next
