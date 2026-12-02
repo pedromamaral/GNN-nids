@@ -3,7 +3,7 @@ Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next)
 
 ## Just done (12-02)
 - analyze E031 (reviewer used): P1 MIXED (ens Δ_A β.5 .238/.504/.375 vs single median .463; no mean effect), P2 NOT MET (sd .133), G=0. FLAG: transfer from ensemble > white-box on robust seeds 42/49/55 → K16 revised (CV .39, ×11, 1/15 robust; lower bounds). K15 + E031, A036 tried, LEDGER row. Pedro accepted verdicts + D31 (K16 ×11 headline, F5 both attacks; E030 P2 on max(white, ensemble transfer)); eval cases recorded.
-- E030 smoke DONE (12-02): pytest 13 passed; seed 42 test PR-AUC .889, recall@1%FPR .897, recall@.5 .739 (computed from scores.npz, not yet in results json) -> guardrail (>=.5) passed; early stop at epoch 20. Next: deploy E030 MODE=full.
+- deploy E030 FULL launched 12-02 18:05 server clock (pid 358805, logs/queue_E030.log, ends E030_DONE). Smoke earlier: pytest 13 passed; seed 42 test PR-AUC .889, recall@1%FPR .897, recall@.5 .739 (computed from scores.npz, not yet in results json) -> guardrail (>=.5) passed; early stop at epoch 20. Next: deploy E030 MODE=full.
 - implement E030 (sha e7b97b9): E-ResGAT (src/models/eresgat.py, --model eresgat in 01/06), tests, scripts/queue_E030.sh (MODE=smoke|full). Untested: torch absent locally; first check = smoke on a server. Design choice (within card): attention keys/values from [h_u||e_uv] because node feats are constant.
 - fetch E031 → .mem/results/E031.json (ens_42/47/52, steps100_ens42, restarts3_ens42). A malformed duplicate ens_42 record from a first summarize call was removed.
 - deploy E031: queue_E031.sh launched on GPUserver2 12-02 00:12 server clock (pid 344567), log logs/queue_E031.log, ends E031_DONE.
