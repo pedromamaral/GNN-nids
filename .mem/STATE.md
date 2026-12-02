@@ -1,7 +1,8 @@
-# STATE — 2026-12-02 (E031 fetched; next: research-think analyze E031)
+# STATE — 2026-12-02 (E031 analysed: P1 mixed, K16 revised ×11 (masking); next: Pedro on verdict + D31 proposal, then implement E030)
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
+- analyze E031 (reviewer used): P1 MIXED (ens Δ_A β.5 .238/.504/.375 vs single median .463; no mean effect), P2 NOT MET (sd .133), G=0. FLAG: transfer from ensemble > white-box on robust seeds 42/49/55 → K16 revised (CV .39, ×11, 1/15 robust; lower bounds). K15 + E031, A036 tried, LEDGER row. Eval cases pending Pedro's acceptance.
 - deploy E030 smoke: pushed (c7d640e), launched on GPUserver2 (pid 356162, log logs/queue_E030_smoke.log, ends E030_SMOKE_DONE); E031 was done (E031_DONE) -> fetch/analyze pending.
 - implement E030 (sha e7b97b9): E-ResGAT (src/models/eresgat.py, --model eresgat in 01/06), tests, scripts/queue_E030.sh (MODE=smoke|full). Untested: torch absent locally; first check = smoke on a server. Design choice (within card): attention keys/values from [h_u||e_uv] because node feats are constant.
 - fetch E031 → .mem/results/E031.json (ens_42/47/52, steps100_ens42, restarts3_ens42). A malformed duplicate ens_42 record from a first summarize call was removed.
@@ -29,6 +30,8 @@ None. E031 done (~1.9 GPU-h) and fetched 12-02 → .mem/results/E031.json (5 run
 - .gitignore exception for `.mem/results/*.json` added (24 files, 8.3 MB, now untracked-visible; not committed).
 
 ## Open for Pedro
+- Verdict E031 (P1 MIXED vs reviewer's INCONCLUSIVE label) → then append eval cases.
+- Proposed D31: (a) paper F5 shows white-box and max(white, ensemble-transfer) Δ_A; K16 headline ×11 not ×30; (b) E030 pre-registration edit: add a transfer check (attack from a 5-seed E-ResGAT ensemble on each member) so P2 is not judged on masked white-box numbers. Needs Pedro (pre-registration edit).
 - After E031 finishes on GPUserver2: `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (graph cache cleanup; hook blocks the agent from scripting it).
 
 ## Open problems
