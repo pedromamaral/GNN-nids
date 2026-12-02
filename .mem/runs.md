@@ -23,3 +23,4 @@ E028 | GPUserver2 | queue:queue_E028.sh | 09_host_disjoint.py on saved E016 GNN 
 
 ## Recently ended
 E012-a2c | GPUserver1+2 | queue:queue_a2c.sh | 00 ToN/ctu13 context controls + 01 ctu13 endpoint ×3 | 10-13 ~12:40 | - | logs/queue_a2c.log | crashed (XGB OOM ×4, disk full ×1, isolated unfinished)
+E030 | GPUserver2 | queue:logs/queue_E030.sh MODE=smoke (pid 356162) | 12-02 11:20 server clock | ETA ~1 h | results/E030/smoke | running
