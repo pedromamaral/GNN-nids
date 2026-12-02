@@ -1,0 +1,23 @@
+# E035 — endpoint-depth-bracket
+- Avenue A043 · claims C2 · D33 · follows K14, E014/E016/E018 (L=2: E-GraphSAGE ip .855 vs MLP host-ip cw .953 PR-AUC). Host: GPUserver2 (CTU-13 only there; after E030).
+## Hypotheses (written before runs; confirmatory, pre-registered 2026-12-02)
+- P1: the C2 rule holds at depth 1 and 3: for each L∈{1,3}, E-GraphSAGE ip cwbal does NOT beat the best class-weighted tabular host-ip detector on CTU-13 PR-AUC. Falsified if, for some L, GNN − max(MLP host-ip cw, XGB host-ip cw) ≥ max(.02, 2× pooled seed sd) in 5/5 seeds AND the 95% block-bootstrap CI (07, 10 windows/block) excludes 0.
+- Secondary (report, no verdict): PR-AUC vs L (1,2,3) with L=2 from E016; isolated key not rerun.
+## Change / config
+- Config only: 01 --dataset ctu13 --graph endpoint --model egraphsage --node-key ip --window-size 10000 --epochs 50 --class-weight balanced --hidden-layers {1,3} --seed 42-46 --deterministic (E014 settings), 06 --save-scores --scores-only per depth, 07 --gnn L1=… --gnn L3=… --tab plain_cw / hostip_cw (E018 scores) --target ip. Output results/E035_gnn_L{1,3}, results/E035_threshold_free.json.
+## Contract (the agent may act alone only inside this block)
+```yaml
+contract:
+  budget: {gpu_h: 10, max_relaunches: 2, max_sessions: 3}
+  may_do_alone: [config/queue script, smoke test, deploy on GPUserver2 (CTU-13 only there; after E030), status, fetch, summarize, analyze]
+  must_ask: [model/reward/metric definition change, baseline change, pre-registration edit,
+             new avenue or off-strategy idea, docker rm/stop, any host other than GPUserver2 (CTU-13 only there; after E030), deleting anything outside data/graphs/*, paper/ edits, depth L≥4]
+  stop_when: [P1 decided, guardrail hit, 2 relaunches failed, budget spent, NaN/OOM twice, disk < 2 GB free]
+  on_stop: write verdict + "Open for Pedro" in STATE.md; never start the next E### without a D#
+```
+## Success / guardrails
+- Smoke: L3 seed 42 clean PR-AUC ≥ .5 and recall@1%FPR ≥ .5 (as E030); else stop and ask.
+## Status
+PLANNED 2026-12-02 (D33). Next: research-do implement E035.
+## Results
+## Verdict

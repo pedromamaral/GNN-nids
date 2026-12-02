@@ -1,0 +1,23 @@
+# E034 — knn-depth-sweep
+- Avenue A042 · claims C1a · D33 · follows K04, E027 (L=1, 5 seeds UNSW: knn − none = −.020 GCN, F1 raised by removing edges 5/5). Host: GPUserver1.
+## Hypotheses (written before runs; confirmatory, pre-registered 2026-12-02)
+- P1: the k-NN graph stays redundant at depth 2 and 3: for each model (GCN, GAT) and L∈{2,3}, F1(knn) − F1(none) ≤ max(.01, seed sd of F1(knn)) in ≥4/5 training seeds. Falsified if knn − none exceeds that bound in ≥3/5 seeds for any model × depth (→ C1a restricted to 1-hop, stated in paper).
+- Secondary (report, no verdict): F1(knn) vs L (oversmoothing: expected to fall with depth); prediction change rate knn→none per depth.
+## Change / config
+- Config only: 01 --model {gcn,gat} --k 5 --hidden-layers {2,3} --seed 42-46 --deterministic (UNSW, base_config defaults as E023), then 06 --random-seeds 0 1 2 --save-window-counts on the 20 ckpts. Run dirs carry _L2/_L3 tags (no clash with E023 L1 ckpts). Output results/graph_ablation/E034.
+## Contract (the agent may act alone only inside this block)
+```yaml
+contract:
+  budget: {gpu_h: 9, max_relaunches: 2, max_sessions: 3}
+  may_do_alone: [config/queue script, smoke test, deploy on GPUserver1, status, fetch, summarize, analyze]
+  must_ask: [model/reward/metric definition change, baseline change, pre-registration edit,
+             new avenue or off-strategy idea, docker rm/stop, any host other than GPUserver1, deleting anything outside data/graphs/*, paper/ edits, depth L≥4]
+  stop_when: [P1 decided, guardrail hit, 2 relaunches failed, budget spent, NaN/OOM twice, disk < 2 GB free]
+  on_stop: write verdict + "Open for Pedro" in STATE.md; never start the next E### without a D#
+```
+## Success / guardrails
+- Smoke: GCN L3 seed 42 trains; clean F1(knn) ≥ .90 (L1 ref .975); else flag oversmoothing/training failure and ask before full (a collapsed model makes the ablation uninformative).
+## Status
+PLANNED 2026-12-02 (D33). Next: research-do implement E034.
+## Results
+## Verdict

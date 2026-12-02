@@ -2,6 +2,7 @@
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
+- ideate depth → D33: k-NN GNNs had 1 layer by code default (never decided). Registered E034 (A042, k-NN GCN+GAT L2/L3, UNSW, GPUserver1 after E032/E033) and E035 (A043, E-GraphSAGE ip L1/L3, CTU-13, GPUserver2 after E030). Cards + contracts written. Paper: state depth choice + sweep in Part 1/2 sections.
 - implement E033 (sha 4ef63ac): queue_E033.sh, config-only; 10/10 E023 ckpts on GPUserver1. Deploy after E032 smoke.
 - deploy E032 smoke on GPUserver1 (sha 769b3f4, pid 3193292, logs/queue_E032_smoke.log, ends E032_SMOKE_DONE); GPUserver1 now 47 GB free after Pedro cleanup. Check F1(knn) within .05 of .812, then MODE=full.
 - ideate → D32: E032 (A040, ToN k-NN ablation 5 seeds) + E033 (A041, k-NN decomposition ε .15/.25 on E023 ckpts) cards with contracts; GPUserver1, after disk freed. P3 (A032) not run. Non-experiment gaps before writing: figs scripts (0/11), commit .mem/results/*.json, README/code availability, K16 vs D'Amour paragraph.

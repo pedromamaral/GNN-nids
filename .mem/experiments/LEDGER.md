@@ -36,3 +36,5 @@ E031 | 2026-12-02 | - | PLANNED: seed-ensemble (mean logit) attack, 3 disjoint 5
 E031 | 2026-12-02 | 5ec810e | seed-ensemble (mean logit of 5 E-GraphSAGE ip seeds) white-box Part 3 attack, CTU-13, 3 disjoint ensembles of E014/E021 ckpts + member transfer (A036, D30) | attack seeds 0/1, β .1/.5, ρ 0/.5/1, delay off; strength ens_42 | Δ_A β.5 ens .238/.504/.375 vs single median .463 (mean .372 vs .388); sd .133; G=0; transfer > white on s42/49/55 (+.035-.11) → under max: CV .39, ×11, 1/15 robust | P1 MIXED (2/3 below median), P2 NOT MET; FLAG masking → K16 revised | A036
 E032 | 2026-12-02 | - | PLANNED: ToN k-NN graph ablation GCN 5 seeds (A040, D32) | seeds 42-46, 06 knn/none/random | - | - | A040
 E033 | 2026-12-02 | - | PLANNED: k-NN decomposition ε .15/.25 on E023 ckpts (A041, D32) | 5 train x 2 attack seeds, GCN+GAT | - | - | A041
+E034 | 2026-12-02 | - | PLANNED: k-NN depth sweep GCN+GAT L2/L3 UNSW (A042, D33) | 5 seeds, 06 | - | - | A042
+E035 | 2026-12-02 | - | PLANNED: E-GraphSAGE ip depth L1/L3 CTU-13 vs E018 tabular (A043, D33) | 5 seeds, 06+07 | - | - | A043
