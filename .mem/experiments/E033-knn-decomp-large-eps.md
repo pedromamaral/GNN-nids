@@ -17,6 +17,6 @@ contract:
 ## Success / guardrails
 - Feature effect at ε .25 must be ≥ E023's ε .10 value (monotone); else flag (attack/budget bug).
 ## Status
-PLANNED 2026-12-02 (D32). Next: research-do implement E033 (queue script only), after Pedro frees GPUserver1 disk.
+IMPLEMENTED 2026-12-02, sha 4ef63ac, scripts/queue_E033.sh (MODE=smoke: GCN s42, atk 42, ε .25, 20 windows | full). Output results/E033_decomposition (outside results/decomposition so the E023 05b rglob never mixes grids). All 10 E023 ckpts present on GPUserver1. Next: deploy E033 smoke after E032 smoke (same GPU).
 ## Results
 ## Verdict
