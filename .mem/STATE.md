@@ -1,4 +1,4 @@
-# STATE — 2026-12-02 (E031 running on GPUserver2 since 00:12 server clock; next: research-do implement E030, then status/fetch E031)
+# STATE — 2026-12-02 (E031 done, not fetched; next: research-do fetch E031)
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
@@ -18,7 +18,7 @@ Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next)
 - E028 analysed → K17 extended, A035 tried, D26 recorded. MLP host-ip gain holds on unseen hosts (+.199, 5/5; ROC-AUC gap equal seen/unseen). XGB uninformative: no gain on the default split on any subset (+.017 unseen, +.018 all), literal kill rule fires.
 
 ## Active runs
-E031 on GPUserver2 (queue_E031.sh, pid 344567, started 12-02 00:12 server clock; ETA unmeasured, several h). GPUserver1 2.0 GB free (E027 ckpts deletable), GPUserver2 30 GB free (12-02). runs_status.sh prints queues as "ended" while alive: check pgrep.
+None. E031 finished on GPUserver2 by 12-02 11:17 server clock (E031_DONE, 5 result dirs, no Traceback); not fetched. GPUserver1 2.0 GB free (E027 ckpts deletable), GPUserver2 30 GB free (12-02). runs_status.sh prints queues as "ended" while alive: check pgrep.
 
 ## Decided 11-15 (D27)
 - C3: XGB kill-rule firing read as uninformative; C3 kept, limitation stated (XGB evidence family-disjoint only). project.md updated.
