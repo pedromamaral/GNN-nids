@@ -1,7 +1,8 @@
-# STATE — 2026-12-02 (E031 done, not fetched; next: research-do fetch E031)
+# STATE — 2026-12-02 (E031 fetched; next: research-think analyze E031)
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
+- fetch E031 → .mem/results/E031.json (ens_42/47/52, steps100_ens42, restarts3_ens42). A malformed duplicate ens_42 record from a first summarize call was removed.
 - deploy E031: queue_E031.sh launched on GPUserver2 12-02 00:12 server clock (pid 344567), log logs/queue_E031.log, ends E031_DONE.
 - implement E031 (sha 5ec810e): ensemble detector in 08 behind --ensemble-checkpoints/--families, unit tests, scripts/queue_E031.sh. GPUserver2 pre-check OK (15 ckpts + scaler). Smoke OK on GPUserver2 (sha 5321c9f); results/E031/smoke/ can be deleted.
 - ideate → D30: E030 (A034, E-ResGAT, 15 seeds, C2 + K16 replication) and E031 (A036, 3 disjoint 5-seed ensembles of E021 ckpts) cards written with pre-registered hypotheses and contracts (35 GPU-h total, both servers). LEDGER PLANNED rows added.
@@ -18,7 +19,7 @@ Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next)
 - E028 analysed → K17 extended, A035 tried, D26 recorded. MLP host-ip gain holds on unseen hosts (+.199, 5/5; ROC-AUC gap equal seen/unseen). XGB uninformative: no gain on the default split on any subset (+.017 unseen, +.018 all), literal kill rule fires.
 
 ## Active runs
-None. E031 finished on GPUserver2 by 12-02 11:17 server clock (E031_DONE, 5 result dirs, no Traceback); not fetched. GPUserver1 2.0 GB free (E027 ckpts deletable), GPUserver2 30 GB free (12-02). runs_status.sh prints queues as "ended" while alive: check pgrep.
+None. E031 done (~1.9 GPU-h) and fetched 12-02 → .mem/results/E031.json (5 runs). GPUserver1 2.0 GB free (E027 ckpts deletable), GPUserver2 30 GB free (12-02). runs_status.sh prints queues as "ended" while alive: check pgrep.
 
 ## Decided 11-15 (D27)
 - C3: XGB kill-rule firing read as uninformative; C3 kept, limitation stated (XGB evidence family-disjoint only). project.md updated.
@@ -35,7 +36,7 @@ None. E031 finished on GPUserver2 by 12-02 11:17 server clock (E031_DONE, 5 resu
 ## EXACT next step
 1. `research-do figures`: write paper/figs/{t1..t6,f1..f5}_*.py from .mem/results/*.json per paper.md table; first check each json has the per-seed fields the figure needs (E021 per-seed Δ_A, E019/E016 CIs, E023/E027 per-seed).
 2. Then `research-paper-writer` with paper.md, project.md, conclusions.md, strategy.md + figs.
-3. `research-do implement E030` (GPUserver1, or GPUserver2 after E031); `research-do status` later → `fetch E031` when E031_DONE. Figures (step 1) can run in parallel.
+3. `research-think analyze E031` (strongest model); `research-do implement E030` (GPUserver2 now free). Figures (step 1) can run in parallel.
 4. Small: E027 ckpts on GPUserver1 deletable if disk is needed.
 
 ## Read next
