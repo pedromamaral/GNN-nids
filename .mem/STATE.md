@@ -2,6 +2,7 @@
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
+- implement E030 (sha e7b97b9): E-ResGAT (src/models/eresgat.py, --model eresgat in 01/06), tests, scripts/queue_E030.sh (MODE=smoke|full). Untested: torch absent locally; first check = smoke on a server. Design choice (within card): attention keys/values from [h_u||e_uv] because node feats are constant.
 - fetch E031 → .mem/results/E031.json (ens_42/47/52, steps100_ens42, restarts3_ens42). A malformed duplicate ens_42 record from a first summarize call was removed.
 - deploy E031: queue_E031.sh launched on GPUserver2 12-02 00:12 server clock (pid 344567), log logs/queue_E031.log, ends E031_DONE.
 - implement E031 (sha 5ec810e): ensemble detector in 08 behind --ensemble-checkpoints/--families, unit tests, scripts/queue_E031.sh. GPUserver2 pre-check OK (15 ckpts + scaler). Smoke OK on GPUserver2 (sha 5321c9f); results/E031/smoke/ can be deleted.

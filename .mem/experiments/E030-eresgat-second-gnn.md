@@ -26,6 +26,6 @@ contract:
 - Strength check: Δ change ≤ .01 at 100 steps / 3 restarts; else stop and ask (attack under-optimised for the new arch).
 - Seed noise reference: E-GraphSAGE PR-AUC sd .02 (K17), attack noise ≤ .006 (K16).
 ## Status
-PLANNED 2026-12-02 (D30). Next: research-do implement E030.
+IMPLEMENTED 2026-12-02, sha e7b97b9, NOT smoke-tested (no torch locally). Code: src/models/eresgat.py (EResGAT_NIDS: 2 layers, 4 heads, attention + values from [h_u||e_uv], residual + LayerNorm), `--model eresgat` in 01/06 (08 loads via 06.build_model), tests/test_endpoint_graph.py::TestEResGAT, scripts/queue_E030.sh (MODE=smoke|full). Next: research-do deploy E030 MODE=smoke (pytest + seed 42 train + scores; check guardrail PR-AUC/recall >= .5), then full. No rm of data/graphs in script (hook): cleanup under Open for Pedro.
 ## Results
 ## Verdict
