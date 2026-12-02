@@ -29,7 +29,7 @@ None. E029 finished 11-16 00:02 server clock (E029_DONE), fetched 12-01 → .mem
 ## EXACT next step
 1. `research-do figures`: write paper/figs/{t1..t6,f1..f5}_*.py from .mem/results/*.json per paper.md table; first check each json has the per-seed fields the figure needs (E021 per-seed Δ_A, E019/E016 CIs, E023/E027 per-seed).
 2. Then `research-paper-writer` with paper.md, project.md, conclusions.md, strategy.md + figs.
-3. Pedro: decide on A034/A036 (stretch venue only); commit + push .mem and harness files (.claude/*, CLAUDE.md uncommitted).
+3. D29: A034 + A036 needed-for-paper → `research-think ideate` to write cards + contracts (E030, E031), then implement. Pushed 03daf6a.
 4. Small: E027 ckpts on GPUserver1 deletable if disk is needed.
 
 ## Read next
