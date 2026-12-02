@@ -2,6 +2,7 @@
 Branch main, sha 0821625 + uncommitted .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S). Model for next sessions: strongest (think phases).
 
 ## Just done (12-02)
+- implement E032 (sha afde8c1): queue_E032.sh only, config-only. NOT deployed: GPUserver1 df still 3.4 GB free (Pedro said freed; nothing gone). E005 ToN GCN s42 ckpt exists only on GPUserver2.
 - ideate → D32: E032 (A040, ToN k-NN ablation 5 seeds) + E033 (A041, k-NN decomposition ε .15/.25 on E023 ckpts) cards with contracts; GPUserver1, after disk freed. P3 (A032) not run. Non-experiment gaps before writing: figs scripts (0/11), commit .mem/results/*.json, README/code availability, K16 vs D'Amour paragraph.
 - analyze E031 (reviewer used): P1 MIXED (ens Δ_A β.5 .238/.504/.375 vs single median .463; no mean effect), P2 NOT MET (sd .133), G=0. FLAG: transfer from ensemble > white-box on robust seeds 42/49/55 → K16 revised (CV .39, ×11, 1/15 robust; lower bounds). K15 + E031, A036 tried, LEDGER row. Pedro accepted verdicts + D31 (K16 ×11 headline, F5 both attacks; E030 P2 on max(white, ensemble transfer)); eval cases recorded.
 - deploy E030 FULL launched 12-02 18:05 server clock (pid 358805, logs/queue_E030.log, ends E030_DONE). Smoke earlier: pytest 13 passed; seed 42 test PR-AUC .889, recall@1%FPR .897, recall@.5 .739 (computed from scores.npz, not yet in results json) -> guardrail (>=.5) passed; early stop at epoch 20. Next: deploy E030 MODE=full.

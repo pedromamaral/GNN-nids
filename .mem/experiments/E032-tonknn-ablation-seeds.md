@@ -17,6 +17,6 @@ contract:
 ## Success / guardrails
 - Smoke: seed 43 trains, F1(knn) within .05 of E005 ToN GCN s42 (.812); else stop and ask.
 ## Status
-PLANNED 2026-12-02 (D32). Next: research-do implement E032 (queue script only), after Pedro frees GPUserver1 disk.
+IMPLEMENTED 2026-12-02, sha afde8c1, scripts/queue_E032.sh (MODE=smoke|full; reuses E005 s42 ckpt if present — only on GPUserver2; aborts if < 2 GB free). Not deployed: GPUserver1 still 3.4 GB free on 12-02 (nothing deleted yet). Next: research-do deploy E032 MODE=smoke.
 ## Results
 ## Verdict
