@@ -32,6 +32,7 @@ E030 FULL on GPUserver2 (pid 358805, since 12-02 18:05 server clock, ends E030_D
 - .gitignore exception for `.mem/results/*.json` added (24 files, 8.3 MB, now untracked-visible; not committed).
 
 ## Open for Pedro
+- GPUserver1 12-02: 8.3 GB free after Pedro's rm. Other users (finished students): /home/gmartins 7.4 G (MADDPGRoutingGNN) + his devcontainer images vsc-maddpgroutinggnn-* (12.1 G each, likely shared layers) + stopped container exciting_lumiere (6.8 G); /home/mchen size unknown (drwxr-x---, needs sudo du). /home/goncalo 11 G is a different account (2020, ofdm) — confirm owner before deleting.
 - GPUserver1 disk 3.4 GB free (100%). E023 ckpts are only 8.8 MB and are NEEDED by E033 (do not delete results/runs). Candidates (Pedro runs them): `rm -rf ~/.MathWorks/ServiceHost` (4.5 G, MATLAB service cache), `rm -rf ~/netslice-drl/results` (2.8 G, other project, only if backed up), `find ~/GNN-nids/logs -name 'gnn_pedroamaral_*.log' -mtime +14 -delete` (≤478 M), `rm -rf ~/GNN-nids/results/E019_tab_* ~/GNN-nids/results/E019_gnn_*` (~470 M, summarised in E019.json). Target ≥8 GB free before E032.
 - After E031 finishes on GPUserver2: `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (graph cache cleanup; hook blocks the agent from scripting it).
 
