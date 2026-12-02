@@ -1,4 +1,5 @@
 # Strategy (digest of docs/LITERATURE_REVIEW.md, 2026-10-12; revised 2026-10-29 after D22)
+lit-graph: docs/lit-graph/gnn-nids (in repo)
 
 Lit graph: docs/lit-graph/gnn-nids/ (in repo: kg_nodes/edges.jsonl, gap_matrix.json, citation_graph.graphml). Shared lit-graph root: ~/Library/CloudStorage/OneDrive-FCTNOVA/Docencia/Research/lit-graph/ (gnn-nids copied there 2026-10-14; repo copy is the working copy). Strategy plan: docs/lit-graph/gnn-nids/strategy-plan.md (rev 1, 2026-10-29; digest at top). Verdict: PUBLISHABLE in C&S after closers E023, E024, E022 CIs, A035.
 
