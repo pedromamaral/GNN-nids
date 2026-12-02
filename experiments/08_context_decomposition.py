@@ -89,6 +89,23 @@ class GNNDetector:
         return (z if self.use_logit else torch.sigmoid(z)).cpu().numpy()
 
 
+class EnsembleGNNDetector:
+    """E031: mean logit of several GNN members on the same graph; attacked white-box through all members."""
+    white_box = True
+    use_logit = False
+
+    def __init__(self, name, members):
+        self.name, self.members = name, members
+
+    def logit(self, X, ctx):
+        return torch.stack([m.logit(X, ctx) for m in self.members]).mean(0)
+
+    @torch.no_grad()
+    def score(self, X, ctx):
+        z = self.logit(X, ctx)
+        return (z if self.use_logit else torch.sigmoid(z)).cpu().numpy()
+
+
 class XGBDetector:
     white_box = False
     use_logit = False
@@ -353,7 +370,7 @@ def parse_args(argv=None):
                    help="ctu13 (E017-E021) or a NetFlow-v3 dataset (E024: nf-ton-iot-v3)")
     p.add_argument("--raw-dir", default="data/raw/netflow-v3")
     p.add_argument("--ctu13-dir", default="data/raw/ctu13/CTU-13-Dataset")
-    p.add_argument("--gnn-checkpoint", type=Path, required=True)
+    p.add_argument("--gnn-checkpoint", type=Path, default=None, help="required unless --ensemble-checkpoints")
     p.add_argument("--seed", type=int, default=42, help="training seed of the refitted MLP / XGB")
     p.add_argument("--attack-seeds", type=int, nargs="+", default=[0, 1])
     p.add_argument("--betas", type=float, nargs="+", default=[0.05, 0.10, 0.25, 0.50])
@@ -367,6 +384,11 @@ def parse_args(argv=None):
     p.add_argument("--model-cache", type=Path, default=None,
                    help="directory with the fitted models for --seed (written on first use, reused afterwards)")
     p.add_argument("--no-xgb", action="store_true", help="E021: skip the XGB detectors (not fitted, not attacked)")
+    p.add_argument("--ensemble-checkpoints", type=Path, nargs="+", default=None,
+                   help="E031: attack the mean logit of these GNN checkpoints (white-box 'gnn_ens'); each member is "
+                        "also scored as a transfer target ('gnn_s<seed>'). --gnn-checkpoint is then ignored.")
+    p.add_argument("--families", nargs="+", choices=["tab", "gnn"], default=["tab", "gnn"],
+                   help="detector families to attack (E031: gnn only; the model cache is still read for the scaler)")
     p.add_argument("--score-space", choices=["prob", "logit"], default="prob",
                    help="prob: E017-E024 (thresholds on sigmoid probabilities); logit: logits / XGB margins (E025, E026), threshold 0.5 -> 0")
     p.add_argument("--target-fpr", type=float, default=0.01,
@@ -417,15 +439,35 @@ def main(argv=None):
         xgb_host = booster_predictor(cache / "xgb_host.json", info["xgb_host_best_iteration"], args.n_jobs)
         xgb_plain = booster_predictor(cache / "xgb_plain.json", info["xgb_plain_best_iteration"], args.n_jobs)
 
-    ckpt = torch.load(args.gnn_checkpoint, map_location="cpu")
-    meta = ckpt["metadata"]
-    if meta.get("graph") != "endpoint" or meta.get("node_key") != "ip":
-        raise SystemExit("--gnn-checkpoint must be an endpoint-graph, node-key ip checkpoint")
-    if meta.get("seed") is not None and int(meta["seed"]) != args.seed:
-        logger.warning("GNN checkpoint seed %s differs from --seed %d", meta.get("seed"), args.seed)
-    gnn = abl.build_model(meta, 1, n_feat)
-    gnn.load_state_dict(ckpt["model_state_dict"])
-    gnn_window = int(meta.get("window_size", 1000))
+    def load_gnn(path):
+        ck = torch.load(path, map_location="cpu")
+        md = ck["metadata"]
+        if md.get("graph") != "endpoint" or md.get("node_key") != "ip":
+            raise SystemExit(f"{path} must be an endpoint-graph, node-key ip checkpoint")
+        model = abl.build_model(md, 1, n_feat)
+        model.load_state_dict(ck["model_state_dict"])
+        return model, md
+
+    if not args.ensemble_checkpoints and args.gnn_checkpoint is None:
+        raise SystemExit("--gnn-checkpoint is required (or --ensemble-checkpoints)")
+    if args.ensemble_checkpoints:
+        members, metas = [], []
+        for path in args.ensemble_checkpoints:
+            model, md = load_gnn(path)
+            members.append(GNNDetector(f"gnn_s{md.get('seed', len(members))}", model, device)); metas.append(md)
+        windows = {int(md.get("window_size", 1000)) for md in metas}
+        if len(windows) != 1:
+            raise SystemExit(f"ensemble members use different windows {windows}")
+        meta, gnn_window = metas[0], windows.pop()
+        gnn_white = EnsembleGNNDetector("gnn_ens", members)
+        gnn_targets = members if len(members) > 1 else []
+        logger.info("ensemble of %d GNN members: %s", len(members), [m.name for m in members])
+    else:
+        gnn, meta = load_gnn(args.gnn_checkpoint)
+        if meta.get("seed") is not None and int(meta["seed"]) != args.seed:
+            logger.warning("GNN checkpoint seed %s differs from --seed %d", meta.get("seed"), args.seed)
+        gnn_window = int(meta.get("window_size", 1000))
+        gnn_white, gnn_targets = GNNDetector("gnn_ip", gnn, device), []
 
     space = netflow_space(pre.feature_names) if is_ton(args) else CTU13_SPACE
     mean = torch.as_tensor(pre.scaler.mean_, dtype=torch.float64, device=device)
@@ -439,8 +481,9 @@ def main(argv=None):
     families = [
         {"name": "tab", "window": args.context_window, "white": mlp,
          "targets": [] if args.no_xgb else [XGBDetector("xgb_host_ip", xgb_host, True), XGBDetector("xgb_plain", xgb_plain, False)]},
-        {"name": "gnn", "window": gnn_window, "white": GNNDetector("gnn_ip", gnn, device), "targets": []},
+        {"name": "gnn", "window": gnn_window, "white": gnn_white, "targets": gnn_targets},
     ]
+    families = [f for f in families if f["name"] in args.families]
     # (beta, rho, replay, delay mode, label); the clean row runs no attack (delay off, zero budgets).
     grid = [g for g in condition_grid(args.betas, args.rhos, not args.no_superadd) if g[0] > 0]
     configs = [(0.0, 0.0, False, "off", "clean")]
@@ -527,12 +570,18 @@ def main(argv=None):
     for col, name in (("recall", "summary.csv"), ("hostwin_recall", "summary_hostwin.csv"),
                       ("hostwin_recall_dec", "summary_hostwin_dec.csv")):
         summarize(df, args.rhos, col).to_csv(out_dir / name, index=False)
-    gm = Path(args.gnn_checkpoint).parent / "metrics.json"
-    if gm.exists():
-        gv = json.loads(gm.read_text()).get("metrics", {}).get("validation", {})
-        clean_info["gnn_ip"]["val_f1"] = gv.get("f1")
-        clean_info["gnn_ip"]["val_roc_auc"] = gv.get("roc_auc")
-    clean_info["mlp_host_ip"]["val_f1"] = info.get("mlp_best_validation_f1")
+    if args.ensemble_checkpoints:
+        gnn_ckpts = [(m.name, p) for m, p in zip(gnn_white.members, args.ensemble_checkpoints)]
+    else:
+        gnn_ckpts = [("gnn_ip", args.gnn_checkpoint)]
+    for name, path in gnn_ckpts:
+        gm = Path(path).parent / "metrics.json"
+        if gm.exists() and "gnn" in args.families:
+            gv = json.loads(gm.read_text()).get("metrics", {}).get("validation", {})
+            clean_info.setdefault(name, {})["val_f1"] = gv.get("f1")
+            clean_info[name]["val_roc_auc"] = gv.get("roc_auc")
+    if "mlp_host_ip" in clean_info:
+        clean_info["mlp_host_ip"]["val_f1"] = info.get("mlp_best_validation_f1")
     (out_dir / "clean_stats.json").write_text(json.dumps({"train_seed": args.seed, **clean_info}, indent=2))
     (out_dir / "config.json").write_text(json.dumps({**vars(args), "gnn_window": gnn_window, "gnn_meta": {k: v for k, v in meta.items() if isinstance(v, (int, float, str, type(None)))}},
                                                     indent=2, default=str))

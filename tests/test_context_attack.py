@@ -288,3 +288,42 @@ class TestNetflowSpace(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestEnsembleDetector(unittest.TestCase):
+    """E031: mean-logit ensemble of GNN members."""
+
+    def setUp(self):
+        self.m = load("context_decomposition", "08_context_decomposition.py")
+
+        class Member:
+            def __init__(self, w):
+                self.w = torch.nn.Parameter(torch.tensor(w))
+
+            def logit(self, X, ctx):
+                return X[:, 0] * self.w
+
+        self.Member = Member
+        self.X = torch.randn(7, 3, dtype=torch.float64)
+
+    def test_single_member_equals_member(self):
+        a = self.Member(1.5)
+        ens = self.m.EnsembleGNNDetector("e", [a])
+        self.assertTrue(torch.allclose(ens.logit(self.X, None), a.logit(self.X, None)))
+        np.testing.assert_allclose(ens.score(self.X, None), torch.sigmoid(a.logit(self.X, None)).detach().numpy())
+
+    def test_mean_and_gradient(self):
+        a, b = self.Member(1.0), self.Member(-3.0)
+        ens = self.m.EnsembleGNNDetector("e", [a, b])
+        X = self.X.clone().requires_grad_(True)
+        z = ens.logit(X, None)
+        self.assertTrue(torch.allclose(z, X[:, 0] * -1.0))
+        z.sum().backward()
+        self.assertTrue(torch.allclose(X.grad[:, 0], torch.full((7,), -1.0, dtype=torch.float64)))
+        self.assertIsNotNone(a.w.grad); self.assertIsNotNone(b.w.grad)
+
+    def test_args(self):
+        args = self.m.parse_args(["--ensemble-checkpoints", "a.pt", "b.pt", "--families", "gnn"])
+        self.assertEqual(len(args.ensemble_checkpoints), 2)
+        self.assertIsNone(args.gnn_checkpoint)
+        self.assertEqual(args.families, ["gnn"])
