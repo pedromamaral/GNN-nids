@@ -25,3 +25,4 @@ E028 | GPUserver2 | queue:queue_E028.sh | 09_host_disjoint.py on saved E016 GNN 
 E012-a2c | GPUserver1+2 | queue:queue_a2c.sh | 00 ToN/ctu13 context controls + 01 ctu13 endpoint ×3 | 10-13 ~12:40 | - | logs/queue_a2c.log | crashed (XGB OOM ×4, disk full ×1, isolated unfinished)
 E030 | GPUserver2 | queue:logs/queue_E030.sh MODE=smoke (pid 356162) | 12-02 11:20 server clock | ETA ~1 h | results/E030/smoke | done (E030_SMOKE_DONE)
 E030 | GPUserver2 | queue:logs/queue_E030.sh MODE=full (pid 358805), log logs/queue_E030.log, ends E030_DONE | 12-02 18:05 server clock | ETA unmeasured (14 trainings ~45 min each + 15 attack runs) | results/E030/, results/E030_threshold_free.json | running
+E032 | GPUserver1 | queue:logs/queue_E032.sh MODE=smoke (pid 3193292), log logs/queue_E032_smoke.log, ends E032_SMOKE_DONE | 12-02 server clock | ETA unmeasured (1 ToN GCN training + 06) | results/graph_ablation/E032_smoke | running
