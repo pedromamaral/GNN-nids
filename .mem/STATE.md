@@ -15,8 +15,8 @@ Branch main, sha 1cdaab9 + .mem edits · Phase: paper (figures next). Publishabi
 - 12-01 E029 → SUPPORTED, D28 (C4 per detector). 11-15 E026 → K19, K15/K16/K18 scoped; E028 → K17, D26; D27 (C3 kept, XGB limitation).
 
 ## Active runs
-E030 FULL on GPUserver2 (ends E030_DONE). chain E032 full → E033 → E034 smoke on GPUserver1 (pgrep -f queue_chain). runs_status.sh prints queues as "ended" while alive: check pgrep.
-Host queue: GPUserver1 chain above, then E034 full after smoke check. GPUserver2 E030 → E035.
+E034 FULL on GPUserver1 (logs/queue_E034.log, ends E034_DONE; launched 12-09 21:59). E035 SMOKE on GPUserver2 (logs/queue_E035_smoke.log, ends E035_SMOKE_DONE; 12-09 22:25). Done: E030 full, E032 full, E033 full, E034 smoke (F1 knn .961 pass). runs_status.sh prints "ended" while alive: check `ps -ef | grep [q]ueue_E03`.
+Host queue: GPUserver2 E035 full after smoke check (PR-AUC, recall@1%FPR ≥ .5).
 
 ## Open for Pedro
 - GPUserver1 disk (8.3 GB free 12-02). Other users' data: /home/gmartins 7.4 G + vsc-maddpgroutinggnn-* images + stopped container exciting_lumiere (6.8 G); /home/mchen unknown (needs sudo du); /home/goncalo 11 G — confirm owner. Own candidates: ~/.MathWorks/ServiceHost (4.5 G), ~/netslice-drl/results (2.8 G, if backed up), old gnn logs (≤478 M), results/E019_tab_*/E019_gnn_* (~470 M). E023 ckpts NEEDED (E033).
@@ -27,4 +27,4 @@ Host queue: GPUserver1 chain above, then E034 full after smoke check. GPUserver2
 - Undiagnosed: ToN benign tail (K18); K16 novelty vs D'Amour et al.
 
 ## EXACT next step
-`research-do status` → GPUserver1: when CHAIN_DONE, fetch E032/E033 and check E034 smoke F1(knn) ≥ .90 (logs/queue_E034_smoke.log) → `deploy E034` MODE=full; when E030_DONE on GPUserver2: `research-do deploy E035` (MODE=smoke, PR-AUC/recall@1%FPR ≥ .5). (1cdaab9 pushed to origin; `git pull` on the host first.)
+Fetch + analyze E030/E032/E033 (`research-do fetch` → `research-think analyze`; E033 log says Phase 1 "no-go", check against K16/F5). Then: when E035_SMOKE_DONE on GPUserver2, check PR-AUC/recall@1%FPR ≥ .5 in results/E035/smoke → `deploy E035` MODE=full. E034 full: monitor for E034_DONE → fetch.
