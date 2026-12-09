@@ -22,7 +22,7 @@ CK=$(for s in 42 43 44 45 46; do ckpt $s; done | tr '\n' ' ')
 run "python experiments/06_graph_ablation.py --checkpoints $CK --save-scores --scores-only --output-dir results/E030_gnn_ip"
 G=$(ls results/E030_gnn_ip/*/scores.npz | head -n 1)
 P=$(ls results/E018_tab_plain/*/scores.npz | head -n 1); H=$(ls results/E018_tab_hostip/*/scores.npz | head -n 1)
-run "python experiments/07_threshold_free.py --gnn eresgat_ip=$G --tab plain_cw=$P --tab hostip_cw=$H --target eresgat_ip --pairs eresgat_ip,hostip_cw eresgat_ip,plain_cw --out results/E030_threshold_free.json"
+run "python experiments/07_threshold_free.py --gnn eresgat_ip=$G --tab plain_cw=$P --tab hostip_cw=$H --target eresgat_ip --pairs eresgat_ip,hostip_cw:xgboost eresgat_ip,hostip_cw:mlp eresgat_ip,plain_cw:xgboost eresgat_ip,plain_cw:mlp --out results/E030_threshold_free.json"
 for s in $(seq 42 56); do
   if [ "$s" -le 46 ]; then MC="--model-cache results/E020_models/seed_$s"; else MC="--model-cache results/E021_models/seed_$s"; fi
   run "python experiments/08_context_decomposition.py --seed $s $COMMON $MC --gnn-checkpoint $(ckpt $s) --no-xgb --attack-seeds 0 1 --betas 0.1 0.5 --rhos 0 0.5 1 --delay-modes off --output-dir results/E030/seed_$s"
