@@ -1,0 +1,393 @@
+{
+ "id": "E032",
+ "runs": [
+  {
+   "dir": "results/graph_ablation/E032/20261203_221012",
+   "started": "2026-12-03 22:10:12",
+   "status": "finished",
+   "kind": "table",
+   "config": {},
+   "metrics": {
+    "ton/gcn/-/42/knn/f1": {
+     "final": 0.8123238238317186,
+     "n": 1
+    },
+    "ton/gcn/-/42/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/42/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/42/none/f1": {
+     "final": 0.8135283284143989,
+     "n": 1
+    },
+    "ton/gcn/-/42/none/changed": {
+     "final": 0.012133424611540733,
+     "n": 1
+    },
+    "ton/gcn/-/42/none/changed_malicious": {
+     "final": 0.013619167215871194,
+     "n": 1
+    },
+    "ton/gcn/-/42/random/f1": {
+     "final": 0.8150366024575918,
+     "n": 3
+    },
+    "ton/gcn/-/42/random/changed": {
+     "final": 0.2060162827919019,
+     "n": 3
+    },
+    "ton/gcn/-/42/random/changed_malicious": {
+     "final": 0.28502963494364075,
+     "n": 3
+    },
+    "ton/gcn/-/43/knn/f1": {
+     "final": 0.8121241212207866,
+     "n": 1
+    },
+    "ton/gcn/-/43/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/43/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/43/none/f1": {
+     "final": 0.8133662261354574,
+     "n": 1
+    },
+    "ton/gcn/-/43/none/changed": {
+     "final": 0.01712756347505438,
+     "n": 1
+    },
+    "ton/gcn/-/43/none/changed_malicious": {
+     "final": 0.022333617549438353,
+     "n": 1
+    },
+    "ton/gcn/-/43/random/f1": {
+     "final": 0.7646204750113413,
+     "n": 3
+    },
+    "ton/gcn/-/43/random/changed": {
+     "final": 0.2254237423628992,
+     "n": 3
+    },
+    "ton/gcn/-/43/random/changed_malicious": {
+     "final": 0.33424255965996624,
+     "n": 3
+    },
+    "ton/gcn/-/44/knn/f1": {
+     "final": 0.8214900565448898,
+     "n": 1
+    },
+    "ton/gcn/-/44/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/44/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/44/none/f1": {
+     "final": 0.8234119936081596,
+     "n": 1
+    },
+    "ton/gcn/-/44/none/changed": {
+     "final": 0.010184860172105932,
+     "n": 1
+    },
+    "ton/gcn/-/44/none/changed_malicious": {
+     "final": 0.009397364613901482,
+     "n": 1
+    },
+    "ton/gcn/-/44/random/f1": {
+     "final": 0.8825789309263276,
+     "n": 3
+    },
+    "ton/gcn/-/44/random/changed": {
+     "final": 0.18714479199445547,
+     "n": 3
+    },
+    "ton/gcn/-/44/random/changed_malicious": {
+     "final": 0.24770626994872177,
+     "n": 3
+    },
+    "ton/gcn/-/45/knn/f1": {
+     "final": 0.8168235405686264,
+     "n": 1
+    },
+    "ton/gcn/-/45/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/45/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/45/none/f1": {
+     "final": 0.8182298900717624,
+     "n": 1
+    },
+    "ton/gcn/-/45/none/changed": {
+     "final": 0.01077551592899195,
+     "n": 1
+    },
+    "ton/gcn/-/45/none/changed_malicious": {
+     "final": 0.011732202126714414,
+     "n": 1
+    },
+    "ton/gcn/-/45/random/f1": {
+     "final": 0.8014589642573408,
+     "n": 3
+    },
+    "ton/gcn/-/45/random/changed": {
+     "final": 0.21363515460973115,
+     "n": 3
+    },
+    "ton/gcn/-/45/random/changed_malicious": {
+     "final": 0.30509184423542995,
+     "n": 3
+    },
+    "ton/gcn/-/46/knn/f1": {
+     "final": 0.8091525745992996,
+     "n": 1
+    },
+    "ton/gcn/-/46/knn/changed": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/46/knn/changed_malicious": {
+     "final": 0.0,
+     "n": 1
+    },
+    "ton/gcn/-/46/none/f1": {
+     "final": 0.8112518504898666,
+     "n": 1
+    },
+    "ton/gcn/-/46/none/changed": {
+     "final": 0.01259108743885414,
+     "n": 1
+    },
+    "ton/gcn/-/46/none/changed_malicious": {
+     "final": 0.014273902994347061,
+     "n": 1
+    },
+    "ton/gcn/-/46/random/f1": {
+     "final": 0.8513679587066835,
+     "n": 3
+    },
+    "ton/gcn/-/46/random/changed": {
+     "final": 0.207236716998071,
+     "n": 3
+    },
+    "ton/gcn/-/46/random/changed_malicious": {
+     "final": 0.28724192359935163,
+     "n": 3
+    }
+   },
+   "artifacts": [
+    "graph_ablation.csv (5 KB)",
+    "window_counts.npz (667 KB)"
+   ],
+   "log_tail": null,
+   "sha": "807f252",
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/graph_ablation/E032/20261203_221012",
+   "label": "20261203_221012"
+  }
+ ],
+ "sha": "807f252",
+ "host": "CoShareStation1",
+ "started": "2026-12-03 22:10:12",
+ "status": "finished",
+ "config": {},
+ "metrics": {
+  "ton/gcn/-/42/knn/f1": {
+   "final": 0.8123238238317186,
+   "n": 1
+  },
+  "ton/gcn/-/42/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/42/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/42/none/f1": {
+   "final": 0.8135283284143989,
+   "n": 1
+  },
+  "ton/gcn/-/42/none/changed": {
+   "final": 0.012133424611540733,
+   "n": 1
+  },
+  "ton/gcn/-/42/none/changed_malicious": {
+   "final": 0.013619167215871194,
+   "n": 1
+  },
+  "ton/gcn/-/42/random/f1": {
+   "final": 0.8150366024575918,
+   "n": 3
+  },
+  "ton/gcn/-/42/random/changed": {
+   "final": 0.2060162827919019,
+   "n": 3
+  },
+  "ton/gcn/-/42/random/changed_malicious": {
+   "final": 0.28502963494364075,
+   "n": 3
+  },
+  "ton/gcn/-/43/knn/f1": {
+   "final": 0.8121241212207866,
+   "n": 1
+  },
+  "ton/gcn/-/43/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/43/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/43/none/f1": {
+   "final": 0.8133662261354574,
+   "n": 1
+  },
+  "ton/gcn/-/43/none/changed": {
+   "final": 0.01712756347505438,
+   "n": 1
+  },
+  "ton/gcn/-/43/none/changed_malicious": {
+   "final": 0.022333617549438353,
+   "n": 1
+  },
+  "ton/gcn/-/43/random/f1": {
+   "final": 0.7646204750113413,
+   "n": 3
+  },
+  "ton/gcn/-/43/random/changed": {
+   "final": 0.2254237423628992,
+   "n": 3
+  },
+  "ton/gcn/-/43/random/changed_malicious": {
+   "final": 0.33424255965996624,
+   "n": 3
+  },
+  "ton/gcn/-/44/knn/f1": {
+   "final": 0.8214900565448898,
+   "n": 1
+  },
+  "ton/gcn/-/44/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/44/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/44/none/f1": {
+   "final": 0.8234119936081596,
+   "n": 1
+  },
+  "ton/gcn/-/44/none/changed": {
+   "final": 0.010184860172105932,
+   "n": 1
+  },
+  "ton/gcn/-/44/none/changed_malicious": {
+   "final": 0.009397364613901482,
+   "n": 1
+  },
+  "ton/gcn/-/44/random/f1": {
+   "final": 0.8825789309263276,
+   "n": 3
+  },
+  "ton/gcn/-/44/random/changed": {
+   "final": 0.18714479199445547,
+   "n": 3
+  },
+  "ton/gcn/-/44/random/changed_malicious": {
+   "final": 0.24770626994872177,
+   "n": 3
+  },
+  "ton/gcn/-/45/knn/f1": {
+   "final": 0.8168235405686264,
+   "n": 1
+  },
+  "ton/gcn/-/45/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/45/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/45/none/f1": {
+   "final": 0.8182298900717624,
+   "n": 1
+  },
+  "ton/gcn/-/45/none/changed": {
+   "final": 0.01077551592899195,
+   "n": 1
+  },
+  "ton/gcn/-/45/none/changed_malicious": {
+   "final": 0.011732202126714414,
+   "n": 1
+  },
+  "ton/gcn/-/45/random/f1": {
+   "final": 0.8014589642573408,
+   "n": 3
+  },
+  "ton/gcn/-/45/random/changed": {
+   "final": 0.21363515460973115,
+   "n": 3
+  },
+  "ton/gcn/-/45/random/changed_malicious": {
+   "final": 0.30509184423542995,
+   "n": 3
+  },
+  "ton/gcn/-/46/knn/f1": {
+   "final": 0.8091525745992996,
+   "n": 1
+  },
+  "ton/gcn/-/46/knn/changed": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/46/knn/changed_malicious": {
+   "final": 0.0,
+   "n": 1
+  },
+  "ton/gcn/-/46/none/f1": {
+   "final": 0.8112518504898666,
+   "n": 1
+  },
+  "ton/gcn/-/46/none/changed": {
+   "final": 0.01259108743885414,
+   "n": 1
+  },
+  "ton/gcn/-/46/none/changed_malicious": {
+   "final": 0.014273902994347061,
+   "n": 1
+  },
+  "ton/gcn/-/46/random/f1": {
+   "final": 0.8513679587066835,
+   "n": 3
+  },
+  "ton/gcn/-/46/random/changed": {
+   "final": 0.207236716998071,
+   "n": 3
+  },
+  "ton/gcn/-/46/random/changed_malicious": {
+   "final": 0.28724192359935163,
+   "n": 3
+  }
+ },
+ "artifacts": [
+  "CoShareStation1:results/graph_ablation/E032/20261203_221012"
+ ]
+}
