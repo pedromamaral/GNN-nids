@@ -34,5 +34,5 @@ for L in 1 3; do
   run "python experiments/06_graph_ablation.py --checkpoints $CK --save-scores --scores-only --output-dir results/E035_gnn_L$L"
   G="$G --gnn L$L=$(ls results/E035_gnn_L$L/*/scores.npz | tail -n 1)"
 done
-run "python experiments/07_threshold_free.py $G --tab plain_cw=$P --tab hostip_cw=$H --target ip --pairs L1,hostip_cw L1,plain_cw L3,hostip_cw L3,plain_cw --out results/E035_threshold_free.json"
+run "python experiments/07_threshold_free.py $G --tab plain_cw=$P --tab hostip_cw=$H --target L3 --pairs L1,hostip_cw L1,plain_cw L3,hostip_cw L3,plain_cw --out results/E035_threshold_free.json"
 echo E035_DONE
