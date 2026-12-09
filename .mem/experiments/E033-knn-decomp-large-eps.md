@@ -19,4 +19,13 @@ contract:
 ## Status
 DEPLOYED 12-02 20:20 server clock, FULL (no smoke: card has none) in chain logs/queue_chain_E032_E034.sh on GPUserver1 after E032 full, log logs/queue_E033.log, ends E033_DONE. IMPLEMENTED 2026-12-02, sha 4ef63ac, scripts/queue_E033.sh (MODE=smoke: GCN s42, atk 42, ε .25, 20 windows | full). Output results/E033_decomposition (outside results/decomposition so the E023 05b rglob never mixes grids). All 10 E023 ckpts present on GPUserver1. Next: deploy E033 smoke after E032 smoke (same GPU).
 ## Results
+(2026-12-09, .mem/results/E033.json; GPUserver1 results/E033_decomposition incl. go_no_go.csv (not in .mem); 5 training × 2 attack seeds, UNSW, L=1)
+| model | ε | feature (PGD) | structure | adaptive gain | combined |
+|---|---|---|---|---|---|
+| GCN | .15 | .0213 | .0035 | .0056 | .0267 |
+| GCN | .25 | .1667 | .0024 | .0033 | .1696 |
+| GAT | .15 | .1466 | .0011 | .0050 | .1515 |
+| GAT | .25 | .5340 | .0008 | .0019 | .5359 |
+FGSM / pgd_rebuild agree (max structure .0038). 05b go_no_go.csv (server): NO-GO in all 4 cells = structure/adaptive GO test failed (consistent with K05). Guardrail OK: feature effect monotone vs E023 ε.10 (GAT .035→.147→.534, GCN .008→.021→.167).
 ## Verdict
+P1 SUPPORTED (all 4 model×ε cells: structure ≤ .0035, adaptive ≤ .0056 < .02). Caveat (reviewer 12-09): GAT ε.25 feature effect near a plateau (sd falls .034→.014) and adaptive gain shrinks with ε, so part of the ε.25 adaptive gain may be ceiling-compressed; structure effect is flat across ε (.0008-.0035), not ceiling-suppressed; ~.45 F1 headroom remains. UNSW only.

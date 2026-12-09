@@ -38,3 +38,6 @@ E032 | 2026-12-02 | - | PLANNED: ToN k-NN graph ablation GCN 5 seeds (A040, D32)
 E033 | 2026-12-02 | - | PLANNED: k-NN decomposition ε .15/.25 on E023 ckpts (A041, D32) | 5 train x 2 attack seeds, GCN+GAT | - | - | A041
 E034 | 2026-12-02 | - | PLANNED: k-NN depth sweep GCN+GAT L2/L3 UNSW (A042, D33) | 5 seeds, 06 | - | - | A042
 E035 | 2026-12-02 | - | PLANNED: E-GraphSAGE ip depth L1/L3 CTU-13 vs E018 tabular (A043, D33) | 5 seeds, 06+07 | - | - | A043
+E032 | 2026-12-09 | 807f252 | DONE: ToN k-NN ablation GCN 5 seeds → P1 SUPPORTED (knn−none −.001..−.002, 5/5); random does not collapse on ToN | seeds 42-46 | knn .814 none .816 random .823 | K04 revised | A040
+E033 | 2026-12-09 | 807f252 | DONE: k-NN decomposition ε .15/.25 UNSW → P1 SUPPORTED (structure ≤.0035, adaptive ≤.0056) | 5x2, GCN+GAT | feature GCN .167 GAT .534 at ε.25 | K05 revised | A041
+E030 | 2026-12-09 | 807f252 (+74cc6be 07 rerun) | DONE: E-ResGAT ip CTU-13 → P1 SUPPORTED (PR-AUC .820 vs MLP host-ip .930); P2 INCONCLUSIVE (D31 ensemble transfer not run; white-box CV .47 but predicted by clean recall, ρ .89); s49/s56 near-degenerate | 15 seeds | K14/K16 notes | A034
