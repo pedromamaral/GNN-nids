@@ -12,3 +12,4 @@ E030 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: E-R
 E030 P2 | agent: INCONCLUSIVE | pedro: INCONCLUSIVE | corrected: no | must notice: the registered Δ_A (D31 max with ensemble transfer) was never run; white-box variance is confounded by clean recall .17-.98 | 2026-12-10
 E032 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: random graph does not collapse F1 on ToN, so K04's near-copy mechanism is UNSW-only (reviewer) | 2026-12-10
 E033 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: 05b "no-go" means the structure-matters test failed, i.e. it supports P1 | 2026-12-10
+E034 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: bound is one-sided (tests 'graph does not help'), so do not write 'mild' or claim oversmoothing as the cause | 2026-12-10
