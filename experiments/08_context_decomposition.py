@@ -28,6 +28,7 @@ from typing import Dict, List
 import numpy as np
 import pandas as pd
 import torch
+from torch.utils.checkpoint import checkpoint
 from torch_geometric.data import Data
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -98,7 +99,12 @@ class EnsembleGNNDetector:
         self.name, self.members = name, members
 
     def logit(self, X, ctx):
-        return torch.stack([m.logit(X, ctx) for m in self.members]).mean(0)
+        if torch.is_grad_enabled() and X.requires_grad and len(self.members) > 1:
+            # Recompute each member in the backward pass: 5 E-ResGAT members do not fit in 11 GB at once (E030). Same values and gradients.
+            zs = [checkpoint(m.logit, X, ctx, use_reentrant=False) for m in self.members]
+        else:
+            zs = [m.logit(X, ctx) for m in self.members]
+        return torch.stack(zs).mean(0)
 
     @torch.no_grad()
     def score(self, X, ctx):

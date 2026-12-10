@@ -322,6 +322,22 @@ class TestEnsembleDetector(unittest.TestCase):
         self.assertTrue(torch.allclose(X.grad[:, 0], torch.full((7,), -1.0, dtype=torch.float64)))
         self.assertIsNotNone(a.w.grad); self.assertIsNotNone(b.w.grad)
 
+    def test_checkpointing_matches_plain_gradient(self):
+        class NonLinear(self.Member):
+            def logit(self, X, ctx):
+                return torch.tanh(X[:, 0] * self.w) * X[:, 1]
+
+        members = [NonLinear(w) for w in (0.7, -1.3, 2.1)]
+        ens = self.m.EnsembleGNNDetector("e", members)
+        X1 = self.X.clone().requires_grad_(True)
+        X2 = self.X.clone().requires_grad_(True)
+        z1 = ens.logit(X1, None)
+        z2 = torch.stack([m.logit(X2, None) for m in members]).mean(0)
+        self.assertTrue(torch.equal(z1, z2))
+        g1, = torch.autograd.grad(z1.pow(2).sum(), X1)
+        g2, = torch.autograd.grad(z2.pow(2).sum(), X2)
+        self.assertTrue(torch.allclose(g1, g2))
+
     def test_args(self):
         args = self.m.parse_args(["--ensemble-checkpoints", "a.pt", "b.pt", "--families", "gnn"])
         self.assertEqual(len(args.ensemble_checkpoints), 2)
