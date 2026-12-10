@@ -10,6 +10,6 @@
 | status of runs | `tools/runs_status.sh` only | everything else |
 | fetch results | runs.md, `tools/summarize_run.py`; then LEDGER + card | code |
 | figures / tables | paper.md, results/*.json | logs |
-| paper writing | paper.md, project.md, conclusions.md, strategy.md, docs/PAPER_ROADMAP.md | infra, code |
+| paper writing | paper.md, paper-text.md, project.md, conclusions.md, strategy.md, docs/PAPER_ROADMAP.md | infra, code |
 | decision history | `rg` decisions.md; docs/PAPER_ROADMAP.md "Decision log" | |
 | tidy | all .mem files (wc -l first) | |

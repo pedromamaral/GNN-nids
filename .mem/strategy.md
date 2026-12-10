@@ -9,9 +9,9 @@ Computers & Security (main). Stretch: IEEE TIFS/TDSC. Conference route: ACSAC, R
 ## Novelty claim (D22 reframe)
 Evaluation-methodology paper on GNN-NIDS. Same chronological split, identity hidden, tabular host-context controls, multi-seed and threshold-free metrics show:
 (1) feature-derived k-NN graphs are redundant: no structural gain, and attack-induced rewiring has no effect (G1);
-(2) endpoint-GNN gains are host context, not topology. Tabular host context beats them and transfers to unseen botnet families, the GNN does not (G5);
+(2) endpoint-GNN gains are host context, not topology. Tabular host context beats them and transfers to unseen botnet families, the GNN does not (G5; it does transfer to unseen hosts, D35);
 (3) the first equal-budget A/B/C decomposition with a joint shaping+decoy attacker finds separate evaluation suffices: joint ≈ best single attack, subadditive on host context (G2, G3);
-(4) GNN shaping robustness varies ×30 across training seeds and no clean/val metric predicts it, so single-seed robustness claims are unreliable (G6).
+(4) GNN shaping robustness varies ×11 across training seeds (D31) and no clean/val metric we tested reliably predicts it, so single-seed robustness claims are unreliable (G6).
 
 ## Gaps
 - G1 k-NN redundancy has no mechanism or attack analysis (only #10 preprint claims redundancy).
@@ -19,7 +19,7 @@ Evaluation-methodology paper on GNN-NIDS. Same chronological split, identity hid
 - G3 No own-flow-shaping + injection attacker (GIANT = injection only).
 - G4 Construction-as-defence untested in NIDS (parked, A013).
 - G5 No chronological + same-split XGBoost comparison for endpoint GNNs.
-- G6 (2026-10-29) GNN-NIDS robustness papers report 1 training seed. Seed variance of adversarial robustness is unmeasured in NIDS. **Novelty threat:** underspecification (D'Amour et al., JMLR 2022) shows the general phenomenon. Our contribution is the NIDS/GNN instance + the contrast with tabular (CV .46 vs .10) + val-unpredictability. Must cite and position. Verify in the strategist revision.
+- G6 (2026-10-29) GNN-NIDS robustness papers report 1 training seed. Seed variance of adversarial robustness was thought unmeasured in NIDS; 2026-12-10: no longer safe, arXiv 2606.24219 (non-graph NIDS) reports multi-seed robustness → see paper-text.md. **Novelty threat:** underspecification (D'Amour et al., JMLR 2022) shows the general phenomenon. Our contribution is the NIDS/GNN instance + the contrast with tabular (CV .46 vs .10) + val-unpredictability. Must cite and position. Verify in the strategist revision.
 
 ## Closest work (threats to novelty)
 - #10 "From Flow Features to Communication Topology" (Preprints.org 2026): CICIoMT2024, window level, RF baseline; k-NN redundancy claim, no mechanism, no attacks.
