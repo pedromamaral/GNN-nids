@@ -20,4 +20,14 @@ contract:
 ## Status
 IMPLEMENTED 2026-12-02 (sha 1cdaab9): scripts/queue_E035.sh, config-only (MODE=smoke: L3 s42 + scores → results/E035/smoke, ends E035_SMOKE_DONE; full ends E035_DONE). L1 dirs have no _L tag, so trained L1 ckpts are listed in results/E035_ckpts_L1.txt. Untested (no torch locally). Next: deploy smoke on GPUserver2 after E030.
 ## Results
+(2026-12-10, .mem/results/E035.json; GPUserver2 results/E035_threshold_free.json; PR-AUC, seeds 42-46, block-bootstrap over windows)
+| model | per seed | mean (sd) | gap vs MLP host-ip cw | CI95 | positive |
+|---|---|---|---|---|---|
+| GNN ip L1 | .893/.878/.867/.862/.718 | .843 (.071) | −.086 (−.064 without s46) | [−.167, −.028] | 0/5 |
+| GNN ip L3 | .862/.836/.801/.827/.804 | .826 (.025) | −.104 | [−.202, −.033] | 0/5 |
+| MLP host-ip cw | .931/.921/.943/.961/.892 | .930 (.026) | | | |
+L2 reference .855 (E016). Vs XGB host-ip cw (.824): L1 +.019 [−.027, .088], L3 +.002 [−.048, .064] = no effect. F1@.5 edge over MLP cw n.s. (both CIs include 0).
+Card slip (pre-registration text left as is): ".953 MLP host-ip cw" is the unweighted MLP (E016); cw is .929 (E018). The rule names cw, so .930 is used.
+Per test scenario: L1 is ≥ the MLP in scenario 0 and clearly below in 1 and 2.
 ## Verdict
+P1 SUPPORTED: neither depth meets the falsifier (0/5 positive). Reviewer (12-10): keep. Wording: "On CTU-13, E-GraphSAGE ip does not beat a class-weighted host-ip MLP on PR-AUC at 1, 2 or 3 layers (5 seeds each; L1 gap magnitude uncertain because of s46)." Do NOT write: "no depth effect" (L3<L1 in 4/5, only s46 flips it; unresolved at n=5); "below tabular" (≈ XGB host-ip); "one-hop GNN = host context learned worse" (inputs differ: L1 has no own-flow skip and no counts).

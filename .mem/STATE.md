@@ -1,7 +1,8 @@
-# STATE — 2026-12-10 (E035 done, to analyse; E030 ensemble OOM)
+# STATE — 2026-12-10 (E035 analysed; E030 ensemble relaunched)
 Branch main, sha 1cdaab9 + .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S).
 
 ## Just done (12-10)
+- analyze E035 (reviewer-checked): P1 SUPPORTED, GNN ip does not beat MLP host-ip cw at L=1/3 (PR-AUC .843/.826 vs .930); K14 extended. Pedro OK'd fix + 1 relaunch of the E030 ensemble.
 - analyze E034 (reviewer-checked): P1 SUPPORTED, k-NN graph does not help at L=2-3 (knn−none −.010..−.034, 20/20); K04 extended.
 - fix tools/summarize_run.py (depths were averaged together); D34 (Pedro's decisions).
 
@@ -24,10 +25,10 @@ Branch main, sha 1cdaab9 + .mem edits · Phase: paper (figures next). Publishabi
 - 12-01 E029 → SUPPORTED, D28 (C4 per detector). 11-15 E026 → K19, K15/K16/K18 scoped; E028 → K17, D26; D27 (C3 kept, XGB limitation).
 
 ## Active runs
-None (both GPUs free of our jobs). E035 FULL done 12-10 16:36 (fetched, .mem/results/E035.json, not analysed). E030 ensemble FAILED in smoke: CUDA OOM (5 E-ResGAT members backpropagated together, 08 EnsembleGNNDetector.logit).
+GPUserver2: E030 ensemble transfer relaunched 12-10 ~16:52 with the memory fix (ee8be69; 20 unit tests pass): scripts/queue_E030_ens.sh, logs/queue_E030_ens.log, ends E030_ENS_DONE (smoke first: E030_ENS_SMOKE_FAILED if still OOM → stop, no more relaunches). GPUserver1 idle.
 
 ## Open for Pedro
-- E030 ensemble OOM = stop_when '2 relaunches failed' (07 label bug, this): OK a fix + 1 more relaunch? Proposed: checkpoint each member's forward pass in EnsembleGNNDetector (same attack, less memory, slower).
+- Accept/correct verdict E035 P1 → then append eval-cases.md line.
 - After the E030 ensemble question is settled on GPUserver2 (not before): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
 - FYI: agent hand-edited generated .mem/results/E030.json on 12-09 (removed 2 junk run entries, set status), against the harness rule; no metric values changed.
 - GPUserver1 disk (8.3 GB free 12-02). Other users' data: /home/gmartins 7.4 G + vsc-maddpgroutinggnn-* images + stopped container exciting_lumiere (6.8 G); /home/mchen unknown (needs sudo du); /home/goncalo 11 G — confirm owner. Own candidates: ~/.MathWorks/ServiceHost (4.5 G), ~/netslice-drl/results (2.8 G, if backed up), old gnn logs (≤478 M), results/E019_tab_*/E019_gnn_* (~470 M). E023 ckpts NEEDED (E033).
@@ -37,4 +38,4 @@ None (both GPUs free of our jobs). E035 FULL done 12-10 16:36 (fetched, .mem/res
 - Undiagnosed: ToN benign tail (K18); K16 novelty vs D'Amour et al.
 
 ## EXACT next step
-`research-think analyze E035` (check the MLP host-ip reference: .953 in K14/card vs .930 in 07). Then, if Pedro OKs it, fix + relaunch scripts/queue_E030_ens.sh. Then `research-do figures` (0/11).
+E030_ENS_DONE → fetch + finish E030 P2 (Δ_A per seed = max(white-box, gnn_s<seed> transfer), all 15 seeds incl. s49/s56, D34). Then `research-do figures` (0/11).
