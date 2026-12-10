@@ -86,14 +86,20 @@ def numeric_leaves(obj, prefix="", out=None, limit=40):
 def table_metrics(path, keys, values):
     groups = {}
     with path.open() as fh:
-        for row in csv.DictReader(fh):
-            key = "/".join(SHORT.get(row.get(k, ""), row.get(k, "")) or "-" for k in keys)
-            for v in values:
-                try:
-                    x = float(row[v])
-                except (KeyError, TypeError, ValueError):
-                    continue
-                groups.setdefault(f"{key}/{v}", []).append(x)
+        rows = list(csv.DictReader(fh))
+    # Depth sweeps (E034): rows differ only in the checkpoint's _L<n> tag, so keep depths apart when a file mixes them.
+    depths = [m.group(1) if (m := re.search(r"_L(\d+)_seed_", row.get("checkpoint") or "")) else "1" for row in rows]
+    if len(set(depths)) > 1:
+        for row, depth in zip(rows, depths):
+            row["model"] = f"{row.get('model', '')}_L{depth}"
+    for row in rows:
+        key = "/".join(SHORT.get(row.get(k, ""), row.get(k, "")) or "-" for k in keys)
+        for v in values:
+            try:
+                x = float(row[v])
+            except (KeyError, TypeError, ValueError):
+                continue
+            groups.setdefault(f"{key}/{v}", []).append(x)
     return {k: {"final": sum(v) / len(v), "n": len(v)} for k, v in list(groups.items())[:20000]}
 
 
