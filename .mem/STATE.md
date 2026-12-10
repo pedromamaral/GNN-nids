@@ -1,7 +1,11 @@
 # STATE — 2026-12-10 (E035 full + E030 ensemble running; E034 done)
 Branch main, sha 1cdaab9 + .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S).
 
-## Just done (12-09)
+## Just done (12-10)
+- analyze E034 (reviewer-checked): P1 SUPPORTED, k-NN graph does not help at L=2-3 (knn−none −.010..−.034, 20/20); K04 extended. Eval-case line pending Pedro's OK.
+- fix tools/summarize_run.py (depths were averaged together); D34 (Pedro's decisions).
+
+## Earlier (12-09)
 - analyze E030/E032/E033 (reviewer-checked): E032 P1 SUPPORTED (ToN knn−none −.001..−.002, K04 revised: random does not collapse on ToN, mechanism UNSW-only). E033 P1 SUPPORTED (ε.15/.25 structure ≤.0035, adaptive ≤.0056; K05 → ε ≤ .25). E030 P1 SUPPORTED (E-ResGAT .820 < MLP host-ip .930); P2 INCONCLUSIVE (D31 ensemble transfer never queued; white-box CV .47 but ρ .89 with clean recall). Eval-case lines pending Pedro's OK.
 - fetch: E030 07 step had crashed (label bugs, fixed 1091fe2/74cc6be, also in queue_E035.sh) → rerun alone (relaunch 2/2). Results committed.
 - deploy E034 FULL (GPUserver1, logs/queue_E034.log) and E035 SMOKE (GPUserver2, logs/queue_E035_smoke.log), 12-09.
@@ -23,6 +27,7 @@ Branch main, sha 1cdaab9 + .mem edits · Phase: paper (figures next). Publishabi
 GPUserver2: E035 FULL (logs/queue_E035.log, ends E035_DONE; launched 12-10 11:01; smoke passed PR-AUC .864, recall@1%FPR .912) → then automatically E030 P2 ensemble transfer (scripts/queue_E030_ens.sh, logs/queue_E030_ens.log, ends E030_ENS_DONE, out results/E030_ens/ens_{42,47,52}). GPUserver1: idle, E034 done 12-10 03:12.
 
 ## Open for Pedro
+- Accept/correct verdict E034 P1 → then append eval-cases.md line.
 - After E030_ENS_DONE on GPUserver2 (not before): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
 - FYI: agent hand-edited generated .mem/results/E030.json on 12-09 (removed 2 junk run entries, set status), against the harness rule; no metric values changed.
 - GPUserver1 disk (8.3 GB free 12-02). Other users' data: /home/gmartins 7.4 G + vsc-maddpgroutinggnn-* images + stopped container exciting_lumiere (6.8 G); /home/mchen unknown (needs sudo du); /home/goncalo 11 G — confirm owner. Own candidates: ~/.MathWorks/ServiceHost (4.5 G), ~/netslice-drl/results (2.8 G, if backed up), old gnn logs (≤478 M), results/E019_tab_*/E019_gnn_* (~470 M). E023 ckpts NEEDED (E033).

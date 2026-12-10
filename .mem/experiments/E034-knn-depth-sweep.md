@@ -20,4 +20,13 @@ contract:
 ## Status
 IMPLEMENTED 2026-12-02 (sha 1cdaab9): scripts/queue_E034.sh, config-only (MODE=smoke: GCN L3 s42 + 06 → results/graph_ablation/E034_smoke, ends E034_SMOKE_DONE; full reuses smoke ckpt, ends E034_DONE). Untested (no torch locally). Smoke queued 12-02 at the end of chain logs/queue_chain_E032_E034.sh on GPUserver1 (log logs/queue_E034_smoke.log). Next: check smoke F1(knn) ≥ .90, then MODE=full.
 ## Results
+(2026-12-10, .mem/results/E034.json; GPUserver1 results/graph_ablation/E034/20261210_031219; test-time ablation, not retrained without edges; F1 means over seeds 42-46)
+| model | L | knn | none | random | knn−none (range) |
+|---|---|---|---|---|---|
+| GCN | 2 | .9709 | .9949 | .167 | −.0239..−.0243 |
+| GCN | 3 | .9614 | .9952 | .028 | −.0333..−.0347 |
+| GAT | 2 | .9845 | .9952 | .437 | −.0099..−.0114 |
+| GAT | 3 | .9691 | .9949 | .187 | −.0152..−.0342 (bimodal knn: .961-.963 ×3, .980 ×2) |
+Secondary: F1(knn) falls with L, F1(none) stays ~.995. knn→none changes .20-.60% of predictions, .6-4.5% of malicious (model×depth means). Random-neighbour F1 not monotone in L for GAT (.137/.437/.187).
 ## Verdict
+P1 SUPPORTED: 0/20 cells exceed the bound; knn−none negative in 20/20. Reviewer (12-10): keep. Wording: "On UNSW (k=5, GCN/GAT, 5 seeds), test-time k-NN edges do not help at L=2-3 and lower F1 in 20/20 cells (−.010 to −.034); with K04, not a one-hop artefact. Harm grows with depth, consistent with, but not a test of, oversmoothing." Do not write "mild". Untested: retraining without edges at L2/L3.
