@@ -2,7 +2,7 @@
 Branch main, sha 1cdaab9 + .mem edits · Phase: paper (figures next). Publishability: closers done → write (C&S).
 
 ## Just done (12-10)
-- figures: F1-F5 scripts + PDFs in paper/figs (metadata-free, per Pedro; no co-author trailer on the figure commit). Tables T1-T6 not started.
+- figures: F1-F5 scripts + PDFs in paper/figs (metadata-free, per Pedro; no co-author trailer on the figure commit). Tables T1-T6 also done (paper/figs/out/t*.tex). Found: CTU-13 has 36 features, not 44 (the paper must say so); Part 3 attack runs use UNWEIGHTED tabular models while F3 uses class-weighted ones (stated in captions).
 - analyze E035 (reviewer-checked): P1 SUPPORTED, GNN ip does not beat MLP host-ip cw at L=1/3 (PR-AUC .843/.826 vs .930); K14 extended. Pedro OK'd fix + 1 relaunch of the E030 ensemble.
 - analyze E034 (reviewer-checked): P1 SUPPORTED, k-NN graph does not help at L=2-3 (knn−none −.010..−.034, 20/20); K04 extended.
 - fix tools/summarize_run.py (depths were averaged together); D34 (Pedro's decisions).
@@ -38,4 +38,4 @@ GPUserver2: E030 ensemble transfer relaunched 12-10 ~16:52 with the memory fix (
 - Undiagnosed: ToN benign tail (K18); K16 novelty vs D'Amour et al.
 
 ## EXACT next step
-E030_ENS_DONE → fetch + finish E030 P2 (Δ_A per seed = max(white-box, gnn_s<seed> transfer), all 15 seeds incl. s49/s56, D34). Figures F1-F5 done; next tables T1-T6. Add E-ResGAT to F5 only after E030 P2.
+E030_ENS_DONE → fetch + finish E030 P2 (Δ_A per seed = max(white-box, gnn_s<seed> transfer), all 15 seeds incl. s49/s56, D34). Figures F1-F5 and tables T1-T6 done. Add E-ResGAT to F5 only after E030 P2.

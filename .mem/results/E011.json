@@ -173,6 +173,80 @@
    "host": "CoSHARE2",
    "spec": "GPUserver2:results/runs/20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42",
    "label": "ctu-gnn-ip"
+  },
+  {
+   "dir": "results/protocol_stats/ctu13.json",
+   "started": null,
+   "status": "finished",
+   "kind": "generic",
+   "config": {},
+   "metrics": {
+    "features": {
+     "final": 36
+    },
+    "default/train/flows": {
+     "final": 14221530
+    },
+    "default/train/malicious": {
+     "final": 103025
+    },
+    "default/train/share": {
+     "final": 0.0072442979060621466
+    },
+    "default/validation/flows": {
+     "final": 432722
+    },
+    "default/validation/malicious": {
+     "final": 10332
+    },
+    "default/validation/share": {
+     "final": 0.02387676152356478
+    },
+    "default/test/flows": {
+     "final": 5322448
+    },
+    "default/test/malicious": {
+     "final": 331342
+    },
+    "default/test/share": {
+     "final": 0.06225368477061683
+    },
+    "unseen/train/flows": {
+     "final": 15916752
+    },
+    "unseen/train/malicious": {
+     "final": 423547
+    },
+    "unseen/train/share": {
+     "final": 0.02661014005872555
+    },
+    "unseen/validation/flows": {
+     "final": 107251
+    },
+    "unseen/validation/malicious": {
+     "final": 8164
+    },
+    "unseen/validation/share": {
+     "final": 0.07612050237293824
+    },
+    "unseen/test/flows": {
+     "final": 3952697
+    },
+    "unseen/test/malicious": {
+     "final": 12988
+    },
+    "unseen/test/share": {
+     "final": 0.003285857732075087
+    }
+   },
+   "artifacts": [
+    "ctu13.json"
+   ],
+   "log_tail": null,
+   "sha": null,
+   "host": "CoSHARE2",
+   "spec": "GPUserver2:results/protocol_stats/ctu13.json",
+   "label": "stats_ctu13"
   }
  ],
  "sha": "542b225",
@@ -180,7 +254,7 @@
  "started": "2026-10-13 12:41:22",
  "status": "finished",
  "config": {
-  "runs": 3
+  "runs": 4
  },
  "metrics": {
   "ctu-plain/mlp/test_f1": {
@@ -245,11 +319,69 @@
   },
   "ctu-gnn-ip/epochs_run": {
    "final": 16
+  },
+  "stats_ctu13/features": {
+   "final": 36
+  },
+  "stats_ctu13/default/train/flows": {
+   "final": 14221530
+  },
+  "stats_ctu13/default/train/malicious": {
+   "final": 103025
+  },
+  "stats_ctu13/default/train/share": {
+   "final": 0.0072442979060621466
+  },
+  "stats_ctu13/default/validation/flows": {
+   "final": 432722
+  },
+  "stats_ctu13/default/validation/malicious": {
+   "final": 10332
+  },
+  "stats_ctu13/default/validation/share": {
+   "final": 0.02387676152356478
+  },
+  "stats_ctu13/default/test/flows": {
+   "final": 5322448
+  },
+  "stats_ctu13/default/test/malicious": {
+   "final": 331342
+  },
+  "stats_ctu13/default/test/share": {
+   "final": 0.06225368477061683
+  },
+  "stats_ctu13/unseen/train/flows": {
+   "final": 15916752
+  },
+  "stats_ctu13/unseen/train/malicious": {
+   "final": 423547
+  },
+  "stats_ctu13/unseen/train/share": {
+   "final": 0.02661014005872555
+  },
+  "stats_ctu13/unseen/validation/flows": {
+   "final": 107251
+  },
+  "stats_ctu13/unseen/validation/malicious": {
+   "final": 8164
+  },
+  "stats_ctu13/unseen/validation/share": {
+   "final": 0.07612050237293824
+  },
+  "stats_ctu13/unseen/test/flows": {
+   "final": 3952697
+  },
+  "stats_ctu13/unseen/test/malicious": {
+   "final": 12988
+  },
+  "stats_ctu13/unseen/test/share": {
+   "final": 0.003285857732075087
   }
  },
  "artifacts": [
   "CoSHARE2:results/tabular/20261013_124122_ctu13",
   "CoSHARE2:results/tabular/20261013_130000_ctu13_window-w10000",
-  "CoSHARE2:results/runs/20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42"
+  "CoSHARE2:results/runs/20261013_132610_ctu13_egraphsage_endpoint_ip_w10000_L2_seed_42",
+  "CoSHARE2:results/protocol_stats/ctu13.json"
  ]
 }

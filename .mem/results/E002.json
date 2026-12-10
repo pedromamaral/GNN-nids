@@ -118,6 +118,370 @@
    "host": "CoShareStation1",
    "spec": "GPUserver1:results/tabular/20261007_180433_nf-ton-iot-v3",
    "label": "ton"
+  },
+  {
+   "dir": "results/protocol_stats/unsw.json",
+   "started": null,
+   "status": "finished",
+   "kind": "generic",
+   "config": {},
+   "metrics": {
+    "features": {
+     "final": 44
+    },
+    "columns": {
+     "final": 55
+    },
+    "train/flows": {
+     "final": 1419254
+    },
+    "train/malicious": {
+     "final": 42459
+    },
+    "train/share": {
+     "final": 0.029916420880265266
+    },
+    "validation/flows": {
+     "final": 473085
+    },
+    "validation/malicious": {
+     "final": 43842
+    },
+    "validation/share": {
+     "final": 0.09267256412695393
+    },
+    "test/flows": {
+     "final": 473085
+    },
+    "test/malicious": {
+     "final": 41392
+    },
+    "test/share": {
+     "final": 0.08749379075641799
+    },
+    "min_ttl/0/flows": {
+     "final": 27147
+    },
+    "min_ttl/0/malicious": {
+     "final": 196
+    },
+    "min_ttl/1/flows": {
+     "final": 1276
+    },
+    "min_ttl/1/malicious": {
+     "final": 0
+    },
+    "min_ttl/29/flows": {
+     "final": 3606
+    },
+    "min_ttl/29/malicious": {
+     "final": 0
+    },
+    "min_ttl/31/flows": {
+     "final": 2205019
+    },
+    "min_ttl/31/malicious": {
+     "final": 0
+    },
+    "min_ttl/62/flows": {
+     "final": 31694
+    },
+    "min_ttl/62/malicious": {
+     "final": 31694
+    },
+    "min_ttl/254/flows": {
+     "final": 95806
+    },
+    "min_ttl/254/malicious": {
+     "final": 95800
+    }
+   },
+   "artifacts": [
+    "unsw.json"
+   ],
+   "log_tail": null,
+   "sha": null,
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/protocol_stats/unsw.json",
+   "label": "stats_unsw"
+  },
+  {
+   "dir": "results/protocol_stats/ton.json",
+   "started": null,
+   "status": "finished",
+   "kind": "generic",
+   "config": {},
+   "metrics": {
+    "features": {
+     "final": 44
+    },
+    "columns": {
+     "final": 55
+    },
+    "train/flows": {
+     "final": 16512156
+    },
+    "train/malicious": {
+     "final": 4412924
+    },
+    "train/share": {
+     "final": 0.2672530467856529
+    },
+    "validation/flows": {
+     "final": 5504052
+    },
+    "validation/malicious": {
+     "final": 3298638
+    },
+    "validation/share": {
+     "final": 0.5993108349993786
+    },
+    "test/flows": {
+     "final": 5504052
+    },
+    "test/malicious": {
+     "final": 3016484
+    },
+    "test/share": {
+     "final": 0.5480478745476969
+    },
+    "min_ttl/0/flows": {
+     "final": 18492406
+    },
+    "min_ttl/0/malicious": {
+     "final": 3112795
+    },
+    "min_ttl/1/flows": {
+     "final": 54441
+    },
+    "min_ttl/1/malicious": {
+     "final": 14
+    },
+    "min_ttl/4/flows": {
+     "final": 14670
+    },
+    "min_ttl/4/malicious": {
+     "final": 0
+    },
+    "min_ttl/14/flows": {
+     "final": 8724
+    },
+    "min_ttl/14/malicious": {
+     "final": 8724
+    },
+    "min_ttl/37/flows": {
+     "final": 16825
+    },
+    "min_ttl/37/malicious": {
+     "final": 0
+    },
+    "min_ttl/38/flows": {
+     "final": 14571
+    },
+    "min_ttl/38/malicious": {
+     "final": 0
+    },
+    "min_ttl/39/flows": {
+     "final": 12787
+    },
+    "min_ttl/39/malicious": {
+     "final": 0
+    },
+    "min_ttl/40/flows": {
+     "final": 11257
+    },
+    "min_ttl/40/malicious": {
+     "final": 0
+    },
+    "min_ttl/41/flows": {
+     "final": 9916
+    },
+    "min_ttl/41/malicious": {
+     "final": 0
+    },
+    "min_ttl/42/flows": {
+     "final": 8788
+    },
+    "min_ttl/42/malicious": {
+     "final": 1
+    },
+    "min_ttl/43/flows": {
+     "final": 7908
+    },
+    "min_ttl/43/malicious": {
+     "final": 0
+    },
+    "min_ttl/44/flows": {
+     "final": 7384
+    },
+    "min_ttl/44/malicious": {
+     "final": 1
+    },
+    "min_ttl/45/flows": {
+     "final": 6549
+    },
+    "min_ttl/45/malicious": {
+     "final": 0
+    },
+    "min_ttl/46/flows": {
+     "final": 6187
+    },
+    "min_ttl/46/malicious": {
+     "final": 0
+    },
+    "min_ttl/47/flows": {
+     "final": 9731
+    },
+    "min_ttl/47/malicious": {
+     "final": 1
+    },
+    "min_ttl/48/flows": {
+     "final": 5190
+    },
+    "min_ttl/48/malicious": {
+     "final": 0
+    },
+    "min_ttl/49/flows": {
+     "final": 4675
+    },
+    "min_ttl/49/malicious": {
+     "final": 1
+    },
+    "min_ttl/50/flows": {
+     "final": 4379
+    },
+    "min_ttl/50/malicious": {
+     "final": 2
+    },
+    "min_ttl/51/flows": {
+     "final": 4138
+    },
+    "min_ttl/51/malicious": {
+     "final": 0
+    },
+    "min_ttl/52/flows": {
+     "final": 3796
+    },
+    "min_ttl/52/malicious": {
+     "final": 0
+    },
+    "min_ttl/53/flows": {
+     "final": 3540
+    },
+    "min_ttl/53/malicious": {
+     "final": 0
+    },
+    "min_ttl/54/flows": {
+     "final": 3365
+    },
+    "min_ttl/54/malicious": {
+     "final": 0
+    },
+    "min_ttl/55/flows": {
+     "final": 3037
+    },
+    "min_ttl/55/malicious": {
+     "final": 1
+    },
+    "min_ttl/56/flows": {
+     "final": 2797
+    },
+    "min_ttl/56/malicious": {
+     "final": 0
+    },
+    "min_ttl/57/flows": {
+     "final": 2809
+    },
+    "min_ttl/57/malicious": {
+     "final": 2
+    },
+    "min_ttl/58/flows": {
+     "final": 2636
+    },
+    "min_ttl/58/malicious": {
+     "final": 0
+    },
+    "min_ttl/59/flows": {
+     "final": 2429
+    },
+    "min_ttl/59/malicious": {
+     "final": 1
+    },
+    "min_ttl/63/flows": {
+     "final": 10649
+    },
+    "min_ttl/63/malicious": {
+     "final": 0
+    },
+    "min_ttl/64/flows": {
+     "final": 8252310
+    },
+    "min_ttl/64/malicious": {
+     "final": 7308945
+    },
+    "min_ttl/71/flows": {
+     "final": 51946
+    },
+    "min_ttl/71/malicious": {
+     "final": 51941
+    },
+    "min_ttl/114/flows": {
+     "final": 2343
+    },
+    "min_ttl/114/malicious": {
+     "final": 2313
+    },
+    "min_ttl/128/flows": {
+     "final": 365773
+    },
+    "min_ttl/128/malicious": {
+     "final": 190927
+    },
+    "min_ttl/185/flows": {
+     "final": 1577
+    },
+    "min_ttl/185/malicious": {
+     "final": 1577
+    },
+    "min_ttl/234/flows": {
+     "final": 50642
+    },
+    "min_ttl/234/malicious": {
+     "final": 50640
+    },
+    "min_ttl/235/flows": {
+     "final": 18821
+    },
+    "min_ttl/235/malicious": {
+     "final": 0
+    },
+    "min_ttl/237/flows": {
+     "final": 32302
+    },
+    "min_ttl/237/malicious": {
+     "final": 0
+    },
+    "min_ttl/251/flows": {
+     "final": 1507
+    },
+    "min_ttl/251/malicious": {
+     "final": 0
+    },
+    "min_ttl/255/flows": {
+     "final": 4912
+    },
+    "min_ttl/255/malicious": {
+     "final": 4
+    }
+   },
+   "artifacts": [
+    "ton.json"
+   ],
+   "log_tail": null,
+   "sha": null,
+   "host": "CoShareStation1",
+   "spec": "GPUserver1:results/protocol_stats/ton.json",
+   "label": "stats_ton"
   }
  ],
  "sha": "91883fd",
@@ -125,7 +489,7 @@
  "started": "2026-10-07 17:57:01",
  "status": "finished",
  "config": {
-  "runs": 2
+  "runs": 4
  },
  "metrics": {
   "unsw/mlp/test_f1": {
@@ -167,10 +531,342 @@
    "final": 0.9369599070785395,
    "std": 0.018597933604153773,
    "n": 5
+  },
+  "stats_unsw/features": {
+   "final": 44
+  },
+  "stats_unsw/columns": {
+   "final": 55
+  },
+  "stats_unsw/train/flows": {
+   "final": 1419254
+  },
+  "stats_unsw/train/malicious": {
+   "final": 42459
+  },
+  "stats_unsw/train/share": {
+   "final": 0.029916420880265266
+  },
+  "stats_unsw/validation/flows": {
+   "final": 473085
+  },
+  "stats_unsw/validation/malicious": {
+   "final": 43842
+  },
+  "stats_unsw/validation/share": {
+   "final": 0.09267256412695393
+  },
+  "stats_unsw/test/flows": {
+   "final": 473085
+  },
+  "stats_unsw/test/malicious": {
+   "final": 41392
+  },
+  "stats_unsw/test/share": {
+   "final": 0.08749379075641799
+  },
+  "stats_unsw/min_ttl/0/flows": {
+   "final": 27147
+  },
+  "stats_unsw/min_ttl/0/malicious": {
+   "final": 196
+  },
+  "stats_unsw/min_ttl/1/flows": {
+   "final": 1276
+  },
+  "stats_unsw/min_ttl/1/malicious": {
+   "final": 0
+  },
+  "stats_unsw/min_ttl/29/flows": {
+   "final": 3606
+  },
+  "stats_unsw/min_ttl/29/malicious": {
+   "final": 0
+  },
+  "stats_unsw/min_ttl/31/flows": {
+   "final": 2205019
+  },
+  "stats_unsw/min_ttl/31/malicious": {
+   "final": 0
+  },
+  "stats_unsw/min_ttl/62/flows": {
+   "final": 31694
+  },
+  "stats_unsw/min_ttl/62/malicious": {
+   "final": 31694
+  },
+  "stats_unsw/min_ttl/254/flows": {
+   "final": 95806
+  },
+  "stats_unsw/min_ttl/254/malicious": {
+   "final": 95800
+  },
+  "stats_ton/features": {
+   "final": 44
+  },
+  "stats_ton/columns": {
+   "final": 55
+  },
+  "stats_ton/train/flows": {
+   "final": 16512156
+  },
+  "stats_ton/train/malicious": {
+   "final": 4412924
+  },
+  "stats_ton/train/share": {
+   "final": 0.2672530467856529
+  },
+  "stats_ton/validation/flows": {
+   "final": 5504052
+  },
+  "stats_ton/validation/malicious": {
+   "final": 3298638
+  },
+  "stats_ton/validation/share": {
+   "final": 0.5993108349993786
+  },
+  "stats_ton/test/flows": {
+   "final": 5504052
+  },
+  "stats_ton/test/malicious": {
+   "final": 3016484
+  },
+  "stats_ton/test/share": {
+   "final": 0.5480478745476969
+  },
+  "stats_ton/min_ttl/0/flows": {
+   "final": 18492406
+  },
+  "stats_ton/min_ttl/0/malicious": {
+   "final": 3112795
+  },
+  "stats_ton/min_ttl/1/flows": {
+   "final": 54441
+  },
+  "stats_ton/min_ttl/1/malicious": {
+   "final": 14
+  },
+  "stats_ton/min_ttl/4/flows": {
+   "final": 14670
+  },
+  "stats_ton/min_ttl/4/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/14/flows": {
+   "final": 8724
+  },
+  "stats_ton/min_ttl/14/malicious": {
+   "final": 8724
+  },
+  "stats_ton/min_ttl/37/flows": {
+   "final": 16825
+  },
+  "stats_ton/min_ttl/37/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/38/flows": {
+   "final": 14571
+  },
+  "stats_ton/min_ttl/38/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/39/flows": {
+   "final": 12787
+  },
+  "stats_ton/min_ttl/39/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/40/flows": {
+   "final": 11257
+  },
+  "stats_ton/min_ttl/40/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/41/flows": {
+   "final": 9916
+  },
+  "stats_ton/min_ttl/41/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/42/flows": {
+   "final": 8788
+  },
+  "stats_ton/min_ttl/42/malicious": {
+   "final": 1
+  },
+  "stats_ton/min_ttl/43/flows": {
+   "final": 7908
+  },
+  "stats_ton/min_ttl/43/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/44/flows": {
+   "final": 7384
+  },
+  "stats_ton/min_ttl/44/malicious": {
+   "final": 1
+  },
+  "stats_ton/min_ttl/45/flows": {
+   "final": 6549
+  },
+  "stats_ton/min_ttl/45/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/46/flows": {
+   "final": 6187
+  },
+  "stats_ton/min_ttl/46/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/47/flows": {
+   "final": 9731
+  },
+  "stats_ton/min_ttl/47/malicious": {
+   "final": 1
+  },
+  "stats_ton/min_ttl/48/flows": {
+   "final": 5190
+  },
+  "stats_ton/min_ttl/48/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/49/flows": {
+   "final": 4675
+  },
+  "stats_ton/min_ttl/49/malicious": {
+   "final": 1
+  },
+  "stats_ton/min_ttl/50/flows": {
+   "final": 4379
+  },
+  "stats_ton/min_ttl/50/malicious": {
+   "final": 2
+  },
+  "stats_ton/min_ttl/51/flows": {
+   "final": 4138
+  },
+  "stats_ton/min_ttl/51/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/52/flows": {
+   "final": 3796
+  },
+  "stats_ton/min_ttl/52/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/53/flows": {
+   "final": 3540
+  },
+  "stats_ton/min_ttl/53/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/54/flows": {
+   "final": 3365
+  },
+  "stats_ton/min_ttl/54/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/55/flows": {
+   "final": 3037
+  },
+  "stats_ton/min_ttl/55/malicious": {
+   "final": 1
+  },
+  "stats_ton/min_ttl/56/flows": {
+   "final": 2797
+  },
+  "stats_ton/min_ttl/56/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/57/flows": {
+   "final": 2809
+  },
+  "stats_ton/min_ttl/57/malicious": {
+   "final": 2
+  },
+  "stats_ton/min_ttl/58/flows": {
+   "final": 2636
+  },
+  "stats_ton/min_ttl/58/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/59/flows": {
+   "final": 2429
+  },
+  "stats_ton/min_ttl/59/malicious": {
+   "final": 1
+  },
+  "stats_ton/min_ttl/63/flows": {
+   "final": 10649
+  },
+  "stats_ton/min_ttl/63/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/64/flows": {
+   "final": 8252310
+  },
+  "stats_ton/min_ttl/64/malicious": {
+   "final": 7308945
+  },
+  "stats_ton/min_ttl/71/flows": {
+   "final": 51946
+  },
+  "stats_ton/min_ttl/71/malicious": {
+   "final": 51941
+  },
+  "stats_ton/min_ttl/114/flows": {
+   "final": 2343
+  },
+  "stats_ton/min_ttl/114/malicious": {
+   "final": 2313
+  },
+  "stats_ton/min_ttl/128/flows": {
+   "final": 365773
+  },
+  "stats_ton/min_ttl/128/malicious": {
+   "final": 190927
+  },
+  "stats_ton/min_ttl/185/flows": {
+   "final": 1577
+  },
+  "stats_ton/min_ttl/185/malicious": {
+   "final": 1577
+  },
+  "stats_ton/min_ttl/234/flows": {
+   "final": 50642
+  },
+  "stats_ton/min_ttl/234/malicious": {
+   "final": 50640
+  },
+  "stats_ton/min_ttl/235/flows": {
+   "final": 18821
+  },
+  "stats_ton/min_ttl/235/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/237/flows": {
+   "final": 32302
+  },
+  "stats_ton/min_ttl/237/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/251/flows": {
+   "final": 1507
+  },
+  "stats_ton/min_ttl/251/malicious": {
+   "final": 0
+  },
+  "stats_ton/min_ttl/255/flows": {
+   "final": 4912
+  },
+  "stats_ton/min_ttl/255/malicious": {
+   "final": 4
   }
  },
  "artifacts": [
   "CoShareStation1:results/tabular/20261007_175701_nf-unsw-nb15-v3",
-  "CoShareStation1:results/tabular/20261007_180433_nf-ton-iot-v3"
+  "CoShareStation1:results/tabular/20261007_180433_nf-ton-iot-v3",
+  "CoShareStation1:results/protocol_stats/unsw.json",
+  "CoShareStation1:results/protocol_stats/ton.json"
  ]
 }
