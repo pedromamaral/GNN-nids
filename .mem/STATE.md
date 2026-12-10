@@ -28,7 +28,6 @@ Branch main, sha 1cdaab9 + .mem edits · Phase: paper (figures next). Publishabi
 GPUserver2: E030 ensemble transfer relaunched 12-10 ~16:52 with the memory fix (ee8be69; 20 unit tests pass): scripts/queue_E030_ens.sh, logs/queue_E030_ens.log, ends E030_ENS_DONE (smoke first: E030_ENS_SMOKE_FAILED if still OOM → stop, no more relaunches). GPUserver1 idle.
 
 ## Open for Pedro
-- Accept/correct verdict E035 P1 → then append eval-cases.md line.
 - After the E030 ensemble question is settled on GPUserver2 (not before): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
 - FYI: agent hand-edited generated .mem/results/E030.json on 12-09 (removed 2 junk run entries, set status), against the harness rule; no metric values changed.
 - GPUserver1 disk (8.3 GB free 12-02). Other users' data: /home/gmartins 7.4 G + vsc-maddpgroutinggnn-* images + stopped container exciting_lumiere (6.8 G); /home/mchen unknown (needs sudo du); /home/goncalo 11 G — confirm owner. Own candidates: ~/.MathWorks/ServiceHost (4.5 G), ~/netslice-drl/results (2.8 G, if backed up), old gnn logs (≤478 M), results/E019_tab_*/E019_gnn_* (~470 M). E023 ckpts NEEDED (E033).

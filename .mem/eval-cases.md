@@ -13,3 +13,4 @@ E030 P2 | agent: INCONCLUSIVE | pedro: INCONCLUSIVE | corrected: no | must notic
 E032 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: random graph does not collapse F1 on ToN, so K04's near-copy mechanism is UNSW-only (reviewer) | 2026-12-10
 E033 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: 05b "no-go" means the structure-matters test failed, i.e. it supports P1 | 2026-12-10
 E034 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: bound is one-sided (tests 'graph does not help'), so do not write 'mild' or claim oversmoothing as the cause | 2026-12-10
+E035 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: reference is the class-weighted MLP (.930), not the unweighted .953; 'no depth effect' and 'one-hop GNN = host context learned worse' are not supported (reviewer) | 2026-12-10
