@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering\small
+\caption{Transfer of host context on CTU-13: differences in PR-AUC, mean over five training seeds. Tabular models are class-weighted. Left: test families absent from training, with block-bootstrap confidence intervals. Right: the nine bot hosts of the default test split that are never infected in training; their families are seen. The two columns use different splits, so their magnitudes are not comparable, and no split is both family- and host-disjoint.}
+\label{tab:transfer}
+\begin{tabular}{lrrcrrc}
+\toprule
+ & \multicolumn{3}{c}{Unseen botnet families} & \multicolumn{3}{c}{Unseen infected hosts} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+PR-AUC difference & Gap & 95\% CI & Seeds $>0$ & Gap & Seed range & Seeds $>0$ \\
+\midrule
+MLP: host context $-$ none & $+$0.367 & [$+$0.199, $+$0.443] & 5/5 & $+$0.199 & [$+$0.156, $+$0.240] & 5/5 \\
+XGBoost: host context $-$ none & $+$0.552 & [$+$0.387, $+$0.638] & 5/5 & $+$0.017 & [$-$0.041, $+$0.050] & 4/5 \\
+E-GraphSAGE: IP graph $-$ isolated & $+$0.048 & [$-$0.013, $+$0.069] & 5/5 & $+$0.278 & [$+$0.228, $+$0.378] & 5/5 \\
+\addlinespace
+E-GraphSAGE $-$ XGBoost & $+$0.011 & [$-$0.060, $+$0.029] & 4/5 & $+$0.064 & [$+$0.049, $+$0.082] & 5/5 \\
+E-GraphSAGE $-$ MLP + host & $-$0.372 & [$-$0.466, $-$0.244] & 0/5 & $-$0.060 & [$-$0.103, $-$0.029] & 0/5 \\
+E-GraphSAGE $-$ XGBoost + host & $-$0.541 & [$-$0.648, $-$0.398] & 0/5 & $+$0.048 & [$+$0.009, $+$0.105] & 5/5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

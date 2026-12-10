@@ -1,0 +1,37 @@
+\begin{table*}[t]
+\centering\small
+\caption{Clean test performance, mean over five training seeds with the standard deviation as subscript. F1 uses a threshold of 0.5. $^\dagger$ one seed. -- not run or not measured. On CTU-13, E-GraphSAGE is trained with class weights; the tabular models are unweighted unless stated. NF-UNSW-NB15-v3 is close to saturated: every ROC-AUC there is at least 0.998.}
+\label{tab:baselines}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & UNSW-NB15 & \multicolumn{3}{c}{NF-ToN-IoT-v3} & \multicolumn{3}{c}{CTU-13} \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Model & F1 & F1 & ROC-AUC & PR-AUC & F1 & ROC-AUC & PR-AUC \\
+\midrule
+\multicolumn{8}{l}{\textit{Single flows}} \\
+\quad XGBoost & 1.000$_{.000}$ & 0.869$_{.004}$ & 0.928$_{.013}$ & 0.930$_{.006}$ & 0.531$_{.000}$ & 0.958$_{.004}$ & 0.763$_{.006}$ \\
+\quad MLP & 0.999$_{.000}$ & 0.735$_{.018}$ & 0.849$_{.037}$ & 0.882$_{.020}$ & 0.484$_{.027}$ & 0.937$_{.018}$ & 0.718$_{.033}$ \\
+\quad XGBoost, class-weighted & -- & -- & -- & -- & 0.720$_{.001}$ & 0.974$_{.001}$ & 0.806$_{.001}$ \\
+\quad MLP, class-weighted & -- & -- & -- & -- & 0.614$_{.014}$ & 0.954$_{.005}$ & 0.734$_{.015}$ \\
+\addlinespace
+\multicolumn{8}{l}{\textit{Single flows with context}} \\
+\quad XGBoost + host (IP) & 1.000$_{.000}$ & 0.201$_{.032}$ & 0.955$_{.004}$ & 0.927$_{.005}$ & 0.614$_{.012}$ & 0.991$_{.000}$ & 0.886$_{.007}$ \\
+\quad MLP + host (IP) & 1.000$_{.001}$ & 0.906$_{.026}$ & 0.950$_{.003}$ & 0.900$_{.007}$ & 0.617$_{.025}$ & 0.996$_{.001}$ & 0.953$_{.009}$ \\
+\quad XGBoost + host (IP), class-weighted & -- & -- & -- & -- & 0.642$_{.019}$ & 0.963$_{.024}$ & 0.824$_{.033}$ \\
+\quad MLP + host (IP), class-weighted & -- & -- & -- & -- & 0.804$_{.047}$ & 0.994$_{.002}$ & 0.929$_{.026}$ \\
+\quad XGBoost + host (IP:port) & 1.000$_{.000}$ & 0.931$_{.013}$ & 0.971$_{.001}$ & 0.954$_{.002}$ & -- & -- & -- \\
+\quad MLP + host (IP:port) & 0.998$_{.001}$ & 0.917$_{.013}$ & 0.959$_{.004}$ & 0.915$_{.007}$ & -- & -- & -- \\
+\quad XGBoost + window & 0.999$_{.000}$ & 0.802$_{.074}$ & 0.949$_{.020}$ & -- & 0.405$_{.168}$ & 0.954$_{.004}$ & -- \\
+\quad MLP + window & 0.998$_{.000}$ & 0.035$_{.033}$ & 0.313$_{.197}$ & -- & 0.217$_{.020}$ & 0.655$_{.005}$ & -- \\
+\addlinespace
+\multicolumn{8}{l}{\textit{$k$-NN flow graph ($k=5$, one layer)}} \\
+\quad GCN & 0.975$_{.001}$ & 0.814$_{.005}$ & 0.905$^\dagger$ & -- & -- & -- & -- \\
+\quad GAT & 0.987$_{.001}$ & -- & -- & -- & -- & -- & -- \\
+\addlinespace
+\multicolumn{8}{l}{\textit{Endpoint graph (E-GraphSAGE, two layers)}} \\
+\quad IP nodes & 0.939$^\dagger$ & 0.883$_{.096}$ & 0.946$_{.003}$ & 0.903$_{.006}$ & 0.855$_{.031}$ & 0.993$_{.001}$ & 0.855$_{.013}$ \\
+\quad IP:port nodes & 0.997$^\dagger$ & 0.909$_{.017}$ & 0.927$_{.011}$ & 0.900$_{.009}$ & 0.656$_{.023}$ & 0.943$_{.008}$ & 0.640$_{.055}$ \\
+\quad isolated flows (no topology) & 0.998$^\dagger$ & 0.789$_{.110}$ & 0.922$_{.021}$ & 0.877$_{.009}$ & 0.616$_{.031}$ & 0.909$_{.017}$ & 0.593$_{.065}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

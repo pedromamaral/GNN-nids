@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering\small
+\caption{Can clean performance predict robustness? Spearman correlation between clean metrics and the recall lost to shaping ($\beta=0.5$, 1\% FPR) on CTU-13, over 15 training seeds. ``Stronger attack'' takes, per seed, the larger loss from the white-box attack and from one crafted on an ensemble of five seeds. With $n=15$, $|\rho|>0.52$ is significant at the 5\% level before correction for seven tests.}
+\label{tab:predictors}
+\begin{tabular}{lrrr}
+\toprule
+ & \multicolumn{2}{c}{E-GraphSAGE (IP)} & MLP + host \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-4}
+Clean metric & white-box & stronger attack & white-box \\
+\midrule
+Recall at 1\% FPR & $+$0.436 & $+$0.482 & $+$0.929 \\
+Recall at threshold 0.5 & $+$0.539 & $+$0.493 & $+$0.289 \\
+Test PR-AUC & $-$0.182 & $-$0.114 & $+$0.854 \\
+Mean logit margin of malicious flows & $-$0.011 & $+$0.057 & $+$0.514 \\
+Threshold at 1\% FPR & $+$0.314 & $+$0.250 & $-$0.404 \\
+Validation F1 & $-$0.061 & $-$0.011 & -- \\
+Validation ROC-AUC & $-$0.436 & $-$0.350 & -- \\
+\midrule
+Recall lost, mean & 0.388 & 0.403 & 0.539 \\
+Recall lost, range & [0.020, 0.605] & [0.055, 0.605] & [0.429, 0.622] \\
+Coefficient of variation & 0.46 & 0.39 & 0.10 \\
+\bottomrule
+\end{tabular}
+\end{table*}

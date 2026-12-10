@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering\small
+\caption{Datasets and splits. Each split cell gives the number of flows and, in parentheses, the share of malicious flows. IP addresses, ports, timestamps, the DNS query identifier and TTL are never used as features. TTL is a testbed artefact: in NF-UNSW-NB15-v3, none of the 2{,}205{,}019 flows with a minimum TTL of 31 is malicious, while 127{,}494 of the 127{,}500 flows with 62 or 254 are, which is 99.8\% of all malicious flows.}
+\label{tab:protocol}
+\begin{tabular}{lrlrrr}
+\toprule
+Dataset & Features & Split (train / validation / test) & Train & Validation & Test \\
+\midrule
+NF-UNSW-NB15-v3 & 44 & time, 60/20/20 & 1.42\,M (3.0\%) & 0.47\,M (9.3\%) & 0.47\,M (8.7\%) \\
+NF-ToN-IoT-v3 & 44 & time, 60/20/20 & 16.51\,M (26.7\%) & 5.50\,M (59.9\%) & 5.50\,M (54.8\%) \\
+CTU-13, default & 36 & scenarios 1--8 / 11, 12 / 9, 10, 13 & 14.22\,M (0.7\%) & 0.43\,M (2.4\%) & 5.32\,M (6.2\%) \\
+CTU-13, unseen families & 36 & scenarios 1--5, 9, 10, 13 / 11 / 6, 7, 8, 12 & 15.92\,M (2.7\%) & 0.11\,M (7.6\%) & 3.95\,M (0.3\%) \\
+\bottomrule
+\end{tabular}
+\end{table*}

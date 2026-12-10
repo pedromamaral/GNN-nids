@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering\small
+\caption{Operating points chosen on validation data transfer unreliably to test data. Ranges are over five training seeds; F1 is the mean. A threshold set for 1\% false positives on validation should give 1\% on test. Tabular models are unweighted. -- not measured.}
+\label{tab:operating_point}
+\begin{tabular}{lrrrrr}
+\toprule
+ & Test FPR at a threshold & \multicolumn{2}{c}{Recall at a test FPR of} & \multicolumn{2}{c}{F1, threshold} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Detector & set for 1\% on validation & 1\% & 5\% & 0.5 & tuned on validation \\
+\midrule
+\multicolumn{6}{l}{\textit{NF-ToN-IoT-v3}} \\
+\quad E-GraphSAGE (IP) & 4.3--6.7\% & [0.000, 0.076] & [0.437, 0.481] & 0.883 & 0.947 \\
+\quad MLP + host & 4.3--6.1\% & [0.000, 0.000] & [0.484, 0.682] & 0.906 & 0.915 \\
+\quad XGBoost + host & 0.1--0.3\% & [0.056, 0.124] & [0.429, 0.701] & 0.201 & 0.859 \\
+\quad XGBoost & 0.8--1.5\% & [0.160, 0.192] & [0.820, 0.824] & 0.869 & 0.934 \\
+\addlinespace
+\multicolumn{6}{l}{\textit{CTU-13}} \\
+\quad E-GraphSAGE (IP) & -- & [0.894, 0.935] & -- & 0.855 & 0.477 \\
+\quad MLP + host & -- & [0.897, 0.953] & -- & 0.617 & 0.599 \\
+\quad XGBoost + host & -- & [0.624, 0.865] & -- & 0.614 & 0.716 \\
+\quad XGBoost & -- & [0.615, 0.619] & -- & 0.531 & 0.495 \\
+\bottomrule
+\end{tabular}
+\end{table*}

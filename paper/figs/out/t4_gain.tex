@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering\small
+\caption{Joint against single attacks at equal byte budget ($\beta=0.5$), averaged over training seeds. $G$ is the recall lost to the best split of the budget minus that lost to the better single attack, and is never negative because a split may put the whole budget in one attack. $S$ is the recall lost to an even split minus the sum of the losses to each half-budget attack. $G\ge0.03$ counts training seeds (15 for E-GraphSAGE and MLP on CTU-13, 5 otherwise). XGBoost is attacked by transfer from the MLP, where a larger budget does not always cost more recall; its gains reflect this and the finer grid of splits tried on CTU-13, not an interaction. Tabular models are unweighted. Absolute values are not comparable between datasets, which use different operating points.}
+\label{tab:gain}
+\begin{tabular}{lrrrrcrr}
+\toprule
+ & \multicolumn{2}{c}{Recall lost} & \multicolumn{3}{c}{Joint gain $G$} & \multicolumn{2}{c}{Superadditivity $S$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-8}
+Detector & shaping & injection & mean & max & $G\ge0.03$ & mean & seed range \\
+\midrule
+\multicolumn{8}{l}{\textit{CTU-13, recall at 1\% FPR}} \\
+\quad E-GraphSAGE (IP) & 0.388 & 0.123 & 0.006 & 0.080 & 1/15 & $-$0.051 & [$-$0.124, $+$0.063] \\
+\quad MLP + host & 0.539 & 0.180 & 0.002 & 0.018 & 0/15 & $-$0.110 & [$-$0.149, $-$0.075] \\
+\quad XGBoost + host & 0.161 & 0.080 & 0.065 & 0.150 & 3/5 & $-$0.060 & [$-$0.113, $+$0.005] \\
+\quad XGBoost & 0.461 & 0.000 & 0.000 & 0.000 & 0/5 & $-$0.006 & [$-$0.013, $+$0.001] \\
+\addlinespace
+\multicolumn{8}{l}{\textit{NF-ToN-IoT-v3, recall at 5\% FPR}} \\
+\quad E-GraphSAGE (IP) & 0.030 & 0.112 & 0.000 & 0.000 & 0/5 & $+$0.013 & [$-$0.001, $+$0.042] \\
+\quad MLP + host & 0.068 & 0.184 & 0.029 & 0.116 & 1/5 & $+$0.031 & [$-$0.010, $+$0.083] \\
+\quad XGBoost + host & 0.012 & $-$0.256 & 0.000 & 0.000 & 0/5 & $+$0.018 & [$-$0.003, $+$0.054] \\
+\quad XGBoost & 0.094 & 0.000 & 0.042 & 0.126 & 2/5 & $+$0.042 & [$+$0.009, $+$0.128] \\
+\bottomrule
+\end{tabular}
+\end{table*}
