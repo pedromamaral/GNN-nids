@@ -1,4 +1,4 @@
-"""F5: recall lost to shaping (beta = 0.5) per training seed (K16). CTU-13: E021, E031 (ensemble transfer), E030 (E-ResGAT); ToN: E026."""
+"""F5: recall lost to shaping (beta = 0.5) per training seed (K16). CTU-13: E021, E031 (ensemble transfer), E030 (Edge-GAT); ToN: E026."""
 from figlib import *
 
 w = lambda m, det, kind="white": mean([m[f"{det}/{kind}/{a}/off/0.5/delta_A"] for a in (0, 1)])
@@ -41,14 +41,14 @@ b.set_xticks(range(5), o2); b.set_xlim(-0.6, 4.6); b.set_xlabel("Training seed")
 c.plot([0, 0.72], [0, 0.72], color=MUTED, lw=0.8, ls=(0, (3, 2)), zorder=1)
 c.annotate("all recall lost", (0.46, 0.46), xytext=(-3, 3), textcoords="offset points", rotation=45, rotation_mode="anchor", ha="center", va="bottom", fontsize=6.5, color=MUTED, transform_rotates_text=True)
 c.scatter([rec[s] for s in top], [top[s] for s in top], s=28, color=GNN, linewidths=0, zorder=3)
-c.scatter([rrec[s] for s in res], [res[s] for s in res], s=28, color=RES, marker="^", linewidths=0, zorder=4, label="E-ResGAT, stronger attack")
+c.scatter([rrec[s] for s in res], [res[s] for s in res], s=28, color=RES, marker="^", linewidths=0, zorder=4, label="Edge-GAT, stronger attack")
 c.set_xlim(0, 1.03); c.set_ylim(0, 0.72); c.set_xlabel("Clean recall at 1% FPR"); c.set_ylabel("Recall lost at 1% FPR"); c.set_title("(b) CTU-13, both GNNs", loc="left")
 c.grid(axis="x")
 for ax in (a, b, c):
     ax.grid(axis="y"); ax.tick_params(axis="x", length=0)
 h, l = (x + y for x, y in zip(a.get_legend_handles_labels(), c.get_legend_handles_labels()))
 fig.legend(h, l, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.14), handletextpad=0.2)
-for name, d in (("E-GraphSAGE", top), ("E-ResGAT", res)):
+for name, d in (("E-GraphSAGE", top), ("Edge-GAT", res)):
     v = sorted(d.values())
     print(name, "max(white-box, transfer): range %.3f-%.3f, CV %.2f" % (v[0], v[-1], st.stdev(v) / mean(v)))
 save(fig, "f5_seed_lottery")

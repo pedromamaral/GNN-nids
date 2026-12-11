@@ -1,4 +1,4 @@
-"""T5: rank correlation of clean metrics with the recall lost to shaping, over 15 training seeds (K16). E021, E031; E-ResGAT: E030."""
+"""T5: rank correlation of clean metrics with the recall lost to shaping, over 15 training seeds (K16). E021, E031; Edge-GAT: E030."""
 from tablib import *
 
 N = range(42, 57)
@@ -34,9 +34,9 @@ def col(key, det, y, src=e21):
 body = [row(n, col(k, "gnn_ip", white), col(k, "gnn_ip", top), col(k, "gnn_ip", res, e30), col(k, "mlp_host_ip", mlp)) for n, k in preds]
 cv = lambda v: f"{st.stdev(v) / mean(v):.2f}"
 body += [r"\midrule", row("Recall lost, mean", *(f3(mean(v)) for v in (white, top, res, mlp))), row("Recall lost, range", *(rng(v) for v in (white, top, res, mlp))), row("Coefficient of variation", *(cv(v) for v in (white, top, res, mlp)))]
-head = [r" & \multicolumn{2}{c}{E-GraphSAGE (IP)} & E-ResGAT (IP) & MLP + host \\", r"\cmidrule(lr){2-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}", row("Clean metric", "white-box", "stronger attack", "stronger attack", "white-box")]
+head = [r" & \multicolumn{2}{c}{E-GraphSAGE (IP)} & Edge-GAT (IP) & MLP + host \\", r"\cmidrule(lr){2-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}", row("Clean metric", "white-box", "stronger attack", "stronger attack", "white-box")]
 caption = (r"Can clean performance predict robustness? Spearman correlation between clean metrics and the recall lost to shaping ($\beta=0.5$, 1\% FPR) on CTU-13, over 15 training seeds. "
            r"``Stronger attack'' takes, per seed, the larger loss from the white-box attack and from one crafted on an ensemble of five seeds. "
-           r"E-ResGAT's correlations are dominated by its clean recall, which varies from 0.17 to 0.98 and bounds the recall that can be lost; E-GraphSAGE's clean recall is nearly constant. "
+           r"Edge-GAT's correlations are dominated by its clean recall, which varies from 0.17 to 0.98 and bounds the recall that can be lost; E-GraphSAGE's clean recall is nearly constant. "
            r"With $n=15$, $|\rho|>0.52$ is significant at the 5\% level before correction for seven tests.")
 write("t5_predictors", caption, "lrrrr", head, body)

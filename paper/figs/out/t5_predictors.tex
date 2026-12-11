@@ -1,10 +1,10 @@
 \begin{table*}[t]
 \centering\small
-\caption{Can clean performance predict robustness? Spearman correlation between clean metrics and the recall lost to shaping ($\beta=0.5$, 1\% FPR) on CTU-13, over 15 training seeds. ``Stronger attack'' takes, per seed, the larger loss from the white-box attack and from one crafted on an ensemble of five seeds. E-ResGAT's correlations are dominated by its clean recall, which varies from 0.17 to 0.98 and bounds the recall that can be lost; E-GraphSAGE's clean recall is nearly constant. With $n=15$, $|\rho|>0.52$ is significant at the 5\% level before correction for seven tests.}
+\caption{Can clean performance predict robustness? Spearman correlation between clean metrics and the recall lost to shaping ($\beta=0.5$, 1\% FPR) on CTU-13, over 15 training seeds. ``Stronger attack'' takes, per seed, the larger loss from the white-box attack and from one crafted on an ensemble of five seeds. Edge-GAT's correlations are dominated by its clean recall, which varies from 0.17 to 0.98 and bounds the recall that can be lost; E-GraphSAGE's clean recall is nearly constant. With $n=15$, $|\rho|>0.52$ is significant at the 5\% level before correction for seven tests.}
 \label{tab:predictors}
 \begin{tabular}{lrrrr}
 \toprule
- & \multicolumn{2}{c}{E-GraphSAGE (IP)} & E-ResGAT (IP) & MLP + host \\
+ & \multicolumn{2}{c}{E-GraphSAGE (IP)} & Edge-GAT (IP) & MLP + host \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}
 Clean metric & white-box & stronger attack & stronger attack & white-box \\
 \midrule

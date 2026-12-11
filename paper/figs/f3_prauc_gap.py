@@ -15,7 +15,7 @@ panels = [
         ("XGBoost + host (IP:port)", tf(ton, "hostipport:xgboost"), XGB, "s"), ("XGBoost + host (IP)", tf(ton, "hostip:xgboost"), XGB, "s"), ("XGBoost", tf(ton, "plain:xgboost"), XGB, "s")]),
     ("(b) CTU-13", ctu, "hostip_cw:mlp", [
         ("E-GraphSAGE, IP (2 layers)", tf(ctu, "ip"), GNN, "o"), ("E-GraphSAGE, IP (1 layer)", fl(l13, "L1"), GNN, "o"), ("E-GraphSAGE, IP (3 layers)", fl(l13, "L3"), GNN, "o"),
-        ("E-ResGAT, IP", fl(res, "eresgat_ip"), GNN, "o"), ("E-GraphSAGE, IP:port", tf(ctu, "ipport"), GNN, "o"), ("E-GraphSAGE, isolated", tf(ctu, "isolated"), GNN, "o"),
+        ("Edge-GAT, IP", fl(res, "eresgat_ip"), GNN, "o"), ("E-GraphSAGE, IP:port", tf(ctu, "ipport"), GNN, "o"), ("E-GraphSAGE, isolated", tf(ctu, "isolated"), GNN, "o"),
         ("MLP + host (IP)", tf(ctu, "hostip_cw:mlp"), MLP, "D"), ("MLP", tf(ctu, "plain_cw:mlp"), MLP, "D"),
         ("XGBoost + host (IP)", tf(ctu, "hostip_cw:xgboost"), XGB, "s"), ("XGBoost", tf(ctu, "plain_cw:xgboost"), XGB, "s")]),
 ]
