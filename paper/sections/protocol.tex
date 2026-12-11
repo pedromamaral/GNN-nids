@@ -1,0 +1,34 @@
+\section{Evaluation Protocol}\label{sec:protocol}
+All the experiments in this work share the protocol described in this section. Its purpose is to make sure that a difference between two detectors can be attributed to the component under study, and not to the data split, to the identity of the hosts or to the randomness of training.
+
+\subsection{Datasets and Splits}
+We use three datasets: NF-UNSW-NB15-v3 and NF-ToN-IoT-v3, which share the NetFlow-v3 feature set \cite{luay2025netflow}, and CTU-13 \cite{garcia2014ctu}. Table \ref{tab:protocol} summarises them. In the first two we sort the flows by start time and use the first 60\% for training, the next 20\% for validation and the last 20\% for testing. In this way a detector is never trained on traffic that is more recent than the traffic it is tested on. CTU-13 is a collection of 13 separate captures (scenarios), and therefore we split it by scenario. In the default split the test scenarios contain botnet families that are also seen in training. In a second split the families in the test set are absent from training. We label the botnet flows of CTU-13 as malicious and all the others, including its background traffic, as benign.
+
+\input{figs/out/t1_protocol}
+
+IP addresses, ports, timestamps and the DNS query identifier are never used as features. We also remove the Time To Live (TTL) fields. In NF-UNSW-NB15-v3 the minimum TTL alone separates the two classes almost perfectly (Table \ref{tab:protocol}), which reflects the position of the hosts in the testbed and not their behaviour. This leaves 44 features in the NetFlow-v3 datasets and 36 in CTU-13, whose flows come from a different exporter. Heavy-tailed counters are log-transformed, and the features are standardised with statistics obtained from the training set only.
+
+\subsection{Detectors}
+\paragraph{Tabular models} We use XGBoost \cite{chen2016xgboost}, with up to 1000 trees of depth 8, a learning rate of 0.1 and early stopping on the validation loss, and a Multilayer Perceptron (MLP) with two hidden layers of 128 and 64 units.
+
+\paragraph{k-NN graph models} Each flow is a node connected to its $k=5$ nearest neighbours by cosine similarity among the flows of the same window of 1000 consecutive flows. Edges are used in both directions. The graph is thus obtained from the features alone. We use a Graph Convolutional Network (GCN) \cite{kipf2017gcn} and a Graph Attention Network (GAT) \cite{velickovic2018gat}, with one layer unless stated.
+
+\paragraph{Endpoint graph models} Each endpoint is a node and each flow is an edge that carries the features of the flow. One graph is built for each window of 10\,000 consecutive flows. As main model we use E-GraphSAGE \cite{lo2022egraphsage} with two layers. Let $e_{uv}$ be the features of a flow between endpoints $u$ and $v$, and $\mathcal{N}(v)$ the multiset of flows that start or end at $v$. Layer $l$ computes
+\begin{equation}
+h_v^{l} = \sigma\!\left(W^{l}\left[\,h_v^{l-1} \,\Vert\, \tfrac{1}{|\mathcal{N}(v)|}\!\!\sum_{(u,e)\in\mathcal{N}(v)}\!\left[h_u^{l-1}\Vert e\right]\right]\right), \label{eq:sage}
+\end{equation}
+where $\sigma$ is the ReLU function and bias terms are omitted, and the flow is classified from $[h_u^{L}\Vert h_v^{L}]$. In the original formulation only the flow features are aggregated; we also aggregate the state of the neighbours. Every node starts from the same constant, $h_v^0=1$, so that the identity of a host is never available to the model. Nodes are defined by IP address or by IP address and port. As a control with no topology, we use \emph{isolated} flows, where every flow has its own pair of endpoints. We also test a second model, which we call Edge-GAT, where the mean in (\ref{eq:sage}) is replaced by multi-head attention over the incident flows with a residual connection on the node state. It is inspired by E-ResGAT \cite{chang2021residuals} but it is not the same model: E-ResGAT operates on the line graph and preserves the features of the flow being classified, while Edge-GAT, like E-GraphSAGE, does not.
+
+All the graph models have 64 hidden units and a dropout of 0.5, and are trained with Adam with a learning rate of $10^{-3}$. For the graph models and the MLP we keep the epoch with the best validation F1.
+
+\subsection{Context Controls}\label{sec:controls}
+An endpoint graph gives the detector two things at once: the structure of the communications, and statistics about the hosts involved in a flow. To separate them we give the second one to the tabular models. In the \emph{host context} models, the features of a flow are extended with the mean of the features of all the flows with the same source, the mean of those with the same destination, and the logarithm of the number of flows in each group. The groups are computed inside the same windows of 10\,000 flows used by the endpoint graphs, so that a tabular model never sees flows that are not available to the graph model. In the \emph{window context} models, only the mean over the whole window is added.
+
+\subsection{Metrics and Statistics}
+The F1-score at a fixed threshold is widely used. However, it mixes the ability to separate the two classes with the position of the threshold. We therefore use the Area Under the Precision-Recall Curve (PR-AUC), which does not depend on a threshold and is adequate for imbalanced classes \cite{saito2015pr}, as the main metric to compare detectors. Robustness is measured by the recall lost under attack, i.e. the difference between the recall before and after the attack, at a threshold that yields a given False Positive Rate (FPR) on the benign test flows before the attack.
+
+Unless stated otherwise, results are averages over five training seeds. The splits are fixed, and hence the seeds capture the randomness of training only. For differences in PR-AUC we also report 95\% confidence intervals, obtained with a block bootstrap of 10\,000 resamples over blocks of 10 consecutive test windows.
+
+Table \ref{tab:baselines} shows the performance of all the detectors without attacks. NF-UNSW-NB15-v3 leaves almost no room for improvement, since XGBoost reaches an F1 of 1.000 on single flows. For this reason we do not use it to compare endpoint graphs with tabular models.
+
+\input{figs/out/t2_baselines}

@@ -1,0 +1,41 @@
+\section{Pitfall 3: Attacking Features and Structure Separately}\label{sec:p3}
+The evaluations closest to ours either attack the features and the structure separately \cite{venturi2024structural} or consider only the injection of flows \cite{zhao2026giant}. In a real network an attacker can do both. If the two interact, separate evaluations underestimate the attacker. We measure this with a joint attacker that divides a single budget between the two.
+
+\subsection{Threat Model}\label{sec:threat}
+The attacker controls all the infected hosts and knows the detector, its parameters and its threshold. It cannot change the traffic of other hosts or the windows. It has two actions:
+\begin{itemize}
+\item \emph{Shaping}, where it adds bytes and packets to its own malicious flows. Traffic can only be added, each added packet has at least 60 bytes and no packet exceeds 1500 bytes on average.
+\item \emph{Injection}, where an infected host sends new decoy flows to destinations contacted by benign flows of the same window. A decoy copies the non-volume features of a real benign flow to that destination, and its volume is optimised.
+\end{itemize}
+
+Both cost extra bytes. In each window an infected host can spend up to $\beta$ times the bytes of its malicious flows. A fraction $\rho$ of this budget is used for decoys and $1-\rho$ for shaping. This means that $\rho=0$ is an attack on the features only, $\rho=1$ an attack on the structure only, and any other value is a joint attack. After the attack, the graph and the host context are recomputed with the decoys included.
+
+E-GraphSAGE and the MLP are attacked with full knowledge of the model (white-box), using sign-based PGD with 30 steps and two attack seeds. XGBoost is not differentiable and is attacked by transfer from the MLP with host context. More steps and restarts change the recall lost by at most 0.011 in CTU-13 and 0.009 in NF-ToN-IoT-v3, in the detectors and seeds tested. In NF-ToN-IoT-v3 packet size histograms and inter-arrival times are not recomputed, and the effect of shaping is a lower bound.
+
+\subsection{Interaction Metrics}
+Let $\Delta(\beta,\rho)$ be the recall lost. We define the \emph{joint gain}
+\begin{equation}
+G(\beta) = \max_{\rho}\Delta(\beta,\rho) - \max\{\Delta(\beta,0),\Delta(\beta,1)\}
+\end{equation}
+as how much is missed by an evaluation that tests each attack separately with the whole budget. Note that $G\ge0$ by definition. We also define
+\begin{equation}
+S(\beta) = \Delta(\beta,\tfrac{1}{2}) - \Delta(\tfrac{\beta}{2},0) - \Delta(\tfrac{\beta}{2},1),
+\end{equation}
+which is positive if the two attacks reinforce each other (superadditive) and negative if they overlap. We consider a joint gain relevant if $G\ge0.03$, a value fixed before the experiments.
+
+\subsection{Results}
+Figure \ref{fig:joint} shows the recall lost for each budget and Table \ref{tab:gain} shows $G$ and $S$ for $\beta=0.5$. In CTU-13 we use a threshold with 1\% FPR. In NF-ToN-IoT-v3 the recall at 1\% FPR is too low to be attacked (Section \ref{sec:operating}) and we use 5\%. The two datasets are thus not comparable in absolute terms.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{f4_joint_budget}
+\caption{A joint attack rarely does better than the best single attack with the same byte budget. Mean and range of the recall lost over five training seeds. The best split may use the whole budget in one attack, so it is never below either by construction. XGBoost is attacked by transfer from the MLP. The tabular models are trained without class weights, unlike in Figure \ref{fig:prauc}.}
+\label{fig:joint}
+\end{figure*}
+
+\input{figs/out/t4_gain}
+
+For E-GraphSAGE the joint attack adds little. In CTU-13 only one of 15 training seeds has $G\ge0.03$, with an average of 0.006, and the attacks tend to overlap ($S=-0.051$ on average). In NF-ToN-IoT-v3 no seed has a relevant gain. This seed dependence is worth a remark: our initial experiments used a single seed, which happened to be the one where the attacks reinforce each other, and suggested the opposite conclusion.
+
+The conclusion does not extend to every detector. The MLP with host context shows no gain in CTU-13, but in one of five seeds in NF-ToN-IoT-v3 the joint attack removes 0.116 more recall than the best single one. This value is maintained with more steps and restarts. XGBoost also has seeds with a large $G$ but we do not interpret it as interaction. XGBoost on single flows cannot be affected by decoys and still has $G\ge0.03$ in two seeds, because an attack transferred from another model does not always improve with the budget.
+
+The best single attack also depends on the dataset. In CTU-13 shaping is stronger than injection in all detectors, while in NF-ToN-IoT-v3 injection is stronger for E-GraphSAGE and for the MLP with host context. In XGBoost with host context, injection even \emph{increases} the recall in NF-ToN-IoT-v3. Therefore, testing the two attacks separately was sufficient for E-GraphSAGE in our experiments, provided that both are tested, with the same budget and over several seeds.

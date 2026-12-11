@@ -1,0 +1,33 @@
+\section{Pitfall 4: Robustness From One Training Seed}\label{sec:p4}
+In the previous section the recall lost by E-GraphSAGE varied considerably between training seeds. Here we study this variation.
+
+It is known that models with the same performance on held-out data can behave differently under stress, a problem called underspecification \cite{damour2022underspecification}. It is also known that initialisation and seeds change the robustness of neural networks \cite{ennadir2024init,le2026variance}, and recent work on a non-graph intrusion detector also reports robustness over several seeds \cite{filardo2026sqnn}. We do not claim the phenomenon. Our interest is in its size in a graph-based detector, and in whether the robust models can be identified before an attack.
+
+\subsection{Size of the Variation}
+We trained E-GraphSAGE on CTU-13 with 15 seeds. Without attacks the models are nearly equivalent, with a recall of $0.924\pm0.021$ at 1\% FPR. We then attack each one with shaping at $\beta=0.5$.
+
+White-box attacks can fail for reasons that are not robustness, e.g. when the gradients are not informative. To account for this we also attack each model with flows optimised against the average of the logits of five models, including itself, and keep the stronger of the two attacks for each seed. Figure \ref{fig:seeds} shows the results.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{f5_seed_lottery}
+\caption{Robustness to shaping depends on the training seed ($\beta=0.5$). (a) E-GraphSAGE in CTU-13, 15 seeds. Filled circles are the stronger of the white-box and ensemble-transfer attacks, and open circles the white-box attack where it is weaker. (b) The same loss against the clean recall, for both graph models; no model can lose more recall than it has (dashed line). (c) E-GraphSAGE in NF-ToN-IoT-v3, five seeds, white-box only. All values are lower bounds. The MLP is attacked white-box and trained without class weights.}
+\label{fig:seeds}
+\end{figure*}
+
+The recall lost goes from 0.055 to 0.605 with a coefficient of variation of 0.39. In concrete terms, a study that trained a single model could report that E-GraphSAGE is almost immune to shaping or that it loses most of its recall, only by the choice of the seed. The attack itself contributes little to this, as two attack seeds differ by at most 0.006. The ensemble attack was important: it found more damage in the three seeds that seemed most robust, and with white-box attacks alone the minimum would be 0.020. The values are thus lower bounds.
+
+The MLP with host context varies much less in CTU-13, with a coefficient of variation of 0.10. This stability is not general. In NF-ToN-IoT-v3 its loss varies between 0.001 and 0.146, and that of E-GraphSAGE between 0.001 and 0.094, far more than the variation due to the attack.
+
+\subsection{Robust Models Cannot Be Identified in Advance}
+Of course, the variation would be less serious if robust models could be selected by some measure available before the attack. Table \ref{tab:predictors} shows the rank correlation between the recall lost and seven metrics obtained without attacks.
+
+\input{figs/out/t5_predictors}
+
+For E-GraphSAGE no metric is a reliable predictor. The strongest correlation is moderate ($0.54$, for the recall at a threshold of 0.5). It is only marginally above the 5\% significance level before a correction for seven tests, and it falls below that level with the stronger attack. Validation F1, the metric that is normally used to choose a model, has a correlation close to zero. With 15 seeds we cannot exclude moderate correlations. In the MLP, on the other hand, the loss is well predicted by the clean recall.
+
+\subsection{A Second Model and a Simple Mitigation}
+We repeated the experiment with Edge-GAT. Its loss also varies, between 0.100 and 0.582, but the result is inconclusive. Its clean recall changes with the seed from 0.17 to 0.98 and, since a model cannot lose recall that it does not have, the loss follows the clean recall (Figure \ref{fig:seeds}b). A low loss in this model often means a weak detector. We cannot conclude that the effect observed in E-GraphSAGE generalises, nor that it is specific to it.
+
+We also tested averaging the logits of five seeds as a simple mitigation. Three disjoint ensembles lose 0.238, 0.504 and 0.375 of recall, against a median of 0.463 for the individual models. The ensembles still differ considerably from each other, and so this is not a reliable solution.
+
+Therefore, a robustness result obtained with one training seed describes that model and not the method. We believe that robustness should be reported over several seeds, together with the clean recall of each one.

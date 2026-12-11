@@ -1,0 +1,8 @@
+\section{Operating Points Under Temporal Drift}\label{sec:operating}
+The previous sections use thresholds set on the test data in order to compare detectors at the same FPR. In a real deployment the threshold has to be chosen beforehand. Table \ref{tab:operating_point} shows what happens when it is chosen with validation data.
+
+\input{figs/out/t6_operating_point}
+
+In NF-ToN-IoT-v3 a threshold with 1\% FPR in validation results in 4\% to 7\% in the test set for E-GraphSAGE and for the MLP with host context. If the 1\% is instead enforced on the test set, their recall falls to less than 0.08. The benign traffic at the end of the dataset is scored differently from the earlier one, and we were not able to identify the cause.
+
+Tuning the threshold for F1 is not reliable either. It improves E-GraphSAGE in NF-ToN-IoT-v3 from 0.883 to 0.947 but reduces it from 0.855 to 0.477 in CTU-13. This reinforces the use of threshold-free metrics to compare detectors, and shows that those metrics alone do not guarantee a usable operating point.

@@ -1,0 +1,28 @@
+\section{Pitfall 1: A Graph Built From the Features}\label{sec:p1}
+In a k-NN flow graph the edges are a function of the node features. Therefore, the graph carries no information that is not already in the features of the flows in the window. The question is whether it presents that information in a way that helps the classifier.
+
+\subsection{The Graph Does Not Help Detection}
+We evaluate each trained model three times on the same test flows: with its k-NN graph, with all the edges removed, and with each flow connected to five random flows of its window. Figure \ref{fig:knn} shows the results.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{f1_knn_ablation}
+\caption{Removing the k-NN graph at test time does not reduce F1. (a) Test F1 with the k-NN graph, without edges and with random neighbours. (b) F1 with the k-NN graph minus F1 without edges. Small markers are five training seeds and large markers their mean. The models are not retrained without edges.}
+\label{fig:knn}
+\end{figure*}
+
+In NF-UNSW-NB15-v3 removing the edges \emph{increases} F1 in all the training seeds, from 0.975 to 0.995 in the GCN and from 0.987 to 0.995 in the GAT. The result holds with two and three layers, where the graph costs between 0.010 and 0.034 of F1. In NF-ToN-IoT-v3 the cost is smaller, between 0.001 and 0.002, which is below the variation between seeds, but again we found no seed where the graph helps. We emphasise that the models were trained with the graph, and so this experiment shows that the graph is not needed for prediction and not that it has no effect on training.
+
+The random graph indicates why. In NF-UNSW-NB15-v3 random neighbours reduce F1 to 0.21 in the GCN and 0.14 in the GAT. The model depends on its neighbours being similar to the flow, and a neighbour that is nearly a copy of a flow adds little to it. This explanation does not extend to NF-ToN-IoT-v3, where random neighbours do not reduce F1. Redundancy is common to both datasets but the mechanism is not. A recent preprint also reports that k-NN graphs are redundant in a medical IoT dataset \cite{iomt2026topology}; here we add the adversarial side of the question.
+
+\subsection{Rewiring the Graph Does Not Help the Attacker}
+Since the graph is rebuilt from the observed features, an attacker that changes the features of its flows also changes their neighbours. To measure the importance of this indirect effect we attack the malicious flows with Projected Gradient Descent (PGD) \cite{madry2018pgd}, with an $L_\infty$ bound of $\varepsilon$ on the standardised features, and evaluate the model in three conditions: perturbed features on the clean graph (\emph{feature effect}), clean features on the graph rebuilt from the perturbed ones (\emph{structure effect}), and perturbed features on the rebuilt graph, with an attacker that rebuilds the graph at each step. The \emph{adaptive gain} is how much more F1 is lost in this last condition than in the first one.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{f2_knn_decomp}
+\caption{Attacks on the k-NN models act through the features and not through the graph that they rewire (PGD, NF-UNSW-NB15-v3). Five training seeds, with five attack seeds for $\varepsilon\le0.10$ and two above. Bars are standard deviations over runs; the adaptive gain is a mean. Log scale.}
+\label{fig:decomp}
+\end{figure}
+
+Figure \ref{fig:decomp} shows that the attack does rewire the graph, but with little consequence. At $\varepsilon=0.10$ between 17\% and 27\% of the neighbours of the malicious flows change, and yet the structure effect never exceeds 0.004 of F1 and the adaptive gain never exceeds 0.006, for any $\varepsilon$ up to 0.25. At this value the feature effect is 0.17 in the GCN and 0.53 in the GAT. For small perturbations the feature effect is also small, and in the GCN the structure effect is then a considerable fraction of it. Our conclusion is thus about its absolute size. It is also restricted to NF-UNSW-NB15-v3.
+
+In conclusion, a k-NN flow graph should not be presented as structural information without an ablation that removes it. For the remainder of the paper we consider endpoint graphs, whose edges are not a function of the features.

@@ -2,7 +2,7 @@
 Branch main · Phase: paper (writing next). Publishability: closers done → write (C&S).
 
 ## Just done (12-11)
-- research-strategist rev 2: write now; A044/A045 proposed, A013 parked (proposals, Pedro has not decided).
+- D36: experiments frozen, writing started; strategy rev 2 (A044 next, A013 parked); K20 added.
 - E030 P2 = MIXED accepted; F5 (new panel b) and T5 (E-ResGAT column) updated; paper-text.md updated.
 
 ## Earlier (12-10)
@@ -24,7 +24,7 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
 
 ## Open for Pedro
-- Strategy rev 2: agree to freeze experiments and write? Next avenue A044?
+- **A046 (5 trainings, CTU-13): exception to the freeze? Most likely reviewer objection to C2 (K20).**
 - Elsevier requires AI use to be declared (Methods for code/analysis/plots; section before references for text): decide wording. paper-text.md, last section.
 - CLAUDE.md line 22 says 44 features: correct only for NetFlow-v3 (CTU-13: 36). Not edited.
 - Code release: README still the dissertation's; licence, tag, .mem/ visibility, João's agreement.
@@ -37,4 +37,4 @@ None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
 - Undiagnosed: ToN benign tail (K18); K16 novelty: positioned in paper-text.md, Filardo (arXiv 2606.24219) to be read in full.
 
 ## EXACT next step
-Start the manuscript (none exists yet): research-paper-writer skill with paper.md + paper-text.md + project.md + conclusions.md + strategy.md + paper/figs/out. No experiments pending.
+Manuscript started: paper/main.tex + paper/sections (protocol, pitfalls 1-4, operating points). Next: Pedro decides A046; then Introduction, Related Work, Discussion (checklist + limitations), Conclusions, Abstract. Build: pdflatex + bibtex in paper/, output outside the repo.
