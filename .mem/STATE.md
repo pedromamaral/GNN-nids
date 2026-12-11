@@ -2,6 +2,7 @@
 Branch main · Phase: paper (writing next). Publishability: closers done → write (C&S).
 
 ## Just done (12-11)
+- research-strategist rev 2: write now; A044/A045 proposed, A013 parked (proposals, Pedro has not decided).
 - E030 P2 = MIXED accepted; F5 (new panel b) and T5 (E-ResGAT column) updated; paper-text.md updated.
 
 ## Earlier (12-10)
@@ -23,6 +24,7 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
 
 ## Open for Pedro
+- Strategy rev 2: agree to freeze experiments and write? Next avenue A044?
 - Elsevier requires AI use to be declared (Methods for code/analysis/plots; section before references for text): decide wording. paper-text.md, last section.
 - CLAUDE.md line 22 says 44 features: correct only for NetFlow-v3 (CTU-13: 36). Not edited.
 - Code release: README still the dissertation's; licence, tag, .mem/ visibility, João's agreement.

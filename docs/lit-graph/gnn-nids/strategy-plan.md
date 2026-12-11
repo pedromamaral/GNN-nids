@@ -1,110 +1,101 @@
 # Strategy plan — gnn-nids (GNN adversarial NIDS)
 
 <!-- DIGEST START -->
-- 2026-10-29 · topic gnn-nids · status: revision 1 (first saved plan; supersedes the D22 strategy note in .mem/strategy.md) · chosen: AVENUE #1 as reframed by D22 (evaluation-methodology paper)
-- Verdict: PUBLISHABLE in Computers & Security after 4 closers (below). Not yet submittable: one claim rests on 1 training seed, two on one dataset, one on an uncontrolled host overlap.
-- RQ: when GNN-NIDS are evaluated under a chronological split, with identity hidden, same-split tabular host-context controls, ≥5 seeds and threshold-free metrics, which reported benefits (graph, topology, robustness) survive?
-- C1 feature-derived k-NN graphs are redundant; attack-induced rewiring has no effect (K04, K05; 1 training seed → E023)
-- C2 endpoint-GNN gains are host context, not topology: tabular host context ≥ GNN on PR-AUC on ToN and CTU-13 (K11, K14)
-- C3 host context transfers to unseen botnet families; the GNN does not (K17; family- not host-disjoint → A035)
-- C4 equal-budget joint shaping+decoy attack ≈ best single attack → separate evaluation suffices (K15; CTU-13 only → E024)
-- C5 GNN shaping robustness is a training-seed lottery (CV .46 vs MLP .10, ×30 range) that no clean/val metric predicts (K16; CTU-13 only → E024)
-- Gaps addressed: G1 (C1), G5 (C2, C3), G2+G3 (C4), G6 (C5). G4 left to AVENUE #2.
-- Novelty (one line): first same-protocol audit of supervised flow-level GNN-NIDS that separates graph, host context and seed effects, for both clean detection and adversarial robustness.
-- Novelty threats, positioned: underspecification (D'Amour et al., JMLR 23, 2022); init scheme changes GNN robustness at similar clean accuracy (Ennadir et al., NeurIPS 2024); seed variance of certified robustness (Le & Cao, arXiv 2601.13303, 2026) → C5 is an NIDS instance of a known phenomenon; claim the magnitude, the GNN-vs-tabular contrast and the consequence for single-seed GNN-NIDS robustness papers, not the phenomenon.
-- Evaluation-critique line: R+R (ACSAC 2025); Zhao & Hassan "First-Principles Evaluation of GIDS" (arXiv 2609.12263, CCS '26 format) — unsupervised temporal GIDS, PCA control, single-run attacks, no host-context control, no seed variance of robustness → we differ on supervised flow GNNs, host-context controls, attack decomposition, seeds.
-- Venue precedent: Berhili et al., "How evaluation protocol choices inflate intrusion detection accuracy", Computers & Security 2026 (tabular only, no GNN) → C&S takes protocol papers.
-- Target venues: Computers & Security (main). Stretch (needs A034 + E024 positive replication): ACSAC / RAID. Not TIFS/TDSC (negative-result framing).
-- Baselines (our protocol; literature numbers are random-split and not comparable): ToN XGB host-ipport PR-AUC .954 vs GNN ip .903 (E019) · CTU-13 MLP host-ip PR-AUC .953 vs GNN ip .855 (E016) · CTU-13 unseen families XGB host-ip .670 vs GNN ip .129 vs plain .117 (E022)
-- Data (in hand): NetFlow-v3 (UQ, https://staff.itee.uq.edu.au/marius/NIDS_datasets/ ; licence "Other", UQ deposit terms, open access) · CTU-13 (Stratosphere, https://www.stratosphereips.org/datasets-ctu13 ; free use with citation per FAQ)
-- Kill 1 E024 (ToN Part 3): GNN CV(Δ_A β.5) < .3 → C5 becomes a CTU-13 observation, drop "lottery" from the title; G ≥ .03 in ≥2/5 seeds → C4 becomes dataset-dependent.
-- Kill 2 A035 (host-disjoint subset of E022 test): host-ip PR-AUC gain over plain < .10 on flows of never-seen infected IPs → C3 is host reuse, not transfer; rewrite C3.
-- Kill 3 E023: k-NN structure effect ≥ .05 or adaptive gain ≥ .03 in ≥2/5 seeds → C1 flips (unlikely, K04).
-- Do-not-pursue: AVENUE #3 standalone k-NN paper (A014, pre-empted by #10) · k-NN edge attacks (A007) · adversarial training (A019; Venturi 2025 / Galli et al. NCA 2025 on CTU-13+ToN) · 4th dataset (A021) unless asked · neighbour-aggregate XGB (A027) · stealthy decoys (A032) before submission · AVENUE #2 (A013) before submission.
-- Constraints: 2× shared RTX 2080 Ti 11 GB (GPU often busy), disks nearly full (delete graph caches), no local runs; 5 seeds per claim.
+- 2026-12-11 · topic gnn-nids · status: revision 2 · chosen: AVENUE #1 (write and submit now); next: AVENUE #5, gated by a kill experiment after submission
+- Verdict: PUBLISHABLE in Computers & Security, no experiment missing. Freeze experiments; the bottleneck is writing.
+- RQ: under a chronological split, hidden identity, same-split host-context controls, ≥5 seeds and threshold-free metrics, which reported benefits of GNN-NIDS (graph, topology, robustness) survive?
+- C1 k-NN flow graphs are redundant (UNSW L=1-3, ToN L=1); rewiring under attack is inconsequential (UNSW only, ε ≤ .25)
+- C2 endpoint GNNs do not exceed the best tabular model with host context on PR-AUC (ToN, CTU-13; 2nd GNN and L=1-3 on CTU-13)
+- C3 host context (MLP) transfers to unseen families and hosts; the GNN's gain transfers only to unseen hosts of seen families
+- C4 for the GNN, the joint attack adds little over the best single one at equal budget (G ≥ .03: 1/15 CTU-13, 0/5 ToN); per detector, not universal
+- C5 E-GraphSAGE shaping robustness is a training-seed lottery (CTU-13 ×11, CV .39, lower bounds); no tested clean metric reliably predicts it. E-ResGAT: inconclusive (E030 P2 MIXED)
+- Exact wording, captions, limitations: .mem/paper-text.md (authoritative over this file)
+- Gaps addressed: G1 (C1), G5 (C2, C3), G2+G3 (C4), G6 (C5). G4 left open, see AVENUE #2.
+- Novelty (one line): to our knowledge, the first same-protocol audit of supervised flow-level GNN-NIDS separating graph, host context and seed effects in both detection and robustness.
+- Novelty threats new since rev 1: Filardo arXiv 2606.24219 (multi-seed robustness, non-graph NIDS) → never "first seed variance in NIDS"; Maganti arXiv 2604.19514 (Bitcoin fraud: tabular RF beats GNNs, shuffled edges beat real ones, 10 seeds) → the "graph does not help under drift" pattern is known in a neighbouring domain; Venturi et al., CEUR Vol-3488 paper 29 (temporal evaluation of E-GraphSAGE on CTU-13 + ToN-IoT) → must cite as prior GNN-NIDS evaluation critique
+- Supports C2: ST-GAT arXiv 2611.19109 beats a per-flow RF by 14 points, but a window-pooled MLP closes most of that gap (read as a summary: verify)
+- Target venue: Computers & Security, subscription route (no budget for an APC: confirm in the guide for authors). Stretch ACSAC/RAID: not recommended now (E030 did not replicate C5).
+- Baselines: ToN XGB+host(IP:port) PR-AUC .954 vs GNN .903 (E019) · CTU-13 class-weighted MLP+host .929 vs GNN .855 (E018) · CTU-13 unseen families XGB+host .670 vs GNN .129 (E022). Literature numbers use other splits: not comparable.
+- Data in hand: NetFlow-v3 (https://staff.itee.uq.edu.au/marius/NIDS_datasets/) · CTU-13 (https://www.stratosphereips.org/datasets-ctu13)
+- Kill experiment, AVENUE #5 (after submission): 5 adversarially trained E-GraphSAGE seeds on CTU-13, stronger of white-box and transfer. CV(Δ_A) < .3 and max Δ_A ≤ .10 → the defence removes the lottery (recommendation paper). CV ≥ .3 → extend to 15 seeds (audit paper). CV < .3 and max > .10 → pivot/stop.
+- Kill experiment, AVENUE #2: already failed on CTU-13 from existing data (headroom, section 4). Do not start as scoped.
+- Do-not-pursue: AVENUE #2 as scoped · AVENUE #3 (A014) · k-NN edge attacks (A007) · 4th dataset (A021) unless a reviewer asks · neighbour-aggregate XGB (A027) · stealthy decoys (A032) · new seeds or architectures to rescue C5 before submission
+- Constraints: 2× shared RTX 2080 Ti 11 GB, nearly full disks, no local runs, one person part-time, no funding, 5 seeds per claim.
 <!-- DIGEST END -->
 
 ## 1. Executive summary
-The results support a methodology paper, and Computers & Security is the right venue. Two of the four findings are strong and new: host context, not topology, explains endpoint-GNN gains, and that context transfers to unseen botnet families while the GNN does not. The other two are reportable but need replication. "Separate evaluation suffices" (C4) and the seed lottery (C5) are measured on CTU-13 only. C5 is also the general underspecification phenomenon, so it must be presented as its NIDS instance and consequence. Close four items (E023, E024, the E022 bootstrap CIs, a host-disjoint check A035), then freeze experiments and write. A second GNN architecture (A034) is what would lift it toward ACSAC/RAID.
+Stop experimenting and write. Every closer listed in rev 1 is done and no result changes the verdict: the paper is publishable in Computers & Security as an evaluation-methodology paper. More experiments now would add less than they delay.
+
+Two things change for what comes next. First, AVENUE #2 (defend against injection) is undercut by our own results: on CTU-13 an attacker denied injection loses almost nothing, because shaping is already at least as strong. Second, a better follow-up has appeared, AVENUE #5: test whether published GNN-NIDS defences survive training-seed variance. The closest defence paper reports no repeated training runs and tests no feature attack.
 
 ## 2. Lab conditions used
-- Compute: GPUserver1/2, 1× RTX 2080 Ti 11 GB each, shared with other users; CTU-13 only on GPUserver2; disks nearly full (infra.md).
-- People: Pedro (PI), origin in João Caeiro's MSc thesis; implementation via Claude Code (research-do).
-- Data: NF-UNSW-NB15-v3, NF-ToN-IoT-v3, CTU-13 on servers. No proprietary data needed.
-- Time: no hard deadline stated; C&S has rolling submission. Planned: ~2 weeks of runs + writing.
-- Risk appetite: safe main paper; constraint "5 seeds per claim" (CLAUDE.md).
-- lab-profile.md in the OneDrive lit-graph root was not reachable from this session (folder not connected), so these come from .mem/infra.md and CLAUDE.md.
+- Compute: GPUserver1/2, one RTX 2080 Ti 11 GB each, shared; both idle on 2026-12-11; disks nearly full (.mem/infra.md). lab-profile.md lists one server for other lines.
+- People: Pedro, part-time, with Claude Code. João's MSc code is the origin: reuse and authorship not yet agreed.
+- Money: none. Use subscription venues; no APC.
+- Time: no deadline stated. Teaching load unknown, so dates below are proposals.
 
 ## 3. Feasibility matrix
 | id | avenue | equip | compute | data | expertise | budget | time | verdict |
 |---|---|---|---|---|---|---|---|---|
-| AVENUE #1 (A005, D22) | methodology paper C1–C5 | ✅ | ✅ (~25 GPU-h left) | ✅ | ✅ | ✅ | ✅ | GREEN |
-| A015 / E023 | k-NN 5×5 grid | ✅ | ✅ running | ✅ | ✅ | ✅ | ✅ | GREEN |
-| A033 / E024 | ToN port of joint attack | ✅ | 🟡 ~10 GPU-h on a busy GPU | ✅ | ✅ | ✅ | 🟡 2–3 d code | GREEN |
-| A035 (new) | host-disjoint subset of E022 test | ✅ | ✅ CPU | 🟡 needs per-flow scores + IPs of the test flows | ✅ | ✅ | ✅ | GREEN if per-flow outputs exist, else re-score the checkpoints (~1 GPU-h) |
-| A034 | 2nd endpoint GNN (E-ResGAT / GAT-edge) on CTU-13 | ✅ | 🟡 ~8 GPU-h | ✅ | ✅ | ✅ | 🟡 ~1 d code | YELLOW (optional, stretch venue) |
-| A036 (new) | seed-ensemble mitigation for C5 (attack the 5-seed mean logit) | ✅ | ✅ reuses E021 checkpoints | ✅ | ✅ | ✅ | 🟡 ~1 d code | YELLOW (optional) |
-| AVENUE #2 (A013) | construction / robust host-context aggregation as defence | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 for this paper | GREEN as follow-up paper |
-| A032 | stealthy decoys | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | park |
-| AVENUE #3 (A014) | standalone k-NN negative paper | — | — | — | — | — | — | RED (pre-empted by #10, folded into C1) |
-| AVENUE #4 | CTU-13 cross-scenario | — | — | — | — | — | — | DONE (E022 → C3) |
+| AVENUE #1 | methodology paper, C1-C5 | ✅ | ✅ none left | ✅ | ✅ | ✅ | ✅ | GREEN |
+| AVENUE #5 (new, A044) | do adversarially trained GNN-NIDS survive seed variance? | ✅ | 🟡 ~10 GPU-h to the kill, ~25-40 in all (estimates) | ✅ | ✅ | ✅ | 🟡 ~1 week code | GREEN after submission |
+| AVENUE #6 (new, A045) | operating points under drift: diagnose the ToN benign tail, recalibrate thresholds | ✅ | ✅ CPU | 🟡 per-flow scores may need re-scoring | ✅ | ✅ | ✅ | YELLOW: novelty not reviewed (crowded field) |
+| AVENUE #2 (A013) | robust aggregation/construction against injection | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | YELLOW: ToN only, see section 4 |
+| AVENUE #3 (A014) | standalone k-NN paper | – | – | – | – | – | – | RED (pre-empted, folded into C1) |
+| AVENUE #4 | CTU-13 cross-scenario | – | – | – | – | – | – | DONE (E022) |
 
-## 4. Open-source unlocks
-None needed: all data and code are in hand. One check before artefact release: NetFlow-v3 is under UQ deposit terms (licence "Other", open access, https://researchdata.edu.au/nf-ton-iot-v3/3485175) and CTU-13 asks for citation (https://www.stratosphereips.org/datasets-faq). Release code and configs, not the data.
+## 4. Why AVENUE #2 drops: headroom from E021/E026 (β = .5)
+A perfect injection defence leaves the attacker with shaping, so it can recover at most (joint loss − shaping loss). Assumes the defence leaves the shaping loss unchanged.
+| dataset | detector | seeds | shaping | injection | max recoverable: mean (max seed) |
+|---|---|---|---|---|---|
+| CTU-13 | E-GraphSAGE | 15 | .388 | .123 | .017 (.148) |
+| CTU-13 | MLP + host | 15 | .539 | .180 | .002 (.018) |
+| ToN | E-GraphSAGE | 5 | .030 | .112 | .089 (.167) |
+| ToN | MLP + host | 5 | .068 | .184 | .145 (.242) |
 
-## 5. Strategic ranking (weights F .3 · I .3 · S .2 · T .2)
+So it is worth something only on ToN, at 5% FPR and n = 5. CTU-13 uses white-box losses, which are lower bounds on shaping; stronger shaping would shrink the headroom further. This table can also go in the paper's discussion: defending the graph alone protects little when features are attackable.
+
+## 5. Open-source unlocks
+None needed for AVENUE #1. AVENUE #5 re-implements the augmentation of Galli et al. (https://arxiv.org/abs/2608.24454); no public code was found or verified. Ship code and configs, not data.
+
+## 6. Strategic ranking (F .3 · I .3 · S .2 · T .2)
 | rank | option | F | I | S | T | score | role |
 |---|---|---|---|---|---|---|---|
-| 1 | AVENUE #1 + closers (E023, E024, E022 CIs, A035) → C&S | 5 | 4 | 4 | 4 | 4.3 | safe bet |
-| 2 | rank 1 + A034 (2nd GNN) (+ A036) → ACSAC/RAID or a stronger C&S paper | 4 | 5 | 4 | 3 | 4.1 | stretch |
-| 3 | AVENUE #2: robust host-context aggregation vs decoy injection (A013) | 4 | 3 | 4 | 3 | 3.5 | strategic follow-up (Computer Networks / TNSM) |
-| 4 | A036 seed-ensemble mitigation alone | 4 | 3 | 3 | 4 | 3.5 | strengthener for C5 |
-| 5 | A032 stealthy decoys | 4 | 2 | 2 | 4 | 3.0 | park |
-
-Portfolio: submit rank 1 first. Add A034 only if E024 replicates and the GPU is free. Start rank 3 after submission; it reuses the Part 3 attack and fits the C2 finding (defend the host context, not the graph).
-
-## 6. Per-finding publishability
-| finding | evidence | novelty vs literature | what is missing |
-|---|---|---|---|
-| C1 k-NN redundant | K04, K05 (1 training seed, 3 pilots) | #10 (preprint) states redundancy without mechanism or attacks | E023 seeds; it stays a supporting section |
-| C2 host context, not topology | K11 (ToN, CI excl 0), K14 (CTU-13, CI excl 0), 5 seeds | none found: E-GraphSAGE/Pujol-Perich use random splits and plain baselines; R+R/First-Principles are unsupervised GIDS without host-context controls | nothing |
-| C3 transfer to unseen families | K17, 5 seeds, gap ≫ seed sd | AVENUE #4 gap; no GNN-NIDS paper tests unseen families with context controls | E022 bootstrap CIs; A035 host-disjoint subset |
-| C4 separate suffices | K15, 15 seeds, PGD converged | GIANT injection-only; Venturi 2024 separate; Mouzaoui et al. (SECRYPT 2026) list combined feature+structure as future work | E024 (ToN) |
-| C5 seed lottery | K16, 15 seeds, 7 predictors | general phenomenon known (D'Amour 2022; Ennadir 2024; Le & Cao 2026); in GNN-NIDS, none of the robustness papers checked (Venturi 2024, GIANT, Mouzaoui 2026 [slides only], Galli 2025 [abstract only], Zhao & Hassan 2026) reports robustness over training seeds; verify the first four in full text before writing it | E024 replication; position against the three papers; A036 optional |
+| 1 | AVENUE #1: write, submit to C&S | 5 | 4 | 4 | 5 | 4.5 | safe bet |
+| 2 | AVENUE #5: seed audit of defences | 4 | 4 | 5 | 3 | 4.0 | strategic play |
+| 3 | AVENUE #6: operating points under drift | 4 | 3 | 4 | 4 | 3.7 | alternative, after a literature check |
+| 4 | AVENUE #2: injection defence | 4 | 2 | 3 | 3 | 3.0 | park |
+No moonshot: one part-time person and no funding do not support one.
 
 ## 7. Recommended plans
-### RECOMMENDED AVENUE #1 (D22): Pitfalls in evaluating graph-based NIDS
-- Verdict: GREEN. RQ and claims C1–C5 as in the digest.
-- Why here: the fixed protocol (D03/D04/D06), host-context controls and the Part 3 attacker already exist; nobody else has the same-split tabular controls.
-- Have: all code, datasets, results E001–E022. Unlock: none. Acquire: nothing.
-- Milestones: M1 (week 1) fetch E023, implement E024, re-export E022 CIs, run A035. M2 (week 2) E024 runs, analyse, research-think paper-plan (paper.md is stale). M3 (weeks 3–6) write with research-paper-writer; figures from .mem/results only; release code.
-- Framing: lead with C2/C3 (strongest, new), then C5 and C4 as robustness-evaluation pitfalls, C1 as the k-NN case. End with a checklist (chronological split, same-split host-context tabular control, threshold-free metrics, ≥5 training seeds for any robustness claim, joint-attack sanity check).
-- Key risks: (1) "negative results" reviewer → frame as actionable protocol + checklist + code; (2) "one GNN architecture" → A034 or argue E-GraphSAGE is the reference design used by Venturi, GIANT and Galli; (3) C5 seen as known → cite and position as above; (4) host reuse in C3 → A035.
-- Building on: #1 E-GraphSAGE, #3 Pujol-Perich, #4 Venturi, #6 GIANT, #8 R+R, #9 First-Principles, #10, Arp et al. 2022.
+### RECOMMENDED AVENUE #1: Pitfalls in evaluating graph-based NIDS
+- Feasibility: GREEN. Have: all results, F1-F5, T1-T6, captions, limitations. Acquire: nothing.
+- Lead with C2/C3 (strongest). Then C4 and C5 as robustness pitfalls, C1 as the k-NN case. End with the checklist.
+- M1 (week 1): decide the blockers below; draft Protocol and Results (pitfalls 1-4). M2 (weeks 2-3): Introduction, Related work, Discussion, checklist. M3 (weeks 4-6): README and code release, AI declaration, final novelty search, submit. Target: end of January 2027.
+- Blockers only Pedro can clear: João's agreement and authorship; AI declaration wording; what to publish of .mem/ and CLAUDE.md; confirm C&S's subscription route.
+- Biggest risk: "known result" review, as graph-does-not-help and seed-variance findings now exist nearby. Cheap test: read in full Filardo, Maganti, Venturi 2023, ST-GAT and Galli (about a day) before writing Related work. Pivot only if one shows host context explaining endpoint-GNN gains in NIDS.
+- Other risks: one-GNN robustness evidence → state it (E030); negative framing → checklist and code; ToN false-positive drift unexplained → state as open.
+- Building on: E-GraphSAGE, Venturi 2023/24, GIANT, Galli, R+R, Zhao & Hassan, Berhili, Arp.
 
-### STRETCH: + A034 (and A036)
-- Adds a second endpoint GNN on CTU-13 (C2 + C5 for 2 architectures) and a seed-ensemble result that turns C5 into a recommendation. ~2 d code, ~10 GPU-h. Do only after E024.
-- Kill: if the 2nd architecture beats tabular host context on PR-AUC in 5/5 seeds, C2 becomes "E-GraphSAGE-specific" — still publishable, but the title changes.
-
-### FOLLOW-UP: AVENUE #2 (A013), robust host-context aggregation
-- Since gains are host context, defend the context: per-host median/trimmed aggregation, minimum flows per host, against the Part 3 decoy injection. Success as in A013. After submission.
+### RECOMMENDED AVENUE #5 (A044): do GNN-NIDS defences survive training-seed variance?
+- Feasibility: GREEN after submission. Differs from A019 (parked): A019 was one baseline at equal clean F1; this asks for the distribution of robustness over seeds and across attack channels.
+- RQ: does adversarial training give E-GraphSAGE robustness that is stable across seeds and transfers from structural to feature attacks?
+- Why here: 15 trained seeds, both attacks, masking check and protocol already exist. Galli et al. (NCA 2025): no repeated training runs reported, attacker cannot change features, no tabular baselines. Full text only partly read: verify.
+- Claims sought: whether structural adversarial training (a) lowers the seed spread, (b) holds under shaping, (c) costs clean PR-AUC.
+- Kill experiment first: as in the digest, 5 seeds, ~10 GPU-h (estimate).
+- M1 (weeks 1-4): reproduce the augmentation, run the kill. M2 (weeks 5-12): 15 seeds, ToN, shaping-aware training. M3: write.
+- Venues: Computers & Security, Computer Networks, IEEE TNSM; or a short conference paper.
+- Main risk: adversarial training works and is stable → still a paper, as a recommendation.
 
 ## 8. What to avoid (for now)
-- New attack variants (A032) or defences (A013, A019) before submission: scope creep on a paper whose message is evaluation.
-- A 4th dataset (A021) unless a reviewer asks.
-- Claiming C5 as a discovery; claiming C3 as host-disjoint before A035.
-- Comparing to literature F1 numbers: all random-split.
+- Any experiment before submission, except one that a reading in M1 makes necessary.
+- AVENUE #2 as scoped; rescuing C5 on E-ResGAT.
+- Saying "first" about seed variance or about graphs not helping.
 
 ## 9. Revision log
-- 2026-10-29 · rev 1 · first saved plan. Adopts D22 reframe; verdict publishable after closers; adds A035 (host-disjoint check) and A036 (seed ensemble); positions C5 against D'Amour 2022, Ennadir 2024, Le & Cao 2026; adds Mouzaoui (SECRYPT 2026), Galli et al. (NCA 2025), Berhili et al. (C&S 2026); corrects .mem/strategy.md, which conflated R+R (ACSAC 2025) with arXiv 2609.12263 (Zhao & Hassan, CCS '26 format).
+- 2026-10-29 · rev 1 · first saved plan; D22 reframe; closers E023, E024, E022 CIs, A035.
+- 2026-12-11 · rev 2 · all closers done (E023-E035): C3 narrowed, C4 per detector, C5 scoped to E-GraphSAGE. Verdict: write now. AVENUE #2 demoted by the headroom analysis; AVENUE #5 (A044) and #6 (A045) added; four works added to the novelty check.
 
-## References added in this revision
-- D'Amour et al., Underspecification Presents Challenges for Credibility in Modern ML, JMLR 23 (2022). https://www.jmlr.org/beta/papers/v23/20-1335.html
-- Ennadir et al., If You Want to Be Robust, Be Wary of Initialization, NeurIPS 2024. https://proceedings.neurips.cc/paper_files/paper/2024/hash/2a6fc6774932e7835349089b0287ed2c-Abstract.html
-- Le & Cao, On the Extreme Variance of Certified Local Robustness Across Model Seeds, arXiv 2601.13303 (2026). https://arxiv.org/abs/2601.13303
-- Zhao & Hassan, A First-Principles Evaluation of Graph-Based NIDS, arXiv 2609.12263 (2026). https://arxiv.org/abs/2609.12263
-- Mouzaoui et al., Robustness Evaluation of GNN-based NIDS against Adversarial Flow Injection, SECRYPT 2026. https://mouzaouimatthieu.github.io/files/SECRYPT2026-slides.pdf
-- Galli, Venturi et al., Defending GNN-based NIDS Against Structural Adversarial Attacks, arXiv 2608.24454 (NCA 2025). https://arxiv.org/abs/2608.24454
-- Berhili et al., How evaluation protocol choices inflate intrusion detection accuracy, Computers & Security (2026). https://www.sciencedirect.com/science/article/abs/pii/S0167404826003949 · code https://github.com/mberhili/ids-evaluation-protocol-bias
-- Ngo et al., Adversarial GNN Benchmarks: Towards Practical and Fair Evaluation, arXiv 2605.05534 (2026). https://arxiv.org/abs/2605.05534
-- Apruzzese et al., SoK: Pragmatic Assessment of ML for Network Intrusion Detection, EuroS&P 2023. https://arxiv.org/abs/2305.00550
+## References added
+Rev 1: D'Amour (JMLR 2022, https://www.jmlr.org/beta/papers/v23/20-1335.html) · Ennadir (NeurIPS 2024, https://proceedings.neurips.cc/paper_files/paper/2024/hash/2a6fc6774932e7835349089b0287ed2c-Abstract.html) · Le & Cao (https://arxiv.org/abs/2601.13303) · Zhao & Hassan (https://arxiv.org/abs/2609.12263) · Mouzaoui (SECRYPT 2026, https://mouzaouimatthieu.github.io/files/SECRYPT2026-slides.pdf) · Galli (NCA 2025, https://arxiv.org/abs/2608.24454) · Berhili (C&S 2026, https://www.sciencedirect.com/science/article/abs/pii/S0167404826003949) · Ngo (https://arxiv.org/abs/2605.05534) · Apruzzese (EuroS&P 2023, https://arxiv.org/abs/2305.00550)
+Rev 2: Filardo (https://arxiv.org/abs/2606.24219) · Maganti (https://arxiv.org/abs/2604.19514) · Venturi et al., Practical Evaluation of GNNs in NIDS (https://ceur-ws.org/Vol-3488/paper29.pdf; skimmed only) · Parkar et al., ST-GAT (https://arxiv.org/abs/2611.19109)

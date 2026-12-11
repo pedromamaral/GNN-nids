@@ -59,3 +59,6 @@ Verdict: **iterate**, unchanged from 10-29: publishable in C&S after E027, E026,
 
 ## Publishability check (2026-12-02, paper-plan)
 All closers from strategist rev 1 done: E023+E027 (C1), E026+E029 (ToN Part 3, replaces E024), E022 CIs, E028 (replaces A035). Kill rules 1-3 do not flip a claim; C4 per detector (D28). Verdict: **write** (C&S). Stretch venue would need A034 (+A036).
+
+## Strategist rev 2 (2026-12-11; plan: docs/lit-graph/gnn-nids/strategy-plan.md, copy in OneDrive lit-graph)
+Verdict: **write and submit to C&S, no experiments before submission**; overrides the 10-29/11-12/12-02 checks above. Next avenue A044 (kill experiment first), A045 alternative, A013 parked (our own results leave an injection defence ≤ .017 mean recall to recover on CTU-13). New novelty threats: arXiv 2606.24219, arXiv 2604.19514, CEUR Vol-3488 paper 29 → read in full before Related work.
