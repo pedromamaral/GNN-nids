@@ -21,7 +21,7 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 - 12-02: D29-D33, E031 → K16 revised, E030/E032-E035 implemented and deployed. 12-01 E029 → D28. 11-15 E026/E028 → K17-K19, D26/D27.
 
 ## Active runs
-- E036 SMOKE, GPUserver2, launched 12-11 12:51, logs/queue_E036_smoke.log (D37). Another project's maddpg-E042-smoke containers run there too: do not touch.
+- E036 FULL, GPUserver2, launched 12-11 13:27, logs/queue_E036.log, ends E036_DONE (D37); smoke passed. Another project's maddpg-E042 containers run there too: do not touch.
 
 ## Open for Pedro
 - Elsevier requires AI use to be declared (Methods for code/analysis/plots; section before references for text): decide wording. paper-text.md, last section.
@@ -36,4 +36,4 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 - Undiagnosed: ToN benign tail (K18); K16 novelty: positioned in paper-text.md, Filardo (arXiv 2606.24219) to be read in full.
 
 ## EXACT next step
-E036: if the smoke passes (PR-AUC and recall@1%FPR ≥ .5) launch MODE=full → fetch results/E036_threshold_free.json → reviewer-checked verdict (P1 in the card) → revise pitfall2.tex 'Scope of the Result'. Then Introduction, Related Work, Discussion, Conclusions, Abstract. Build: pdflatex + bibtex in paper/, output outside the repo.
+E036 (full run running): at E036_DONE fetch results/E036_threshold_free.json → reviewer-checked verdict (P1 in the card) → revise pitfall2.tex 'Scope of the Result'. Then Introduction, Related Work, Discussion, Conclusions, Abstract. Build: pdflatex + bibtex in paper/, output outside the repo.
