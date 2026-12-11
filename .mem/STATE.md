@@ -21,14 +21,13 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 - 12-02: D29-D33, E031 → K16 revised, E030/E032-E035 implemented and deployed. 12-01 E029 → D28. 11-15 E026/E028 → K17-K19, D26/D27.
 
 ## Active runs
-None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
+- E036 SMOKE, GPUserver2, launched 12-11 12:51, logs/queue_E036_smoke.log (D37). Another project's maddpg-E042-smoke containers run there too: do not touch.
 
 ## Open for Pedro
-- **A046 (5 trainings, CTU-13): exception to the freeze? Most likely reviewer objection to C2 (K20).**
 - Elsevier requires AI use to be declared (Methods for code/analysis/plots; section before references for text): decide wording. paper-text.md, last section.
 - CLAUDE.md line 22 says 44 features: correct only for NetFlow-v3 (CTU-13: 36). Not edited.
 - Code release: README still the dissertation's; licence, tag, .mem/ visibility, João's agreement.
-- Clear the graph cache on GPUserver2 (ensemble done, OK now): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
+- Clear the graph cache on GPUserver2 (WAIT until E036_DONE): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
 - FYI: agent hand-edited generated .mem/results/E030.json on 12-09 (removed 2 junk run entries, set status), against the harness rule; no metric values changed.
 - GPUserver1 disk (8.3 GB free 12-02). Other users' data: /home/gmartins 7.4 G + vsc-maddpgroutinggnn-* images + stopped container exciting_lumiere (6.8 G); /home/mchen unknown (needs sudo du); /home/goncalo 11 G — confirm owner. Own candidates: ~/.MathWorks/ServiceHost (4.5 G), ~/netslice-drl/results (2.8 G, if backed up), old gnn logs (≤478 M), results/E019_tab_*/E019_gnn_* (~470 M). E023 ckpts NEEDED (E033).
 - Delete results/E031/smoke/ on GPUserver2.
@@ -37,4 +36,4 @@ None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
 - Undiagnosed: ToN benign tail (K18); K16 novelty: positioned in paper-text.md, Filardo (arXiv 2606.24219) to be read in full.
 
 ## EXACT next step
-Manuscript started: paper/main.tex + paper/sections (protocol, pitfalls 1-4, operating points). Next: Pedro decides A046; then Introduction, Related Work, Discussion (checklist + limitations), Conclusions, Abstract. Build: pdflatex + bibtex in paper/, output outside the repo.
+E036: if the smoke passes (PR-AUC and recall@1%FPR ≥ .5) launch MODE=full → fetch results/E036_threshold_free.json → reviewer-checked verdict (P1 in the card) → revise pitfall2.tex 'Scope of the Result'. Then Introduction, Related Work, Discussion, Conclusions, Abstract. Build: pdflatex + bibtex in paper/, output outside the repo.
