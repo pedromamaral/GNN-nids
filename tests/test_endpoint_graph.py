@@ -112,6 +112,28 @@ class TestEGraphSAGE(unittest.TestCase):
         torch.testing.assert_close(a, b)
 
 
+class TestEGraphSAGESkip(unittest.TestCase):
+    """E036: the flow's own features reach the classifier only with edge_skip."""
+
+    def scores(self, **kwargs):
+        # Flows 0 and 1 share both endpoints but not their features.
+        X = np.random.default_rng(0).normal(size=(4, 6)).astype(np.float32)
+        g = build_endpoint_graph(X, np.zeros(4), np.array([1, 1, 2, 3]), np.array([9, 9, 9, 8]))
+        torch.manual_seed(0)
+        model = EGraphSAGE_NIDS(1, 6, 8, **kwargs).eval()
+        with torch.no_grad():
+            return model(g)
+
+    def test_same_endpoints_same_score_without_skip(self):
+        out = self.scores()
+        self.assertTrue(torch.allclose(out[0], out[1]))
+
+    def test_same_endpoints_different_score_with_skip(self):
+        out = self.scores(edge_skip=True)
+        self.assertEqual(tuple(out.shape), (4, 2))
+        self.assertFalse(torch.allclose(out[0], out[1]))
+
+
 class TestEndpointDataset(unittest.TestCase):
     def setUp(self):
         self.temp_dir = Path(tempfile.mkdtemp())

@@ -52,7 +52,7 @@ def set_seed(seed: int) -> None:
         torch.cuda.manual_seed_all(seed)
 
 
-ENDPOINT_MODELS = ("egraphsage", "eresgat")
+ENDPOINT_MODELS = ("egraphsage", "egraphsage_skip", "eresgat")
 
 
 def build_model(
@@ -63,10 +63,11 @@ def build_model(
     hidden_layers: int = 1,
     num_edge_features: int = None,
 ) -> torch.nn.Module:
-    if model_name == "egraphsage":
+    if model_name in ("egraphsage", "egraphsage_skip"):
         if num_edge_features is None:
             raise ValueError("egraphsage needs num_edge_features (endpoint graphs carry flow features on edges)")
-        return EGraphSAGE_NIDS(num_node_features, num_edge_features, hidden_dim, dropout=dropout, hidden_layers=hidden_layers)
+        return EGraphSAGE_NIDS(num_node_features, num_edge_features, hidden_dim, dropout=dropout, hidden_layers=hidden_layers,
+                               edge_skip=model_name == "egraphsage_skip")
     if model_name == "eresgat":
         if num_edge_features is None:
             raise ValueError("eresgat needs num_edge_features (endpoint graphs carry flow features on edges)")
@@ -380,7 +381,7 @@ def run_training(args: argparse.Namespace) -> dict:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Train and evaluate a flow-centric GNN baseline.")
-    parser.add_argument("--model", choices=["gcn", "gat", "egraphsage", "eresgat"], default="gcn")
+    parser.add_argument("--model", choices=["gcn", "gat", "egraphsage", "egraphsage_skip", "eresgat"], default="gcn")
     parser.add_argument("--graph", choices=["knn", "endpoint"], default="knn",
                         help="knn: flows are nodes (k-NN in feature space); endpoint: endpoints are nodes, flows are edges")
     parser.add_argument("--node-key", choices=["ipport", "ip", "isolated"], default="ipport",

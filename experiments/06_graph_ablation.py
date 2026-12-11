@@ -102,11 +102,12 @@ def with_graph(data: Data, graph: str, k: int, rng: np.random.Generator) -> Data
 
 
 def build_model(metadata: dict, num_features: int, num_edge_features: int = None) -> torch.nn.Module:
-    if metadata["model"] in ("egraphsage", "eresgat"):
-        cls = EGraphSAGE_NIDS if metadata["model"] == "egraphsage" else EResGAT_NIDS
+    if metadata["model"] in ("egraphsage", "egraphsage_skip", "eresgat"):
+        cls = EResGAT_NIDS if metadata["model"] == "eresgat" else EGraphSAGE_NIDS
+        extra = {"edge_skip": True} if metadata["model"] == "egraphsage_skip" else {}
         return cls(
             num_features, num_edge_features, int(metadata.get("hidden_dim", 64)),
-            dropout=float(metadata.get("dropout", 0.5)), hidden_layers=int(metadata.get("hidden_layers", 2)),
+            dropout=float(metadata.get("dropout", 0.5)), hidden_layers=int(metadata.get("hidden_layers", 2)), **extra,
         )
     cls = {"gcn": GCN_NIDS, "gat": GAT_NIDS}[metadata["model"]]
     return cls(

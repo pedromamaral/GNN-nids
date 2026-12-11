@@ -42,12 +42,16 @@ class EGraphSAGE_NIDS(BaseGNN):
 		num_classes: int = 2,
 		dropout: float = 0.5,
 		hidden_layers: int = 2,
+		edge_skip: bool = False,
 	):
+		"""``edge_skip``: also give the classifier the flow's own features, [h_u || h_v || e_uv] (modified
+		E-GraphSAGE, Chang & Branco, arXiv 2111.13597, Eq. 5). Default: [h_u || h_v], as in Lo et al."""
 		super().__init__(num_node_features, hidden_dim, num_classes, dropout)
+		self.edge_skip = bool(edge_skip)
 		self.num_edge_features = num_edge_features
 		dims = [num_node_features] + [hidden_dim] * hidden_layers
 		self.convs = nn.ModuleList(EdgeSAGEConv(dims[i], num_edge_features, dims[i + 1]) for i in range(hidden_layers))
-		self.classifier = nn.Linear(2 * hidden_dim, num_classes)
+		self.classifier = nn.Linear(2 * hidden_dim + (num_edge_features if self.edge_skip else 0), num_classes)
 
 	def get_embeddings(self, data: Data) -> torch.Tensor:
 		"""Node embeddings after message passing over mirrored flow edges."""
@@ -63,4 +67,5 @@ class EGraphSAGE_NIDS(BaseGNN):
 	def forward(self, data: Data) -> torch.Tensor:
 		h = self.get_embeddings(data)
 		src, dst = data.edge_index
-		return self.classifier(torch.cat([h[src], h[dst]], dim=-1))
+		parts = [h[src], h[dst]] + ([data.edge_attr] if self.edge_skip else [])
+		return self.classifier(torch.cat(parts, dim=-1))
