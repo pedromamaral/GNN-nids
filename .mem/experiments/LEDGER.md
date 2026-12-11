@@ -44,4 +44,4 @@ E030 | 2026-12-09 | 807f252 (+74cc6be 07 rerun) | DONE: E-ResGAT ip CTU-13 → P
 E034 | 2026-12-10 | 807f252 | DONE: k-NN depth sweep UNSW GCN+GAT L2/L3 → P1 SUPPORTED (knn−none −.010..−.034, 20/20 negative) | 5 seeds, 06 | GCN .971/.961 GAT .985/.969 vs none .995 | K04 extended | A042
 E035 | 2026-12-10 | 74cc6be | DONE: E-GraphSAGE ip depth L1/L3 CTU-13 → P1 SUPPORTED (PR-AUC .843/.826 vs MLP host-ip cw .930, 0/5) | 5 seeds, 06+07 | L2 .855 | K14 extended | A043
 E030 | 2026-12-11 | ee8be69 | DONE: E-ResGAT ensemble transfer → P2 MIXED (CV .46, range .100-.582, max Spearman .89 with clean recall; confounded) | 3 ensembles, 15 seeds | transfer adds ≤ .030 over white-box | K16 scope note | A034
-E036 | 2026-12-11 | - | PLANNED: E-GraphSAGE + own-flow features vs MLP host-ip cw, CTU-13 (A046, D37) | seeds 42-46 | - | C2, K20 | A046
+E036 | 2026-12-11 | ecb6018 | E-GraphSAGE + own-flow features vs MLP host-ip cw, CTU-13 (A046, D37) | seeds 42-46 | PR-AUC .879 vs .929, gap -.050 CI [-.137,-.009], below in 4/5 → INCONCLUSIVE (pending Pedro) | C2, K20 | A046

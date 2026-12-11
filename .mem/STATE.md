@@ -21,13 +21,14 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 - 12-02: D29-D33, E031 → K16 revised, E030/E032-E035 implemented and deployed. 12-01 E029 → D28. 11-15 E026/E028 → K17-K19, D26/D27.
 
 ## Active runs
-- E036 FULL, GPUserver2, launched 12-11 13:27, logs/queue_E036.log, ends E036_DONE (D37); smoke passed. Another project's maddpg-E042 containers run there too: do not touch.
+None. E036 finished 12-11 16:17, fetched.
 
 ## Open for Pedro
+- **Accept E036 = INCONCLUSIVE (C2 unchanged)? Then apply the pitfall2.tex wording, add eval-case line.**
 - Elsevier requires AI use to be declared (Methods for code/analysis/plots; section before references for text): decide wording. paper-text.md, last section.
 - CLAUDE.md line 22 says 44 features: correct only for NetFlow-v3 (CTU-13: 36). Not edited.
 - Code release: README still the dissertation's; licence, tag, .mem/ visibility, João's agreement.
-- Clear the graph cache on GPUserver2 (WAIT until E036_DONE): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
+- Clear the graph cache on GPUserver2 (E036 done: OK once Pedro accepts the verdict): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
 - FYI: agent hand-edited generated .mem/results/E030.json on 12-09 (removed 2 junk run entries, set status), against the harness rule; no metric values changed.
 - GPUserver1 disk (8.3 GB free 12-02). Other users' data: /home/gmartins 7.4 G + vsc-maddpgroutinggnn-* images + stopped container exciting_lumiere (6.8 G); /home/mchen unknown (needs sudo du); /home/goncalo 11 G — confirm owner. Own candidates: ~/.MathWorks/ServiceHost (4.5 G), ~/netslice-drl/results (2.8 G, if backed up), old gnn logs (≤478 M), results/E019_tab_*/E019_gnn_* (~470 M). E023 ckpts NEEDED (E033).
 - Delete results/E031/smoke/ on GPUserver2.
@@ -36,4 +37,4 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 - Undiagnosed: ToN benign tail (K18); K16 novelty: positioned in paper-text.md, Filardo (arXiv 2606.24219) to be read in full.
 
 ## EXACT next step
-E036 (full run running): at E036_DONE fetch results/E036_threshold_free.json → reviewer-checked verdict (P1 in the card) → revise pitfall2.tex 'Scope of the Result'. Then Introduction, Related Work, Discussion, Conclusions, Abstract. Build: pdflatex + bibtex in paper/, output outside the repo.
+Pedro accepts E036 → revise pitfall2.tex: 'Scope of the Result' (variant now evaluated) and note Prop. 1 and the 'pairs of hosts' sentence do not hold for it. Then Introduction, Related Work, Discussion, Conclusions, Abstract. Build: pdflatex + bibtex in paper/, output outside the repo.

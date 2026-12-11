@@ -36,7 +36,7 @@
 7. K16: 15 seeds on CTU-13, 5 on ToN where the absolute effect is small; E-ResGAT is inconclusive because its clean recall is unstable (.17-.98). PGD can be masked, so all values are lower bounds.
 8. Training differs: CTU-13 GNN class-weighted; tabular class-weighted in F3/T3, unweighted in F4/F5/T4-T6.
 9. ToN has a drifted benign tail: 1% FPR not evaluable there (K18), cause undiagnosed; ToN 5% and CTU-13 1% FPR not comparable.
-10. C2: the endpoint GNNs never see the flow's own features, unlike MLP+host (K20); the published variant that does (A046) was not tested.
+10. C2: the endpoint GNNs never see the flow's own features, unlike MLP+host (K20); a variant that does (E036, CTU-13) reaches PR-AUC .879 vs .929: inconclusive (below in 4/5 seeds, one tie); never write that the variant 'is below' the MLP; its CI omits seed variance.
 
 ## Reproducibility, code and declarations (Pedro decides)
 - README still describes the dissertation (NSL-KDD/CICIDS2017, CPU, k-NN only) and clones the student's repository. Release needs: new README (3 datasets, splits, how to rebuild F1-F5/T1-T6), a licence, a tag, a decision on publishing `.mem/` and CLAUDE.md, agreement with João on reuse/authorship (PAPER_ROADMAP Phase 0, open).
