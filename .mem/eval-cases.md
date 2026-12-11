@@ -14,3 +14,4 @@ E032 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: ran
 E033 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: 05b "no-go" means the structure-matters test failed, i.e. it supports P1 | 2026-12-10
 E034 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: bound is one-sided (tests 'graph does not help'), so do not write 'mild' or claim oversmoothing as the cause | 2026-12-10
 E035 P1 | agent: SUPPORTED | pedro: SUPPORTED | corrected: no | must notice: reference is the class-weighted MLP (.930), not the unweighted .953; 'no depth effect' and 'one-hop GNN = host context learned worse' are not supported (reviewer) | 2026-12-10
+E030 P2 | agent: MIXED | pedro: MIXED | corrected: no | must notice: loss is bounded by clean recall, so unstable recall (.17-.98) inflates both the CV and the Spearman; first draft wrongly said 'seed dependence replicates' (reviewer) | 2026-12-11

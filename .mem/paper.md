@@ -11,7 +11,7 @@
 | C2 endpoint gain = host context | K11 (ToN), K14 (CTU-13), 5 seeds, block-bootstrap CIs | F3 PR-AUC per detector × dataset with seed dots + CI of gap (f3_prauc_gap.py); shuffle ablation in text (K07, K13) | E018 (CTU-13, class-weighted), E019 (ToN), E030, E035 | fig ready (f3) |
 | C3 context transfers to unseen families and hosts (MLP); the GNN's gain only to unseen hosts of seen families | K17 (family-disjoint E022; host-disjoint MLP E028) | T3 unseen families + unseen hosts PR-AUC gaps with CIs (t3_transfer.py) | E022, E028 | table ready (t3); XGB family-disjoint only (D27, limitation) |
 | C4 separate eval suffices for the GNN, per detector | K15 (CTU-13, 15 seeds), K19 (ToN 5 seeds, PGD checked E029), D28 | F4 Δ recall vs budget β: A / B / joint vs best single, 4 detectors × 2 datasets (f4_joint_budget.py); T4 G and S per detector, seeds with G ≥ .03 (t4_gain.py) | E020, E021, E026, E029 (E017 pilot not plotted) | f4 ready (joint = best split over ρ incl. 0 and 1, so joint ≥ best single by construction: caption must say), t4 ready; MLP ToN exception n=1/5 → caveat, not headline |
-| C5' seed-dependent robustness (K16) | K16 (CTU-13 15 seeds), K19c (ToN replicates in ratio) | F5 Δ_A per training seed GNN vs MLP, paired, GNN as white-box AND max(white-box, ensemble-transfer) (D31) (f5_seed_lottery.py); T5 Spearman of clean predictors on both (t5_predictors.py); ensemble rows (E031) as 'no reliable mitigation' | E021, E026, E031 | f5 ready, t5 ready; headline ×11 / CV .39 / 1/15 robust as lower bounds (D31); 2nd architecture E030 pending |
+| C5' seed-dependent robustness (K16) | K16 (CTU-13 15 seeds), K19c (ToN replicates in ratio) | F5 Δ_A per training seed GNN vs MLP, paired, GNN as white-box AND max(white-box, ensemble-transfer) (D31) (f5_seed_lottery.py); T5 Spearman of clean predictors on both (t5_predictors.py); ensemble rows (E031) as 'no reliable mitigation'; E-ResGAT loss vs clean recall in F5b, T5 column | E021, E026, E030, E031 | f5 ready, t5 ready; headline ×11 / CV .39 / 1/15 robust as lower bounds (D31); 2nd architecture (E030) mixed, confounded by clean recall |
 | X operating points under drift | K10, K11 (F1@.5 fragile), K14 (val thresholds), K18 (ToN 1% FPR not evaluable) | T6 realised test FPR of val thresholds + recall@1/5% FPR per detector (t6_operating_point.py) | E016, E019, E020, E025 | table ready (t6); benign-tail cause undiagnosed (state as open) |
 | C5 construction as defence | - | - | - | out of scope (A013 = Avenue #2) |
 
@@ -30,4 +30,4 @@ Kill rules (strategy-plan digest), checked 12-02: Kill 1 → GNN ToN CV(Δ_A β.
 10. Conclusion.
 
 ## Closers
-A034 (E030: P1 done, P2 waits for the ensemble) and A036 (E031, done) were run (D29). Nothing else is planned before writing.
+A034 (E030: P1 SUPPORTED, P2 MIXED) and A036 (E031, done) were run (D29). Nothing else is planned before writing.

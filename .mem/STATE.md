@@ -1,7 +1,10 @@
-# STATE — 2026-12-11 (E030 P2 analysed, awaiting Pedro)
+# STATE — 2026-12-11 (E030 P2 analysed, accepted; F5/T5 updated)
 Branch main · Phase: paper (writing next). Publishability: closers done → write (C&S).
 
-## Just done (12-10)
+## Just done (12-11)
+- E030 P2 = MIXED accepted; F5 (new panel b) and T5 (E-ResGAT column) updated; paper-text.md updated.
+
+## Earlier (12-10)
 - paper wording fixed in memory (D35): new .mem/paper-text.md (claims, F1-F5 captions, K16 positioning, limitations, Elsevier AI policy); paper/project/strategy/conclusions corrected. New novelty threat for K16: arXiv 2606.24219.
 - figures: F1-F5 scripts + PDFs in paper/figs (metadata-free, per Pedro; no co-author trailer on the figure commit). Tables T1-T6 also done (paper/figs/out/t*.tex). Found: CTU-13 has 36 features, not 44 (the paper must say so); Part 3 attack runs use UNWEIGHTED tabular models while F3 uses class-weighted ones (stated in captions).
 - analyze E035 (reviewer-checked): P1 SUPPORTED, GNN ip does not beat MLP host-ip cw at L=1/3 (PR-AUC .843/.826 vs .930); K14 extended. Pedro OK'd fix + 1 relaunch of the E030 ensemble.
@@ -20,7 +23,6 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
 
 ## Open for Pedro
-- Accept E030 P2 = MIXED (reviewed draft in the card)? Then: eval-cases, LEDGER, K16, paper-text.md, F5.
 - Elsevier requires AI use to be declared (Methods for code/analysis/plots; section before references for text): decide wording. paper-text.md, last section.
 - CLAUDE.md line 22 says 44 features: correct only for NetFlow-v3 (CTU-13: 36). Not edited.
 - Code release: README still the dissertation's; licence, tag, .mem/ visibility, João's agreement.
@@ -33,4 +35,4 @@ None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
 - Undiagnosed: ToN benign tail (K18); K16 novelty: positioned in paper-text.md, Filardo (arXiv 2606.24219) to be read in full.
 
 ## EXACT next step
-Pedro accepts E030 P2 → record verdict, update K16 + paper-text.md, add E-ResGAT to F5 (loss next to clean recall). Then start writing (pitfalls 1-3 need nothing more).
+Start the manuscript (none exists yet): research-paper-writer skill with paper.md + paper-text.md + project.md + conclusions.md + strategy.md + paper/figs/out. No experiments pending.
