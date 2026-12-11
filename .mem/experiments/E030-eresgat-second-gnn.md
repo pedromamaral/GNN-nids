@@ -41,3 +41,11 @@ IMPLEMENTED 2026-12-02, sha e7b97b9, NOT smoke-tested (no torch locally). Code: 
 - P1 SUPPORTED: a second endpoint GNN does not beat tabular host context (−.109 vs MLP host-ip, CI excludes 0). Scope: E-ResGAT is weaker and less stable than E-GraphSAGE (.820 vs .855; 2.4× seed sd), so this is a weak extra test of C2, not proof that topology never helps.
 - P2 INCONCLUSIVE: the registered quantity (max of white-box and ensemble transfer, D31) was not measured. White-box alone → MIXED by rule (CV .47 and range ×6 met; max |Spearman| .89 ≥ .6), driven by the unstable clean operating point rather than by hidden robustness at matched clean recall. K16 neither replicated nor refuted on E-ResGAT; do NOT write "E-GraphSAGE-specific". Missing cells: (a) 3 ensemble-transfer runs (08 --ensemble-checkpoints, 42-46/47-51/52-56); (b) matched-recall subset or recall-residualised Δ_A (would be a pre-registration edit → Pedro).
 - Reviewer (analysis-reviewer, 12-09) agreed; added recall@.5 to the predictor list, the s49/s56 flag, and the P1 scope note.
+
+### P2 update (2026-12-11, ensemble transfer fetched: E030.json labels ens_42/47/52) — DRAFT, pending Pedro
+- Max(white-box, transfer) Δ_A β.5, seeds 42-56: .536 .289 .544 .153 .270 .362 .268 .211 .582 .465 .401 .456 .100 .268 .134. Mean .336, CV .46, range .100-.582 (width .48 vs attack noise ≤ .0022). Transfer adds ≤ .030 over white-box (losses remain lower bounds). Spearman: recall@1%FPR .89, PR-AUC .83, recall@.5 .73, logit margin .71, val F1 .27, threshold .18, val ROC-AUC −.01.
+- Rule: CV and range met, max |Spearman| .89 ≥ .6 not met → **P2 MIXED** (replaces INCONCLUSIVE once Pedro accepts).
+- Interpretation: raw loss varies with the seed and tracks clean recall, which bounds it. Clean recall is unstable (.17-.98), so both the CV and the ρ results are confounded: E030 neither confirms nor refutes K16 at matched recall. Do NOT write "seed dependence replicates" or "E-GraphSAGE-specific". Post hoc: loss/recall CV .28; recall ≥ .84 only (n=6) CV .16.
+- Flag: 4/15 seeds have clean recall < .5 (s45 .482, s49 .311, s54 .421, s56 .171), not only s49/s56. All kept (D34).
+- MLP host-ip loses more in 13/15 pairs (secondary; confounded by recall and class weighting).
+- Reviewer (12-11): keep MIXED, reworded as above.

@@ -1,4 +1,4 @@
-# STATE — 2026-12-10 (figures, tables, paper wording done; E030 ensemble running)
+# STATE — 2026-12-11 (E030 P2 analysed, awaiting Pedro)
 Branch main · Phase: paper (writing next). Publishability: closers done → write (C&S).
 
 ## Just done (12-10)
@@ -17,13 +17,14 @@ Branch main · Phase: paper (writing next). Publishability: closers done → wri
 - 12-02: D29-D33, E031 → K16 revised, E030/E032-E035 implemented and deployed. 12-01 E029 → D28. 11-15 E026/E028 → K17-K19, D26/D27.
 
 ## Active runs
-GPUserver2: E030 ensemble transfer relaunched 12-10 ~16:52 with the memory fix (ee8be69; 20 unit tests pass): scripts/queue_E030_ens.sh, logs/queue_E030_ens.log, ends E030_ENS_DONE (smoke first: E030_ENS_SMOKE_FAILED if still OOM → stop, no more relaunches). GPUserver1 idle.
+None. E030 ensemble finished 12-10 21:52 (E030_ENS_DONE), fetched 12-11.
 
 ## Open for Pedro
+- Accept E030 P2 = MIXED (reviewed draft in the card)? Then: eval-cases, LEDGER, K16, paper-text.md, F5.
 - Elsevier requires AI use to be declared (Methods for code/analysis/plots; section before references for text): decide wording. paper-text.md, last section.
 - CLAUDE.md line 22 says 44 features: correct only for NetFlow-v3 (CTU-13: 36). Not edited.
 - Code release: README still the dissertation's; licence, tag, .mem/ visibility, João's agreement.
-- After the E030 ensemble question is settled on GPUserver2 (not before): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
+- Clear the graph cache on GPUserver2 (ensemble done, OK now): `ssh GPUserver2 'cd ~/GNN-nids && GPU=0 scripts/container.sh run "rm -rf data/graphs/*"'` (hook blocks the agent).
 - FYI: agent hand-edited generated .mem/results/E030.json on 12-09 (removed 2 junk run entries, set status), against the harness rule; no metric values changed.
 - GPUserver1 disk (8.3 GB free 12-02). Other users' data: /home/gmartins 7.4 G + vsc-maddpgroutinggnn-* images + stopped container exciting_lumiere (6.8 G); /home/mchen unknown (needs sudo du); /home/goncalo 11 G — confirm owner. Own candidates: ~/.MathWorks/ServiceHost (4.5 G), ~/netslice-drl/results (2.8 G, if backed up), old gnn logs (≤478 M), results/E019_tab_*/E019_gnn_* (~470 M). E023 ckpts NEEDED (E033).
 - Delete results/E031/smoke/ on GPUserver2.
@@ -32,4 +33,4 @@ GPUserver2: E030 ensemble transfer relaunched 12-10 ~16:52 with the memory fix (
 - Undiagnosed: ToN benign tail (K18); K16 novelty: positioned in paper-text.md, Filardo (arXiv 2606.24219) to be read in full.
 
 ## EXACT next step
-E030_ENS_DONE → fetch + finish E030 P2 (Δ_A per seed = max(white-box, gnn_s<seed> transfer), all 15 seeds incl. s49/s56, D34). Figures F1-F5 and tables T1-T6 done. Add E-ResGAT to F5 only after E030 P2.
+Pedro accepts E030 P2 → record verdict, update K16 + paper-text.md, add E-ResGAT to F5 (loss next to clean recall). Then start writing (pitfalls 1-3 need nothing more).
